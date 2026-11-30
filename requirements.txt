@@ -5,3 +5,8 @@ pandas
 requests
 trafilatura
 jinja2
+twstock
+gspread
+google-genai
+pydantic
+python-dotenv
