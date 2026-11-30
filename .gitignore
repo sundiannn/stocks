@@ -1,0 +1,20 @@
+# 機密（不可 commit）
+.env
+*.env
+service_account*.json
+credentials*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claude Code 本機設定
+.claude/settings.local.json
+
+# 編輯器／系統
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

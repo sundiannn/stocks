@@ -1,0 +1,22 @@
+name: 階段 0 - 資料來源測試
+
+on:
+  workflow_dispatch:   # 只能在 Actions 頁面手動按按鈕觸發
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: 安裝套件
+        run: pip install -r requirements.txt
+
+      - name: 測試 Google News、googlenewsdecoder、yfinance
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python scripts/stage0_check.py

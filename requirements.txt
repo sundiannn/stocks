@@ -1,0 +1,6 @@
+feedparser
+googlenewsdecoder
+yfinance
+pandas
+requests
+trafilatura
