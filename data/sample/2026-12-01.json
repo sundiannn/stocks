@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 07:12",
+  "sample": true,
+  "us_indices": {
+    "status": "ok",
+    "items": [
+      {"name": "那斯達克綜合指數", "symbol": "^IXIC", "date": "2026-11-30", "close": 24358.75, "change_pct": 0.82},
+      {"name": "道瓊工業平均指數", "symbol": "^DJI", "date": "2026-11-30", "close": 50869.42, "change_pct": -0.15},
+      {"name": "費城半導體指數", "symbol": "^SOX", "date": "2026-11-30", "close": 9455.87, "change_pct": 1.64}
+    ]
+  },
+  "ma_tracking": {
+    "status": "ok",
+    "data_date": "2026-11-30",
+    "is_new_trading_day": true,
+    "items": [
+      {"code": "2330", "name": "台積電", "close": 2180.0, "sma_days": 20, "sma": 2201.5, "distance": -0.98,
+       "volume_lots": 41235, "volume_ratio": 1.32, "state": "追蹤中", "start_date": "2026-11-26", "days_tracked": 3,
+       "reason": "仍在 −3%～0% 區間，維持追蹤"},
+      {"code": "0050", "name": "元大台灣50", "close": 212.35, "sma_days": 10, "sma": 211.80, "distance": 0.26,
+       "volume_lots": 18760, "volume_ratio": 0.87, "state": "追蹤中", "start_date": "2026-11-24", "days_tracked": 5,
+       "reason": "已站上均線，維持追蹤"},
+      {"code": "2454", "name": "聯發科", "close": 1385.0, "sma_days": 60, "sma": 1440.2, "distance": -3.83,
+       "volume_lots": 9120, "volume_ratio": 1.75, "state": "未追蹤", "start_date": "2026-11-20", "days_tracked": 7,
+       "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"}
+    ]
+  },
+  "stock_news": {
+    "status": "ok",
+    "items": [
+      {"code": "2317", "name": "鴻海", "sentiment": "利多",
+       "summary": "（範例）公司公布 11 月營收，較去年同期成長並創同期新高。",
+       "reason": "月營收創新高屬已公布的具體營運數字。",
+       "source": "經濟日報", "url": "https://example.com/sample-1", "basis": "原文", "duplicates": 2},
+      {"code": "2330", "name": "台積電", "sentiment": "利空",
+       "summary": "（範例）美國擬調整晶片出口規定，可能影響部分先進製程訂單。",
+       "reason": "政府政策變動屬具體事件，可能影響出貨。",
+       "source": "中央社", "url": "https://example.com/sample-2", "basis": "標題", "duplicates": 0}
+    ]
+  },
+  "world_news": {
+    "status": "ok",
+    "categories": {
+      "AI": [
+        {"title_zh": "（範例）某 AI 公司發布新一代模型", "summary": "（範例）公司宣布推出新模型，並公布效能測試結果。官方表示將於下月開放企業客戶使用。",
+         "why": "可能帶動資料中心與 AI 伺服器需求。", "source": "Reuters", "url": "https://example.com/sample-3",
+         "basis": "原文", "supported": true, "source_count": 5}
+      ],
+      "半導體": [
+        {"title_zh": "（範例）晶片大廠宣布擴建先進封裝產能", "summary": "（範例）公司宣布擴建先進封裝產能。",
+         "why": "先進封裝供應鏈相關公司可能受惠。", "source": "DIGITIMES", "url": "https://example.com/sample-4",
+         "basis": "標題", "supported": true, "source_count": 2},
+        {"title_zh": "（範例）記憶體價格本季全面上漲", "summary": "（範例）市調機構表示記憶體報價較上季上漲，但內文未提供具體數字。",
+         "why": "記憶體廠營收可能改善。", "source": "CNBC", "url": "https://example.com/sample-5",
+         "basis": "原文", "supported": false, "source_count": 1}
+      ],
+      "政策": []
+    }
+  },
+  "sheet_errors": ["第 6 列 23X0：股票代號查不到"]
+}

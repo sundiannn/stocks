@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30 07:09",
+  "sample": true,
+  "us_indices": {
+    "status": "ok",
+    "items": [
+      {"name": "那斯達克綜合指數", "symbol": "^IXIC", "date": "2026-11-27", "close": 24160.12, "change_pct": 0.41},
+      {"name": "道瓊工業平均指數", "symbol": "^DJI", "date": "2026-11-27", "close": 50945.03, "change_pct": 0.22},
+      {"name": "費城半導體指數", "symbol": "^SOX", "date": "2026-11-27", "close": 9303.40, "change_pct": -0.58}
+    ]
+  },
+  "ma_tracking": {
+    "status": "ok",
+    "data_date": "2026-11-27",
+    "is_new_trading_day": false,
+    "items": [
+      {"code": "2330", "name": "台積電", "close": 2180.0, "sma_days": 20, "sma": 2199.0, "distance": -0.86,
+       "volume_lots": 38410, "volume_ratio": 1.12, "state": "追蹤中", "start_date": "2026-11-26", "days_tracked": 2,
+       "reason": "仍在 −3%～0% 區間，維持追蹤"}
+    ]
+  },
+  "stock_news": {"status": "ok", "items": []},
+  "world_news": {"status": "failed", "message": "Gemini 所有模型都失敗", "categories": {}},
+  "sheet_errors": []
+}

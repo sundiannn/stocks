@@ -18,3 +18,6 @@ venv/
 .idea/
 Thumbs.db
 .DS_Store
+
+# 網站產出（由 build_site.py 產生，不 commit）
+_site/
