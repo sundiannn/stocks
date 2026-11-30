@@ -50,11 +50,6 @@ def us_indices():
     return {"status": "ok", "items": items}
 
 
-def latest_tw_trading_day():
-    """用加權指數判斷台股最近一個已收盤的交易日"""
-    return history("^TWII", "1mo", TPE, TW_CLOSE).index[-1].date().isoformat()
-
-
 def stock_name(code):
     """用 twstock 內建代號表查中文名稱，查不到回傳 None"""
     info = twstock.codes.get(code)
