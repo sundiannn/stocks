@@ -1,31 +1,40 @@
 """自選股利多／利空消息（交接報告書 3.3）。"""
+from difflib import SequenceMatcher
+
 from .news import google_news, fetch_text
 from .ai import ask_gemini, PROMPT_STOCK, StockJudgement
 
 # 標題含這些字樣的是資料頁或論壇，不是新聞
 EXCLUDE = ["個股概覽", "股市爆料", "零股排行榜", "三大法人", "當日個股", "爆料同學會"]
+# 【實作時新增】網址含這些字樣的是論壇或討論區（例如 cmoney.tw/forum），不是新聞
+EXCLUDE_URL = ["/forum/", "ptt.cc", "mobile01.com", "dcard.tw"]
 PER_STOCK = 5
+CANDIDATES = 8          # 先多取幾則候選，排除論壇後仍能湊到 5 則
 TEXT_LIMIT = 2000
+SIMILAR = 0.5           # 摘要相似度門檻：實測同一事件 0.64，不同事件 0.1–0.2
 
 
 def build_stock_news(stocks):
-    # 1–2. 搜尋「名稱 代號」，過濾非新聞頁面，每支取前 5 則
+    # 1–3. 搜尋「名稱 代號」→ 過濾非新聞頁面 → 抓原文 → 排除論壇網址，每支取前 5 則
     entries = []
     for s in stocks:
         if not s["enabled"]:
             continue
         found = [it for it in google_news(f"{s['name']} {s['code']}", "zh")
-                 if not any(w in it["title"] for w in EXCLUDE)][:PER_STOCK]
-        print(f"  {s['code']} {s['name']}：{len(found)} 則")
-        entries += [(s, it) for it in found]
+                 if not any(w in it["title"] for w in EXCLUDE)][:CANDIDATES]
+        kept = []
+        for it in found:
+            it["url"], it["text"], it["fetch_msg"] = fetch_text(it["link"])
+            if it["url"] and any(w in it["url"] for w in EXCLUDE_URL):
+                continue
+            kept.append(it)
+            if len(kept) == PER_STOCK:
+                break
+        print(f"  {s['code']} {s['name']}：{len(kept)} 則"
+              f"（原文 {sum(1 for it in kept if it['text'])} 則）")
+        entries += [(s, it) for it in kept]
     if not entries:
         return {"status": "ok", "items": []}
-
-    # 3. 抓原文
-    for s, it in entries:
-        it["url"], it["text"], it["fetch_msg"] = fetch_text(it["link"])
-    ok = sum(1 for _, it in entries if it["text"])
-    print(f"  原文抓取成功 {ok} / {len(entries)} 則")
 
     # 4. Gemini 一次判斷所有自選股的新聞
     blocks = "\n\n".join(
@@ -35,7 +44,7 @@ def build_stock_news(stocks):
     resp = ask_gemini(PROMPT_STOCK.format(blocks=blocks), list[StockJudgement])
     judged = {j.id: j for j in resp.parsed if 1 <= j.id <= len(entries)}
 
-    # 5. 合併同一事件：同一支股票相同 event_id 只留一則，優先保留依原文整理的
+    # 5. 合併同一事件：同一支股票相同 event_id 只留一則
     groups = {}
     for i in sorted(judged):
         j = judged[i]
@@ -43,10 +52,26 @@ def build_stock_news(stocks):
             continue
         s, _ = entries[i - 1]
         groups.setdefault((s["code"], j.event_id), []).append(i)
+    groups = list(groups.values())
+
+    # 【實作時新增】程式第二道防線：Gemini 給了不同 event_id，但同一支股票、
+    # 同方向、摘要高度相似的，也視為同一事件合併
+    merged = []
+    for ids in groups:
+        code, j = entries[ids[0] - 1][0]["code"], judged[ids[0]]
+        for m in merged:
+            other = judged[m[0]]
+            if (entries[m[0] - 1][0]["code"] == code and other.sentiment == j.sentiment
+                    and SequenceMatcher(None, other.summary, j.summary).ratio() >= SIMILAR):
+                m += ids
+                break
+        else:
+            merged.append(list(ids))
 
     items = []
-    for (code, _), ids in groups.items():
-        rep = next((i for i in ids if entries[i - 1][1]["text"]), ids[0])
+    for ids in merged:
+        ids.sort()
+        rep = next((i for i in ids if entries[i - 1][1]["text"]), ids[0])   # 優先保留依原文整理的
         s, it = entries[rep - 1]
         j = judged[rep]
         items.append({
