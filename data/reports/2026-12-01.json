@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 23:03",
+  "sheet_errors": [],
+  "us_indices": {
+    "status": "ok",
+    "items": [
+      {
+        "name": "那斯達克綜合指數",
+        "symbol": "^IXIC",
+        "date": "2026-11-30",
+        "close": 24479.21,
+        "change_pct": 1.45
+      },
+      {
+        "name": "道瓊工業平均指數",
+        "symbol": "^DJI",
+        "date": "2026-11-30",
+        "close": 50823.73,
+        "change_pct": 0.1
+      },
+      {
+        "name": "費城半導體指數",
+        "symbol": "^SOX",
+        "date": "2026-11-30",
+        "close": 9438.71,
+        "change_pct": 2.74
+      }
+    ]
+  },
+  "ma_tracking": {
+    "status": "ok",
+    "data_date": "2026-12-01",
+    "is_new_trading_day": true,
+    "items": []
+  },
+  "stock_news": {
+    "status": "ok",
+    "items": [
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "sentiment": "利多",
+        "summary": "鴻海深化AI基礎設施布局，將於美國德州休士頓率先製造採用輝達DSX POD參考設計的模組化AI工廠貨櫃，預計明年初推出。董事長劉揚偉表示集團已做好規模化量產準備。",
+        "reason": "公司獲得輝達新世代模組化AI工廠貨櫃首家製造商訂單，屬於新發生的具體利多事件。",
+        "source": "自由財經",
+        "url": "https://ec.ltn.com.tw/article/breakingnews/5659845",
+        "basis": "原文",
+        "duplicates": 1
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "sentiment": "利空",
+        "summary": "群益科技高息成長（00946）公布成分股定期審核結果，鴻海與廣達等個股遭到剔除，變動將於12月2日起生效。",
+        "reason": "公司遭到特定高股息ETF成分股剔除，屬於已公布的具體籌碼利空事件。",
+        "source": "FTNN新聞",
+        "url": "https://www.ftnn.com.tw/news/601469",
+        "basis": "原文",
+        "duplicates": 0
+      }
+    ]
+  },
+  "world_news": {
+    "status": "ok",
+    "categories": {
+      "AI": [
+        {
+          "title_zh": "輝達執行長黃仁勳今日出席美國眾議院委員會閉門聽證會",
+          "summary": "輝達執行長黃仁勳於週二前往美國國會山莊，就出口管制與國家安全等議題接受眾議院委員會的閉門質詢。他在開場聲明中強調輝達遵守相關法律，並否認曾向疑涉中國情報機構的女子洩露機密資訊。此次聽證會背景包含黃仁勳此前因個人緋聞短暫卸任後又在總統川普介入下復職，引發國會兩黨議員的質疑。",
+          "why": "攸關輝達高層人事變動及美國對中晶片出口管制政策，直接影響半導體與AI產業發展。",
+          "supported": true,
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+          "basis": "原文",
+          "source_count": 8
+        },
+        {
+          "title_zh": "輝達執行長黃仁勳表示不認為艾莉絲·黃是中國間諜",
+          "summary": "輝達執行長黃仁勳在週二國會聽證會前的準備聲明中指出，他在與梅加速（Megaspeed）高階主管艾莉絲·黃互動期間，不認為對方是中國情報資產或間諜。他在聲明中同時承認自己私生活犯下嚴重錯誤、對妻子不忠，並對這些風波帶給公司的混亂表達深切歉意。黃仁勳將於週四出席參議院銀行委員會的公開聽證會。",
+          "why": "涉及輝達執行長的個人醜聞及國安調查，影響投資人對輝達公司治理與領導階層穩定性的信心。",
+          "supported": true,
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+          "basis": "原文",
+          "source_count": 4
+        },
+        {
+          "title_zh": "輝達在中國晶片走私疑慮升高之際忽視警訊",
+          "summary": "輝達在中國晶片走私疑慮升高的情況下忽視了相關警告信號。",
+          "why": "這反映出輝達在出口管制與合規上面臨的挑戰，可能影響其半導體供應鏈及相關科技產業。",
+          "supported": true,
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+          "basis": "標題",
+          "source_count": 1
+        },
+        {
+          "title_zh": "晨間風險報告：輝達擴大國家安全與出口管制合規計畫",
+          "summary": "輝達正在擴大其國家安全與出口管制的合規計畫。",
+          "why": "顯示該公司正加強應對地緣政治與法規風險，對半導體產業的出口合規標準具指標意義。",
+          "supported": true,
+          "source": "WSJ",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34",
+          "basis": "標題",
+          "source_count": 1
+        }
+      ],
+      "半導體": [
+        {
+          "title_zh": "創造30萬工作機會！輝達宣布擴大「美國產線」 台積電、鴻海也加入",
+          "summary": "人工智慧晶片大廠輝達宣布正與供應鏈夥伴合作擴大在美國的生產規模，預計創造30萬個製造業就業機會。台積電在亞利桑那州將有3座晶圓廠並創造6000個工作機會，緯創德州工廠已創造500多個工作機會，鴻海將在德州採用NVIDIA DSX POD參考設計製造貨櫃，美光、德州儀器與康寧也規劃大規模投資與建廠。",
+          "why": "台積電、鴻海、緯創、美光等台灣與全球供應鏈大廠赴美擴產，牽動半導體與AI硬體製造板塊。",
+          "supported": true,
+          "source": "TVBS新聞",
+          "url": "https://news.tvbs.com.tw/money/4059298",
+          "basis": "原文",
+          "source_count": 4
+        },
+        {
+          "title_zh": "台積電要「板前料理」級合作！富士軟片湖口新廠落成，如何靠在地研發搶攻2奈米商機？",
+          "summary": "日本富士軟片旗下的台灣富士電子材料在新竹湖口迎來新廠暨營運總部落成，台積電研究發展副總經理章勳明親自出席，形容雙方將展開「板前料理」級的鄰近共同研發合作。富士軟片預計明年起使用鄰近土地展開第二期投資，目標強化在地生產與研發，搶攻台積電2奈米等先進製程商機。台灣富士電子材料總經理張文宏表示，希望未來能將在台開發產品透過全球網絡推向歐美日。",
+          "why": "深化台積電與供應鏈在地化研發，對台灣半導體材料供應商與先進製程推進具關鍵影響。",
+          "supported": true,
+          "source": "數位時代",
+          "url": "https://www.bnext.com.tw/article/93292/fujifilm-hukou-plant-tsmc-materials",
+          "basis": "原文",
+          "source_count": 5
+        },
+        {
+          "title_zh": "南韓11月出口額較去年同期倍增，晶片出貨量暴增265%",
+          "summary": "根據南韓產業通商資源部公布的數據，受半導體出貨量激增帶動，南韓11月出口額較去年同期暴增100.2%至1216.4億美元，創下單月歷史紀錄。其中半導體出口額年增264.9%達62.98億美元，佔總出貨量過半，主要受惠於資料中心對高頻寬記憶體與企業級固態硬碟的強勁需求。南韓前11個月累計出口額也突破1兆美元大關，達到1.05兆美元。",
+          "why": "反映全球AI基礎設施支出與記憶體晶片需求暢旺，直接牽動全球半導體與記憶體市場景氣。",
+          "supported": true,
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+          "basis": "原文",
+          "source_count": 2
+        },
+        {
+          "title_zh": "隨著美國擴大中東半導體出口，輝達將向以色列供應超過20萬枚晶片",
+          "summary": "美國擴大中東半導體出口之際，輝達將供應超過20萬枚晶片給以色列。",
+          "why": "這顯示中東地區的晶片需求與美國出口政策的調整，將直接影響輝達的海外市場出貨與相關半導體供應鏈。",
+          "supported": true,
+          "source": "WSJ",
+          "url": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78",
+          "basis": "標題",
+          "source_count": 1
+        }
+      ],
+      "政策": [
+        {
+          "title_zh": "輝達擴大晶片出口管制與追蹤機制，執行長黃仁勳本週面臨國會質詢",
+          "summary": "輝達表示將收緊微晶片出口防護措施，並與國會及川普政府合作限制先進晶片銷售以維護美國AI優勢。新防護措施包括要求美國境外部分AI專用資料中心使用Fleet Intelligence追蹤工具以驗證晶片位置，涵蓋超過10萬個資料中心GPU。輝達同時新增首席合規官與國家安全風險評估副總裁等職位，以因應執行長黃仁勳本週赴國會備詢的爭議。",
+          "why": "顯示輝達全面升級出口合規與產品追蹤，影響其海外AI資料中心客戶與出口審查流程。",
+          "supported": true,
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/",
+          "basis": "原文",
+          "source_count": 3
+        },
+        {
+          "title_zh": "先進晶片若流中國 美出口管制將加嚴",
+          "summary": "白宮經濟委員會主任哈塞特表示，如果證實最先進晶片已流入中國，美國將進一步緊縮高階半導體的出口管制，下一代先進晶片的銷售審查也將更為嚴格。但他同時淡化黃仁勳案的衝擊，稱流落中國的晶片很快會過時，美國的巨大優勢僅會短暫縮小。輝達執行長黃仁勳本週將出席參議院銀行委員會聽證會回應國安質疑。",
+          "why": "牽動美國對中國的半導體出口管制政策緊縮方向，並影響輝達未來的市場布局。",
+          "supported": true,
+          "source": "自由財經",
+          "url": "https://ec.ltn.com.tw/amp/article/paper/1780549",
+          "basis": "原文",
+          "source_count": 2
+        },
+        {
+          "title_zh": "眾議員蓋布·阿莫談輝達審查、黃仁勳證詞與晶片出口管制",
+          "summary": "眾議院外交委員會副排名成員蓋布·阿莫討論了黃仁勳的國會證詞、國家安全疑慮以及加強晶片出口控制的努力。",
+          "why": "反映美國國會對輝達及晶片出口管制的最新政治動向與審查焦點。",
+          "supported": true,
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/video/2026/12/01/rep-gabe-amo-on-nvidia-scrutiny-huangs-testimony-and-chip-export-controls.html",
+          "basis": "原文",
+          "source_count": 1
+        },
+        {
+          "title_zh": "美國對新加坡在出口管制方面的合作表示「印象深刻」",
+          "summary": "美國對新加坡在出口管制合作上的表現感到印象深刻。",
+          "why": "這突顯了國際間在半導體出口管制上的合作進展，可能影響全球供應鏈與貿易合規局勢。",
+          "supported": true,
+          "source": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-impressed-with-singapore-s-export-control-cooperation",
+          "basis": "標題",
+          "source_count": 1
+        }
+      ]
+    }
+  }
+}

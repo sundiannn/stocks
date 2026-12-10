@@ -29,4 +29,13 @@
 ## 環境
 
 - Windows 11、Python 3.13、git。
-- 排程與發布：GitHub Actions＋GitHub Pages；推播：Discord Webhook。
+- 排程與發布：GitHub Actions（`.github/workflows/daily.yml`，台灣 07:07）＋GitHub Pages。
+- 【決定，2026/12/10】**不做 Discord 推播**，晨報只發布到網站。
+- 本機測試用 `python main.py --dry-run`（不寫回試算表與 state.json）。
+
+## 與交接報告書不同的實作修正
+
+- 休市判斷改為「每支股票各自記錄上次處理的交易日」（yfinance 各股票更新時間不同）。
+- 只用最近一個**已收盤**的交易日：盤中資料與收盤價為空值的資料都會去掉。
+- 國際新聞：程式檢查翻譯（沒有中文就重新請求）；無原文時 `supported` 由程式設為 true。
+- 個股消息：排除論壇網址；摘要相似度 ≥ 0.5 也合併為同一事件。
