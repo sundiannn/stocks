@@ -1,143 +1,147 @@
-<!doctype html>
-<html lang="zh-Hant-TW">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ r.date | cdate }} 晨報</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<main>
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block main_class %}wide{% endblock %}
 
-<header class="masthead">
-  <p class="kicker">AI 每日自選股晨報</p>
-  <h1>{{ r.date | cdate }}</h1>
-  <p class="meta">產生時間 {{ r.generated_at }}　·　AI 自動整理之資訊，非投資建議</p>
-  <nav class="pager">
-    {% if prev_date %}<a href="{{ prev_date }}.html">← {{ prev_date | cdate }}</a>{% else %}<span></span>{% endif %}
-    {% if not is_index %}<a href="index.html">最新一期</a>{% endif %}
-    {% if next_date %}<a href="{{ next_date }}.html">{{ next_date | cdate }} →</a>{% else %}<span></span>{% endif %}
-  </nav>
-</header>
+{% block nav %}
+<nav class="pager">
+  {% if prev_date %}<a href="{{ prev_date }}.html">← {{ prev_date | cdate }}</a>{% else %}<span></span>{% endif %}
+  {% if not is_index %}<a href="index.html">最新一期</a>{% endif %}
+  {% if next_date %}<a href="{{ next_date }}.html">{{ next_date | cdate }} →</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endblock %}
 
-{% if r.sample %}
-<p class="notice">⚠ 這是範例資料，用來預覽版面，內容不是真實新聞與股價。</p>
+{% block content %}
+<!-- 隔夜美股 -->
+{% if r.us_indices.status == "ok" %}
+<div class="indices">
+  {% for it in r.us_indices["items"] %}
+  <div class="index-card">
+    <div class="label">{{ it.name }}</div>
+    <div class="value">{{ it.close | num }}</div>
+    <div class="change {{ it.change_pct | updown }}">{{ it.change_pct | pct }}</div>
+    <div class="date">{{ it.date | cdate }} 收盤</div>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<p class="failed">隔夜美股：今日資料取得失敗{% if r.us_indices.message %}（{{ r.us_indices.message }}）{% endif %}</p>
 {% endif %}
 
-<!-- ================= 區塊一：自選股晨報 ================= -->
-<section>
-  <h2>自選股晨報</h2>
-
-  <!-- 隔夜美股 -->
-  <h3>隔夜美股</h3>
-  {% if r.us_indices.status == "ok" %}
-  <div class="indices">
-    {% for it in r.us_indices["items"] %}
-    <div class="index-card">
-      <div class="label">{{ it.name }}</div>
-      <div class="value">{{ it.close | num }}</div>
-      <div class="change {{ it.change_pct | updown }}">{{ it.change_pct | pct }}</div>
-      <div class="date">{{ it.date | cdate }} 收盤</div>
+<div class="split">
+  <!-- ========== 左：接近均線名單 ========== -->
+  <section class="panel">
+    <div class="panel-head">
+      <h2>接近均線名單</h2>
+      <span class="hint">距離均線 −3%～0% 開始追蹤，跌破 −3% 停止</span>
     </div>
-    {% endfor %}
-  </div>
-  {% else %}
-  <p class="failed">今日資料取得失敗{% if r.us_indices.message %}（{{ r.us_indices.message }}）{% endif %}</p>
-  {% endif %}
+    {% set ma = r.ma_tracking %}
+    {% if ma.status != "ok" %}
+    <p class="failed">今日資料取得失敗{% if ma.message %}（{{ ma.message }}）{% endif %}</p>
+    {% elif not ma["items"] %}
+    <p class="note">目前沒有接近均線的股票。</p>
+    {% else %}
+    {% if not ma.is_new_trading_day %}
+    <p class="note">休市，以下為 {{ ma.data_date | cdate }} 收盤數據，追蹤狀態未更新。</p>
+    {% endif %}
+    <ul class="track-list">
+      {% for it in ma["items"] %}
+      <li>
+        <details class="track {% if it.state != '追蹤中' %}stopped{% endif %}">
+          <summary>
+            <span class="stock">{{ it.name | short }} <small>{{ it.code }}</small></span>
+            <span class="ma-tag">MA{{ it.sma_days }}{% if it.term %}・{{ it.term }}{% endif %}</span>
+            <span class="dist {{ it.distance | updown }}">{{ it.distance | pct }}</span>
+            {% if it.state != "追蹤中" %}<span class="badge gray">停止追蹤</span>
+            {% elif it.distance >= 0 %}<span class="badge red">已站上</span>
+            {% else %}<span class="badge amber">追蹤中</span>{% endif %}
+          </summary>
+          <dl class="facts">
+            <dt>收盤（{{ it.date | cdate }}）</dt><dd>{{ it.close | num }}</dd>
+            <dt>{{ it.sma_days }} 日 SMA</dt><dd>{{ it.sma | num }}</dd>
+            <dt>成交量</dt><dd>{{ (it.volume if it.volume is defined else it.volume_lots) | num(0) }} {{ it.volume_unit if it.volume_unit is defined else "張" }}</dd>
+            <dt>量比</dt><dd>{{ it.volume_ratio | num if it.volume_ratio is not none else "—" }}</dd>
+            <dt>開始追蹤</dt><dd>{{ it.start_date | cdate }}，第 {{ it.days_tracked }} 個交易日</dd>
+          </dl>
+          {% if it.state != "追蹤中" %}<p class="reason">{{ it.reason }}</p>{% endif %}
+        </details>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </section>
 
-  <!-- 均線追蹤：有追蹤中的股票才顯示 -->
-  {% set ma = r.ma_tracking %}
-  {% if ma.status != "ok" %}
-  <h3>均線追蹤</h3>
-  <p class="failed">今日資料取得失敗{% if ma.message %}（{{ ma.message }}）{% endif %}</p>
-  {% elif ma["items"] %}
-  <h3>均線追蹤</h3>
-  {% if not ma.is_new_trading_day %}
-  <p class="note">台股休市，以下為 {{ ma.data_date | cdate }} 收盤數據，追蹤狀態未更新。</p>
-  {% endif %}
-  <div class="cards">
-    {% for it in ma["items"] %}
-    <article class="card {% if it.state != '追蹤中' %}stopped{% endif %}">
-      <div class="card-head">
-        <span class="stock">{{ it.name }} <small>{{ it.code }}</small></span>
-        {% if it.state != "追蹤中" %}
-        <span class="badge gray">停止追蹤</span>
-        {% elif it.distance >= 0 %}
-        <span class="badge red">已站上均線</span>
-        {% else %}
-        <span class="badge amber">追蹤中</span>
-        {% endif %}
-      </div>
-      <div class="distance {{ it.distance | updown }}">{{ it.distance | pct }}</div>
-      <div class="distance-label">離 {{ it.sma_days }} 日均線{% if it.term %}（{{ it.term }}）{% endif %}</div>
-      <dl class="facts">
-        <dt>收盤{% if it.date %}（{{ it.date | cdate }}）{% endif %}</dt><dd>{{ it.close | num }}</dd>
-        <dt>{{ it.sma_days }} 日 SMA</dt><dd>{{ it.sma | num }}</dd>
-        <dt>成交量</dt><dd>{{ (it.volume if it.volume is defined else it.volume_lots) | num(0) }} {{ it.volume_unit if it.volume_unit is defined else "張" }}</dd>
-        <dt>量比</dt><dd>{{ it.volume_ratio | num }}</dd>
-        <dt>開始追蹤</dt><dd>{{ it.start_date | cdate }}，第 {{ it.days_tracked }} 個交易日</dd>
-      </dl>
-      {% if it.state != "追蹤中" %}<p class="reason">{{ it.reason }}</p>{% endif %}
-    </article>
-    {% endfor %}
-  </div>
-  {% endif %}
+  <!-- ========== 右：均線訊號掃描（今日摘要） ========== -->
+  <section class="panel">
+    <div class="panel-head">
+      <h2>均線訊號掃描</h2>
+      {% if r.signals and r.signals.status == "ok" %}
+      <span class="hint">{{ r.signals.mode }}資料・已掃描 {{ r.signals.scanned }}/{{ r.signals.total }}</span>
+      {% endif %}
+    </div>
+    {% set sg = r.signals %}
+    {% if not sg %}
+    <p class="note">這一期還沒有訊號掃描。</p>
+    {% elif sg.status != "ok" %}
+    <p class="failed">今日資料取得失敗{% if sg.message %}（{{ sg.message }}）{% endif %}</p>
+    {% else %}
+    {{ m.signal_summary(sg) }}
+    {% endif %}
+    <div class="actions">
+      {% if scan_url %}
+      <a class="btn" href="{{ scan_url }}" target="_blank" rel="noopener" title="到 GitHub 按 Run workflow，約 1–2 分鐘後網站更新">⟳ 偵測（盤中）</a>
+      {% else %}
+      <span class="btn disabled" title="下一階段啟用">⟳ 偵測（盤中）</span>
+      {% endif %}
+      {% if sg and sg.status == "ok" %}
+      <a class="btn primary" href="signals-{{ r.date }}.html">明細 →</a>
+      {% endif %}
+    </div>
+  </section>
+</div>
 
-  <!-- 個股利多利空：有才顯示 -->
-  {% set sn = r.stock_news %}
-  {% if sn.status != "ok" %}
-  <h3>個股消息</h3>
-  <p class="failed">今日資料取得失敗{% if sn.message %}（{{ sn.message }}）{% endif %}</p>
-  {% elif sn.groups %}
-  <h3>個股消息</h3>
-  {% for g in sn.groups %}
-  <div class="stock-group">
-    <h4>{{ g.name }} <small>{{ g.code }}</small></h4>
-    {% for it in g["items"] %}
-    <article class="news">
-      <span class="badge {{ 'red' if it.sentiment == '利多' else 'green' }}">{{ it.sentiment }}</span>
-      <p>{{ it.summary }}</p>
-      <p class="why">影響：{{ it.reason }}</p>
-      <p class="src">
-        <a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.source }}</a>
-        · 依{{ it.basis }}整理
-        {% if it.duplicates %}· 另有 {{ it.duplicates }} 則相同事件{% endif %}
-      </p>
-    </article>
-    {% endfor %}
+<!-- ========== 下：重點新聞 ========== -->
+<section class="panel news-panel">
+  <div class="panel-head">
+    <h2>重點新聞</h2>
+    <a class="btn primary" href="news-{{ r.date }}.html">全部新聞 →</a>
   </div>
-  {% endfor %}
-  {% endif %}
-</section>
-
-<!-- ================= 區塊二：國際重要新聞 ================= -->
-<section>
-  <h2>國際重要新聞</h2>
-  {% set wn = r.world_news %}
-  {% if wn.status != "ok" %}
-  <p class="failed">今日資料取得失敗{% if wn.message %}（{{ wn.message }}）{% endif %}</p>
-  {% else %}
-  {% for cat in ["AI", "半導體", "政策"] %}
-  <h3>{{ cat }}</h3>
-  {% set items = wn.categories.get(cat, []) %}
-  {% if items %}
-  {% for it in items %}
-  <article class="news">
-    <h4><a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title_zh }}</a></h4>
-    <p>{{ it.summary }}</p>
-    <p class="why">為什麼重要：{{ it.why }}</p>
-    <p class="src">
-      {{ it.source }} · 依{{ it.basis }}整理
-      {% if it.source_count >= 3 %}· <strong>{{ it.source_count }} 家媒體報導</strong>{% endif %}
-      {% if not it.supported %}· <span class="warn">內文未充分支持標題</span>{% endif %}
-    </p>
-  </article>
-  {% endfor %}
-  {% else %}
-  <p class="note">今天沒有達到門檻的新聞。</p>
-  {% endif %}
-  {% endfor %}
-  {% endif %}
+  <div class="news-split">
+    <div>
+      <h3>個股消息 <small>追蹤中或今天有訊號的股票</small></h3>
+      {% set sn = r.stock_news %}
+      {% if sn.status != "ok" %}
+      <p class="failed">今日資料取得失敗{% if sn.message %}（{{ sn.message }}）{% endif %}</p>
+      {% elif not sn["items"] %}
+      <p class="note">今天沒有利多或利空消息。</p>
+      {% else %}
+      {% for it in sn.sorted[:8] %}
+      <article class="brief">
+        <span class="badge {{ 'red' if it.sentiment == '利多' else 'green' }}">{{ it.sentiment }}</span>
+        <b>{{ it.name | short }}</b> <small>{{ it.code }}</small>
+        <a class="clamp" href="{{ it.url }}" target="_blank" rel="noopener">{{ it.summary }}</a>
+      </article>
+      {% endfor %}
+      {% if sn["items"] | length > 8 %}<p class="note">還有 {{ sn["items"] | length - 8 }} 則，請看全部新聞。</p>{% endif %}
+      {% endif %}
+    </div>
+    <div>
+      <h3>國際重要新聞</h3>
+      {% set wn = r.world_news %}
+      {% if wn.status != "ok" %}
+      <p class="failed">今日資料取得失敗{% if wn.message %}（{{ wn.message }}）{% endif %}</p>
+      {% else %}
+      {% for cat in ["AI", "半導體", "政策"] %}
+      {% for it in wn.categories.get(cat, [])[:2] %}
+      <article class="brief">
+        <span class="badge blue">{{ cat }}</span>
+        <a href="{{ it.url }}" target="_blank" rel="noopener"><b>{{ it.title_zh }}</b></a>
+        <p class="clamp">{{ it.summary }}</p>
+      </article>
+      {% endfor %}
+      {% endfor %}
+      {% endif %}
+    </div>
+  </div>
 </section>
 
 {% if r.sheet_errors %}
@@ -157,8 +161,4 @@
   </ul>
 </section>
 {% endif %}
-
-<footer>資料來源：Yahoo Finance、Google News；摘要由 Gemini 依原文或標題整理，僅供參考。</footer>
-</main>
-</body>
-</html>
+{% endblock %}

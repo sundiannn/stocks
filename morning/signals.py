@@ -22,6 +22,7 @@ import pandas as pd
 from .prices import closed_only
 from .sheet import term
 
+CHART_DAYS = 120  # 走勢圖顯示天數（和朋友工具相同）
 STALE_DAYS = 5     # 最新資料超過幾天沒更新，或中間缺資料超過幾天，就不判斷
 
 
@@ -153,6 +154,15 @@ def scan_one(s, d, max_gap=STALE_DAYS):
         cross = "今日死亡交叉"
     else:
         cross = ""
+    # 走勢圖資料（近 120 天）：收盤、各條均線、RSI、MACD，給明細頁畫圖用
+    tail = c.index[-CHART_DAYS:]
+    r2 = lambda ser: [None if pd.isna(x) else round(float(x), 2) for x in ser.loc[tail]]
+    out["chart"] = {
+        "dates": [d.date().isoformat() for d in tail],
+        "close": r2(c),
+        "ma": {f"MA{n}": r2(c.rolling(n).mean()) for n in s["ma_days"]},
+        "rsi": r2(rsi), "dif": r2(dif), "dea": r2(dea), "hist": r2(hist),
+    }
     out["ind"] = {
         "rsi": round(float(rsi.iloc[-1]), 1), "dif": round(float(dif.iloc[-1]), 2),
         "dea": round(float(dea.iloc[-1]), 2), "hist": round(float(hist.iloc[-1]), 2),

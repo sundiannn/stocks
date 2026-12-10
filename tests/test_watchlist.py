@@ -70,3 +70,12 @@ def test_exit_needs_two_down_days():
     # 持有中跌破均線且下跌 → 先觀察（仍持有），隔天續跌才賣出
     pos = run_scale([10, 10, 10, 9, 11, 12, 13, 11, 10])
     assert pos[-3:] == [0.75, 0.75, 0.0]
+
+
+def test_same_event_by_key_number():
+    from morning.stock_news import same_event
+    a = "台玻11月合併營收達56.83億元，年成長57.58%創下歷史新高，盤中爆量擠進成交量前五大。"
+    b = "台玻公告11月營收為56.83億元創單月新高，月增2.1%、年增達57.58%，外資轉買帶動股價亮燈漲停。"
+    c = "台玻宣布斥資30億元擴建玻纖布產能，預計2027年完工。"
+    assert same_event(a, b)
+    assert not same_event(a, c)

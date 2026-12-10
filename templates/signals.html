@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% import "macros.html" as m %}
+{% block title %}{{ r.date | cdate }} 均線訊號明細{% endblock %}
+{% block heading %}均線訊號明細　<small>{{ r.date | cdate }}</small>{% endblock %}
+{% block nav %}<nav class="pager"><a href="{{ r.date }}.html">← 回晨報</a><span></span></nav>{% endblock %}
+
+{% block content %}
+{% set sg = r.signals %}
+<section class="panel">
+  <div class="panel-head"><h2>今日摘要</h2>
+    <span class="hint">{{ sg.mode }}資料・已掃描 {{ sg.scanned }}/{{ sg.total }}</span></div>
+  {{ m.signal_summary(sg) }}
+</section>
+
+<section>
+  <div class="tabs" role="tablist">
+    <button data-tab="buy" class="on">● 買進</button>
+    <button data-tab="sell">● 出場</button>
+    <button data-tab="watch">● 觀察</button>
+    <button data-tab="sig">全部訊號</button>
+    <button data-tab="all">全部股票</button>
+  </div>
+  <p class="note empty" hidden>這一類今天沒有股票。</p>
+  <div class="scards">
+    {% for x in sg.results %}{{ m.stock_card(x, x.code in charts) }}{% endfor %}
+  </div>
+</section>
+{% if charts %}
+<script type="application/json" id="chart-data">{{ charts | tojson }}</script>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+// ---------- 分頁：依每張卡片的訊號種類（data-kinds）顯示或隱藏 ----------
+const cards = [...document.querySelectorAll(".scard")];
+const empty = document.querySelector(".empty");
+function showTab(tab) {
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  let n = 0;
+  cards.forEach(c => {
+    const kinds = c.dataset.kinds.split(" ").filter(Boolean);
+    const show = tab === "all" || (tab === "sig" ? kinds.length > 0 : kinds.includes(tab));
+    c.hidden = !show;
+    if (show) n++;
+  });
+  empty.hidden = n > 0;
+}
+document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+showTab("buy");
+
+// ---------- 走勢圖：展開時才畫（46 支一次全畫太慢） ----------
+const dataEl = document.getElementById("chart-data");
+const charts = dataEl ? JSON.parse(dataEl.textContent) : {};
+const css = getComputedStyle(document.documentElement);
+const color = v => css.getPropertyValue(v).trim();
+const PALETTE = ["#e0a645", "#3b82f6", "#a855f7", "#14b8a6"];
+
+function lineOpts(extra = {}) {
+  return {
+    animation: false, maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+    plugins: { legend: { labels: { color: color("--muted"), boxWidth: 12 } } },
+    scales: {
+      x: { ticks: { color: color("--muted"), maxTicksLimit: 6 }, grid: { color: color("--line") } },
+      y: { ticks: { color: color("--muted") }, grid: { color: color("--line") }, ...extra },
+    },
+    elements: { point: { radius: 0 } },
+  };
+}
+
+function draw(box) {
+  if (box.dataset.drawn || !window.Chart) return;
+  const d = charts[box.dataset.code];
+  if (!d) return;
+  box.dataset.drawn = "1";
+  const labels = d.dates.map(s => s.slice(5));
+  const price = [{ label: "收盤", data: d.close, borderColor: color("--text"), borderWidth: 1.6 }];
+  Object.entries(d.ma).forEach(([k, v], i) =>
+    price.push({ label: k, data: v, borderColor: PALETTE[i % PALETTE.length], borderWidth: 1.2 }));
+  new Chart(box.querySelector(".price canvas"), { type: "line", data: { labels, datasets: price }, options: lineOpts() });
+
+  new Chart(box.querySelector(".rsi canvas"), {
+    type: "line",
+    data: { labels, datasets: [
+      { label: "RSI(14)", data: d.rsi, borderColor: "#a855f7", borderWidth: 1.4 },
+      { label: "70", data: d.rsi.map(() => 70), borderColor: color("--amber"), borderWidth: 1, borderDash: [4, 4] },
+      { label: "30", data: d.rsi.map(() => 30), borderColor: "#3b82f6", borderWidth: 1, borderDash: [4, 4] },
+    ] },
+    options: lineOpts({ min: 0, max: 100 }),
+  });
+
+  new Chart(box.querySelector(".macd canvas"), {
+    data: { labels, datasets: [
+      { type: "line", label: "DIF", data: d.dif, borderColor: "#3b82f6", borderWidth: 1.4 },
+      { type: "line", label: "DEA", data: d.dea, borderColor: color("--amber"), borderWidth: 1.4 },
+      { type: "bar", label: "柱狀體", data: d.hist,
+        backgroundColor: d.hist.map(v => v >= 0 ? color("--up") : color("--down")) },
+    ] },
+    options: lineOpts(),
+  });
+}
+document.querySelectorAll(".chart-box").forEach(box =>
+  box.addEventListener("toggle", () => { if (box.open) draw(box); }));
+</script>
+{% endblock %}

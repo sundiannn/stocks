@@ -5,11 +5,14 @@
     python scripts/build_site.py --data data/sample   # 用範例資料預覽
 
 輸出：
-    _site/index.html        首頁：最新一期晨報＋歷史列表
-    _site/YYYY-MM-DD.html   每一期的晨報
-    _site/style.css         樣式
+    _site/index.html                首頁：最新一期晨報＋歷史列表
+    _site/YYYY-MM-DD.html           每一期的晨報（上半：接近均線名單＋訊號摘要；下半：重點新聞）
+    _site/signals-YYYY-MM-DD.html   均線訊號明細（走勢圖只有最新一期有）
+    _site/news-YYYY-MM-DD.html      全部新聞（分類）
+    _site/style.css                 樣式
 """
 import argparse
+import re
 import json
 import shutil
 from datetime import date
@@ -18,6 +21,8 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
+REPO = "https://github.com/sundiannn/stocks"
+SCAN_WORKFLOW = ROOT / ".github" / "workflows" / "scan.yml"
 WEEKDAYS = "一二三四五六日"
 
 
@@ -43,6 +48,12 @@ def fmt_date(s):
     return f"{d.month}/{d.day}（{WEEKDAYS[d.weekday()]}）"
 
 
+def short_name(s):
+    """美股英文名稱去掉公司型態字尾：Apple Inc. → Apple、NVIDIA Corporation → NVIDIA"""
+    return re.sub(r"[,]?\s+(Inc\.?|Corporation|Corp\.?|Holdings?|plc|N\.V\.|A/S|Ltd\.?|"
+                  r"Incorporated|Company|Co\.)\b.*$", "", s or "").strip() or s
+
+
 # ---------- 資料整理 ----------
 def prepare(r):
     """在交給樣板前整理資料：排序、分組（不做任何數字計算）"""
@@ -52,10 +63,13 @@ def prepare(r):
         ma["items"].sort(key=lambda it: abs(it["distance"]))
 
     news = r.get("stock_news", {})
+    # 利空排前面（持有中的股票，利空比利多更需要注意）
+    news["sorted"] = sorted(news.get("items", []), key=lambda it: it["sentiment"] != "利空")
     groups = {}
-    for it in news.get("items", []):
-        groups.setdefault((it["code"], it["name"]), []).append(it)
-    news["groups"] = [{"code": c, "name": n, "items": items} for (c, n), items in groups.items()]
+    for it in news["sorted"]:
+        groups.setdefault((it["sentiment"], it["code"], it["name"]), []).append(it)
+    news["groups"] = [{"sentiment": s, "code": c, "name": n, "items": items}
+                      for (s, c, n), items in groups.items()]
     return r
 
 
@@ -66,15 +80,24 @@ def load_reports(data_dir):
     return reports  # 依日期由舊到新
 
 
-def build(data_dir, out_dir):
+def build(data_dir, out_dir, chart_file):
     reports = load_reports(data_dir)
     if not reports:
         raise SystemExit(f"在 {data_dir} 找不到晨報資料")
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"),
                       autoescape=select_autoescape())
-    env.filters.update(num=fmt_num, pct=fmt_pct, updown=updown, cdate=fmt_date)
+    env.filters.update(num=fmt_num, pct=fmt_pct, updown=updown, cdate=fmt_date, short=short_name)
     tpl = env.get_template("report.html")
+    tpl_signals = env.get_template("signals.html")
+    tpl_news = env.get_template("news.html")
+    scan_url = f"{REPO}/actions/workflows/scan.yml" if SCAN_WORKFLOW.exists() else None
+
+    # 走勢圖資料只有最新一份，日期相同的那一期才顯示
+    charts = {}
+    if Path(chart_file).exists():
+        c = json.loads(Path(chart_file).read_text(encoding="utf-8"))
+        charts = {c["date"]: c["charts"]}
 
     out = Path(out_dir)
     if out.exists():
@@ -87,13 +110,17 @@ def build(data_dir, out_dir):
     for i, r in enumerate(reports):
         prev_date = reports[i - 1]["date"] if i > 0 else None
         next_date = reports[i + 1]["date"] if i + 1 < len(reports) else None
-        html = tpl.render(r=r, is_index=False, history=history,
+        html = tpl.render(r=r, is_index=False, history=history, scan_url=scan_url,
                           prev_date=prev_date, next_date=next_date)
         (out / f"{r['date']}.html").write_text(html, encoding="utf-8")
+        (out / f"news-{r['date']}.html").write_text(tpl_news.render(r=r), encoding="utf-8")
+        if r.get("signals", {}).get("status") == "ok":
+            html = tpl_signals.render(r=r, charts=charts.get(r["date"], {}))
+            (out / f"signals-{r['date']}.html").write_text(html, encoding="utf-8")
 
     latest = reports[-1]
     prev_date = reports[-2]["date"] if len(reports) > 1 else None
-    html = tpl.render(r=latest, is_index=True, history=history,
+    html = tpl.render(r=latest, is_index=True, history=history, scan_url=scan_url,
                       prev_date=prev_date, next_date=None)
     (out / "index.html").write_text(html, encoding="utf-8")
 
@@ -104,5 +131,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default=str(ROOT / "data" / "reports"))
     ap.add_argument("--out", default=str(ROOT / "_site"))
+    ap.add_argument("--charts", default=str(ROOT / "data" / "charts.json"))
     args = ap.parse_args()
-    build(args.data, args.out)
+    build(args.data, args.out, args.charts)

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ r.date | cdate }} 晨報{% endblock %}</title>
+<link rel="stylesheet" href="style.css">
+{% block head %}{% endblock %}
+</head>
+<body>
+<main class="{% block main_class %}{% endblock %}">
+
+<header class="masthead">
+  <p class="kicker">AI 每日自選股晨報</p>
+  <h1>{% block heading %}{{ r.date | cdate }}{% endblock %}</h1>
+  <p class="meta">產生時間 {{ r.generated_at }}　·　AI 自動整理之資訊，非投資建議</p>
+  {% block nav %}{% endblock %}
+</header>
+
+{% if r.sample %}
+<p class="notice">⚠ 這是範例資料，用來預覽版面，內容不是真實新聞與股價。</p>
+{% endif %}
+
+{% block content %}{% endblock %}
+
+<footer>資料來源：Yahoo Finance、Google News；摘要由 Gemini 依原文或標題整理，僅供參考。
+均線訊號規則取自朋友製作的「均線訊號掃描」工具。</footer>
+</main>
+{% block scripts %}{% endblock %}
+</body>
+</html>

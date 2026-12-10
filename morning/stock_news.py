@@ -5,6 +5,7 @@
 - 台股用中文 Google News 搜尋「名稱 代號」；美股等用英文搜尋，摘要仍由 Gemini 寫成中文
 - 指數（^IXIC）與期貨（GC=F）不是公司，沒有個股消息，跳過
 """
+import re
 from difflib import SequenceMatcher
 
 from .news import google_news, fetch_text
@@ -19,6 +20,22 @@ PER_STOCK = 5
 CANDIDATES = 8          # 先多取幾則候選，排除論壇後仍能湊到 5 則
 TEXT_LIMIT = 2000
 SIMILAR = 0.5           # 摘要相似度門檻：實測同一事件 0.64，不同事件 0.1–0.2
+
+
+def key_numbers(text):
+    """摘要裡的「關鍵數字」：有小數點或 3 位數以上的數字（例如 56.83、57.58、1200），
+    排除年份。月份、日期這類 1–2 位數太常見，不算。"""
+    nums = set(re.findall(r"\d+(?:\.\d+)?", text.replace(",", "")))
+    return {n for n in nums if ("." in n or len(n) >= 3) and not re.fullmatch(r"20\d\d", n)}
+
+
+def same_event(a, b):
+    """【實作時新增】兩則摘要是否描述同一事件：
+    - 文字相似度 ≥ 0.5，或
+    - 有相同的關鍵數字（實測：3 則台玻「11 月營收 56.83 億元」的報導，用字不同、
+      相似度不到 0.5，但都寫了 56.83 這個數字）"""
+    return (SequenceMatcher(None, a, b).ratio() >= SIMILAR
+            or bool(key_numbers(a) & key_numbers(b)))
 
 
 def build_stock_news(stocks):
@@ -51,6 +68,12 @@ def build_stock_news(stocks):
         for i, (s, it) in enumerate(entries, 1))
     resp = ask_gemini(PROMPT_STOCK.format(blocks=blocks), list[StockJudgement])
     judged = {j.id: j for j in resp.parsed if 1 <= j.id <= len(entries)}
+    counts = {}
+    for i, j in judged.items():
+        key = "台股" if is_tw(entries[i - 1][0]["code"]) else "其他"
+        counts.setdefault(key, {}).setdefault(j.sentiment, 0)
+        counts[key][j.sentiment] += 1
+    print(f"  判斷結果：{counts}")
 
     # 5. 合併同一事件：同一支股票相同 event_id 只留一則
     groups = {}
@@ -63,14 +86,14 @@ def build_stock_news(stocks):
     groups = list(groups.values())
 
     # 【實作時新增】程式第二道防線：Gemini 給了不同 event_id，但同一支股票、
-    # 同方向、摘要高度相似的，也視為同一事件合併
+    # 同方向、摘要高度相似（或有相同關鍵數字）的，也視為同一事件合併
     merged = []
     for ids in groups:
         code, j = entries[ids[0] - 1][0]["code"], judged[ids[0]]
         for m in merged:
             other = judged[m[0]]
             if (entries[m[0] - 1][0]["code"] == code and other.sentiment == j.sentiment
-                    and SequenceMatcher(None, other.summary, j.summary).ratio() >= SIMILAR):
+                    and same_event(other.summary, j.summary)):
                 m += ids
                 break
         else:

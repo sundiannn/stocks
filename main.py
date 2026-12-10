@@ -22,6 +22,7 @@ from morning.stock_news import build_stock_news
 from morning.world_news import build_world_news
 
 REPORT_DIR = Path(__file__).resolve().parent / "data" / "reports"
+CHART_FILE = Path(__file__).resolve().parent / "data" / "charts.json"
 
 
 def failed(e):
@@ -105,6 +106,15 @@ def main():
             report["sheet_errors"].append(f"寫回試算表失敗：{type(e).__name__}: {e}"[:200])
 
     report["world_news"] = run("國際新聞", build_world_news)
+
+    # 走勢圖資料很大，不放進每天的晨報 JSON，只存最新一份 data/charts.json（每天覆蓋）
+    charts = {}
+    if report.get("signals", {}).get("status") == "ok":
+        for res in report["signals"]["results"]:
+            charts[res["code"]] = res.pop("chart")
+        CHART_FILE.write_text(json.dumps({"date": report["date"], "charts": charts},
+                                         ensure_ascii=False, separators=(",", ":")),
+                              encoding="utf-8")
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     out = REPORT_DIR / f"{report['date']}.json"

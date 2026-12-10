@@ -1,0 +1,83 @@
+{# 均線訊號掃描的共用元件（版面參考朋友的「均線訊號掃描」工具） #}
+
+{% macro pills(items, kind) -%}
+{% if items %}{% for x in items %}<span class="pill {{ kind }}">{{ x }}</span>{% endfor %}
+{% else %}<span class="pill flat">無</span>{% endif %}
+{%- endmacro %}
+
+{% macro signal_summary(sg) %}
+<div class="metrics">
+  <div class="metric buy"><span>買進／加碼</span><b>{{ sg.summary.buy | length }}</b></div>
+  <div class="metric sell"><span>賣出／出場</span><b>{{ sg.summary.sell | length }}</b></div>
+  <div class="metric watch"><span>觀察</span><b>{{ sg.summary.watch | length }}</b></div>
+</div>
+<div class="sum-row"><b class="up">● 買進／加碼</b>{{ pills(sg.summary.buy, "buy") }}</div>
+<div class="sum-row"><b class="down">● 賣出／出場</b>{{ pills(sg.summary.sell, "sell") }}</div>
+<div class="sum-row"><b class="warn">● 觀察</b>{{ pills(sg.summary.watch, "watch") }}</div>
+<div class="sum-row"><b>指標提醒</b><small>（輔助，不影響策略）</small>
+  {% if sg.summary.indicators %}{% for a in sg.summary.indicators %}<span class="pill {{ a.kind }}">{{ a.text }}</span>{% endfor %}
+  {% else %}<span class="pill flat">無</span>{% endif %}
+</div>
+<p class="note">訊號僅供參考，不構成投資建議；隔天開盤價可能與收盤價不同。</p>
+{% if sg.problems %}
+<details class="problems"><summary>資料問題（{{ sg.problems | length }} 檔今天沒有訊號）</summary>
+  <ul>{% for p in sg.problems %}<li>{{ p }}</li>{% endfor %}</ul>
+</details>
+{% endif %}
+{% endmacro %}
+
+{% macro rsi_zone(v) -%}
+{%- if v >= 70 %}超買{% elif v <= 30 %}超賣{% else %}中性{% endif -%}
+{%- endmacro %}
+
+{% macro stock_card(x, has_chart) %}
+<article class="scard" data-kinds="{{ x.acts | map(attribute='kind') | join(' ') }}">
+  <div class="scard-top">
+    <div><span class="tk">{{ x.code }}</span><span class="nm">{{ x.name | short }}</span></div>
+    <div><span class="px">{{ x.close | num }}</span>
+      <span class="{{ x.chg | updown }}">{{ x.chg | pct }}</span>
+      <span class="dt">{{ x.date | cdate }}</span></div>
+  </div>
+  <table class="sig">
+    {% for row in x.rows %}
+    <tr>
+      <td class="ma">{{ row.ma }}<small>・{{ row.term }}</small></td>
+      {% if row.above is none %}
+      <td>—</td><td>—</td>
+      {% else %}
+      <td class="{{ 'up' if row.above else 'down' }}">{{ "站上" if row.above else "跌破" }}</td>
+      <td class="{{ 'up' if row.above else 'down' }}">{{ row.dist | pct }}</td>
+      {% endif %}
+      <td><span class="pill {{ row.kind }}">{{ row.tip }}</span></td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% if not x.has_vol %}<p class="note">此標的無成交量，量能條件略過</p>{% endif %}
+  {% set ind = x.ind %}
+  <div class="indrow">
+    <div class="indbox">
+      <div class="indh">RSI(14) <b>{{ ind.rsi }}</b>
+        <span class="pill {{ 'watch' if ind.rsi >= 70 else 'hold' if ind.rsi <= 30 else 'flat' }}">{{ rsi_zone(ind.rsi) }}</span></div>
+      <div class="rsibar"><div class="rsimark" style="left: {{ [[ind.rsi, 0] | max, 100] | min }}%"></div></div>
+      <div class="rsiscale"><span>0</span><span>30</span><span>70</span><span>100</span></div>
+    </div>
+    <div class="indbox">
+      <div class="indh">MACD(12,26,9)
+        {% if ind.cross %}<span class="pill {{ 'buy' if '黃金' in ind.cross else 'sell' }}">{{ ind.cross }}</span>
+        {% else %}<span class="pill flat">{{ "多方（DIF 在 DEA 上）" if ind.dif > ind.dea else "空方（DIF 在 DEA 下）" }}</span>{% endif %}
+      </div>
+      <div class="indv">DIF {{ ind.dif | num }} ・ DEA {{ ind.dea | num }} ・ 柱狀體 {{ "%+.2f" | format(ind.hist) }}（{{ "擴大" if ind.hist_grow else "縮小" }}）</div>
+    </div>
+  </div>
+  {% if has_chart %}
+  <details class="chart-box" data-code="{{ x.code }}">
+    <summary>{{ x.code }} 走勢圖・RSI・MACD（近 120 天）</summary>
+    <div class="chart price"><canvas></canvas></div>
+    <p class="note">RSI(14)：70 以上超買、30 以下超賣</p>
+    <div class="chart rsi"><canvas></canvas></div>
+    <p class="note">MACD(12,26,9)：DIF、DEA 與柱狀體</p>
+    <div class="chart macd"><canvas></canvas></div>
+  </details>
+  {% endif %}
+</article>
+{% endmacro %}
