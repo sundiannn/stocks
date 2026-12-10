@@ -1,7 +1,14 @@
-"""自選股利多／利空消息（交接報告書 3.3）。"""
+"""自選股利多／利空消息（交接報告書 3.3）。
+
+【擴充】自選股增加到 45 支以上，全部抓新聞會跑太久，所以 main.py 只把
+「均線追蹤中」或「今天有均線訊號」的股票傳進來（追蹤期間每天都會抓新聞）。
+- 台股用中文 Google News 搜尋「名稱 代號」；美股等用英文搜尋，摘要仍由 Gemini 寫成中文
+- 指數（^IXIC）與期貨（GC=F）不是公司，沒有個股消息，跳過
+"""
 from difflib import SequenceMatcher
 
 from .news import google_news, fetch_text
+from .prices import is_tw
 from .ai import ask_gemini, PROMPT_STOCK, StockJudgement
 
 # 標題含這些字樣的是資料頁或論壇，不是新聞
@@ -18,9 +25,10 @@ def build_stock_news(stocks):
     # 1–3. 搜尋「名稱 代號」→ 過濾非新聞頁面 → 抓原文 → 排除論壇網址，每支取前 5 則
     entries = []
     for s in stocks:
-        if not s["enabled"]:
+        if not s["enabled"] or s["code"].startswith("^") or s["code"].endswith("=F"):
             continue
-        found = [it for it in google_news(f"{s['name']} {s['code']}", "zh")
+        lang = "zh" if is_tw(s["code"]) else "en"
+        found = [it for it in google_news(f"{s['name']} {s['code']}", lang)
                  if not any(w in it["title"] for w in EXCLUDE)][:CANDIDATES]
         kept = []
         for it in found:

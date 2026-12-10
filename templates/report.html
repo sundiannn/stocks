@@ -69,11 +69,11 @@
         {% endif %}
       </div>
       <div class="distance {{ it.distance | updown }}">{{ it.distance | pct }}</div>
-      <div class="distance-label">離 {{ it.sma_days }} 日均線</div>
+      <div class="distance-label">離 {{ it.sma_days }} 日均線{% if it.term %}（{{ it.term }}）{% endif %}</div>
       <dl class="facts">
         <dt>收盤{% if it.date %}（{{ it.date | cdate }}）{% endif %}</dt><dd>{{ it.close | num }}</dd>
         <dt>{{ it.sma_days }} 日 SMA</dt><dd>{{ it.sma | num }}</dd>
-        <dt>成交量</dt><dd>{{ it.volume_lots | num(0) }} 張</dd>
+        <dt>成交量</dt><dd>{{ (it.volume if it.volume is defined else it.volume_lots) | num(0) }} {{ it.volume_unit if it.volume_unit is defined else "張" }}</dd>
         <dt>量比</dt><dd>{{ it.volume_ratio | num }}</dd>
         <dt>開始追蹤</dt><dd>{{ it.start_date | cdate }}，第 {{ it.days_tracked }} 個交易日</dd>
       </dl>
