@@ -19,8 +19,19 @@ def client():
     return _client
 
 
+_down = set()   # 這次執行中已確定無法使用的模型
+
+
 def ask_gemini(prompt, schema, tries=3):
+    """依序嘗試 MODELS；503/429 重試，仍失敗就換下一個模型。
+
+    【實作時新增】某個模型重試 3 次都失敗後，記在 _down，這次執行的後續呼叫直接跳過，
+    不再每次白等 20+40+60 秒（實測 3.8 Flash 連續多天 503，一份晨報因此多花 6–8 分鐘）。
+    """
     for model in MODELS:
+        if model in _down and model != MODELS[-1]:
+            print(f"{model} 這次執行已失敗過，直接改用下一個模型")
+            continue
         for k in range(tries):
             try:
                 resp = client().models.generate_content(
@@ -36,6 +47,7 @@ def ask_gemini(prompt, schema, tries=3):
                 wait = 20 * (k + 1)
                 print(f"{model} 暫時無法使用（{e.code}），{wait} 秒後重試…")
                 time.sleep(wait)
+        _down.add(model)
         print(f"{model} 重試 {tries} 次仍失敗，改用下一個模型")
     raise RuntimeError("所有模型都失敗")
 
