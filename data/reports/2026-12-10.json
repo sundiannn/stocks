@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 21:12",
+  "sheet_errors": [],
+  "us_indices": {
+    "status": "ok",
+    "items": [
+      {
+        "name": "那斯達克綜合指數",
+        "symbol": "^IXIC",
+        "date": "2026-12-09",
+        "close": 24063.38,
+        "change_pct": 0.16
+      },
+      {
+        "name": "道瓊工業平均指數",
+        "symbol": "^DJI",
+        "date": "2026-12-09",
+        "close": 50735.17,
+        "change_pct": -0.01
+      },
+      {
+        "name": "費城半導體指數",
+        "symbol": "^SOX",
+        "date": "2026-12-09",
+        "close": 9228.14,
+        "change_pct": 3.29
+      }
+    ]
+  },
+  "ma_tracking": {
+    "status": "ok",
+    "data_date": "2026-12-10",
+    "is_new_trading_day": true,
+    "items": []
+  },
+  "stock_news": {
+    "status": "ok",
+    "items": [
+      {
+        "code": "2330",
+        "name": "台積電",
+        "sentiment": "利多",
+        "summary": "台積電公布 2026 年 11 月合併營收為新台幣 5,619.07 億元，較去年同月增加 63.5%，創下歷年同期新高。今年前 11 月累計營收達 5 兆 475.24 億元，年增 45.3%。",
+        "reason": "台積電公布 11 月營收年增 63.5% 並創同期新高，屬於已公布的具體利多營收事件。",
+        "source": "口袋證券",
+        "url": "https://www.pocket.tw/school/articles/article-mxha5a95/",
+        "basis": "原文",
+        "duplicates": 4
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "sentiment": "利多",
+        "summary": "鴻海董事長劉揚偉獲香港城市大學頒授榮譽工程學博士學位，表彰其在科技創新、企業經營及產業轉型等領域的卓越貢獻。",
+        "reason": "鴻海董事長獲頒榮譽工程學博士，屬於公司高階管理層獲得重要公開表彰的具體事件。",
+        "source": "UDN",
+        "url": "https://udn.com/news/story/7240/9932747",
+        "basis": "原文",
+        "duplicates": 0
+      }
+    ]
+  },
+  "world_news": {
+    "status": "ok",
+    "categories": {
+      "AI": [
+        {
+          "title_zh": "輝達將黃仁勳薪水大砍至 1 美元，晶片製造商面臨不斷增加的法律困境",
+          "summary": "輝達將執行長黃仁勳的薪水砍至 1 美元，同時晶片製造商面臨不斷增加的法律困境。",
+          "why": "影響輝達（Nvidia）的高層薪酬結構及法律風險評估。",
+          "supported": true,
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/",
+          "basis": "標題",
+          "source_count": 7
+        },
+        {
+          "title_zh": "輝達延遲提交的季度財報消除了「最壞情況」，但黃仁勳的麻煩依然存在",
+          "summary": "輝達週三延遲提交的季度財務報告讓部分投資人鬆了一口氣，避開了錯過另一期限的問題。不過執行長黃仁勳週四將再度前往國會山莊，出席眾議院情報委員會的閉門聽證會。輝達在報告中增加了風險揭露並說明了法律疑慮，但未重列任何財務數據。",
+          "why": "影響輝達（Nvidia）的股價表現、中國市場營收以及相關AI晶片供應鏈。",
+          "supported": true,
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+          "basis": "原文",
+          "source_count": 5
+        },
+        {
+          "title_zh": "輝達警告與單一客戶及台灣相關的「重大」罰款",
+          "summary": "輝達警告將面臨與單一客戶及台灣相關的重大罰款。",
+          "why": "影響輝達（Nvidia）的財務狀況及台灣相關供應鏈。",
+          "supported": true,
+          "source": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+          "basis": "標題",
+          "source_count": 2
+        },
+        {
+          "title_zh": "美國限制後，輝達晶片價格在中國黑市飆升 30%",
+          "summary": "在美國限制之後，輝達晶片價格在中國黑市飆升了 30%。",
+          "why": "影響輝達（Nvidia）晶片在中國市場的流通價格與黑市交易情況。",
+          "supported": true,
+          "source": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+          "basis": "標題",
+          "source_count": 1
+        }
+      ],
+      "半導體": [
+        {
+          "title_zh": "受惠於強勁的AI晶片需求，台積電 11 月銷售額躍升",
+          "summary": "台積電週四公布 11 月營收為 5,619.1億新台幣（約 17 億美元），較去年同期成長 63.5%，較上月下滑 4.3%。前 11 個月營收較去年同期成長 45.3% 達 5,047.52 億新台幣。此數據反映了全球對人工智慧晶片的持續需求，台積電的主要客戶包括輝達與蘋果。",
+          "why": "影響台積電（TSMC）營收表現以及整體AI與半導體供應鏈。",
+          "supported": true,
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+          "basis": "原文",
+          "source_count": 9
+        },
+        {
+          "title_zh": "張忠謀指台積電非矽盾、海外設廠因缺電 經濟部回應了",
+          "summary": "針對台積電創辦人張忠謀指台積電赴海外設廠因台灣缺電且非矽盾，經濟部次長賴建信回應表示，政府定期檢討能源供需，經濟部與台積電每兩個月有定期會議盤點需求，盤點到 2035 年整體供電無虞，能滿足半導體及 AI 供應鏈需求。產業界因應未來旺盛需求必須考量全球布局，政府也會未雨綢繆。",
+          "why": "影響台灣能源政策、供電穩定度以及台積電（TSMC）的國內外廠房布局動向。",
+          "supported": true,
+          "source": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5668867",
+          "basis": "原文",
+          "source_count": 3
+        },
+        {
+          "title_zh": "台積電缺電？台電喊話全力支持台積電及相關供應鏈- 要聞",
+          "summary": "台電表示將持續努力加速布建電力設備並維持電力穩定供應，全力支持台積電及相關供應鏈在台灣深耕發展所需的電力及供電品質。台電與台積電等大企業及經濟部等主管機關保持密切合作，並已提前佈局未來十年的電力建設。",
+          "why": "影響台灣電力供應穩定性、台積電（TSMC）及相關半導體供應鏈的在台設廠與營運。",
+          "supported": true,
+          "source": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20261210702077-430104",
+          "basis": "原文",
+          "source_count": 3
+        },
+        {
+          "title_zh": "Rapidus 聯手輝達挑戰台積電——日本支持的新創公司將專注於速度而非產量",
+          "summary": "獲得東京與私人投資者資金支持的日本晶片代工新創公司 Rapidus 計劃在輝達的協助下部署工廠數位分身，名為 Rapidus DREAM，藉此提高開發與生產週期以挑戰台積電的市場主導地位。Rapidus 執行長小池淳義表示目標是成為全球造晶速度最快者。該數位分身將部分由輝達驅動，利用虛擬環境減少設計到生產的時間，並建立 AI 原生晶圓廠。",
+          "why": "影響晶圓代工市場競爭格局，對台積電（TSMC）在先進製程的領導地位形成潛在挑戰。",
+          "supported": true,
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+          "basis": "原文",
+          "source_count": 2
+        }
+      ],
+      "政策": [
+        {
+          "title_zh": "美國對輝達晶片及 ASML 工具的出口管制準備通過國會",
+          "summary": "美國對輝達晶片及 ASML 工具的出口管制準備通過國會。",
+          "why": "影響輝達（Nvidia）、艾司摩爾（ASML）及相關半導體設備廠的對中出口業務。",
+          "supported": true,
+          "source": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+          "basis": "標題",
+          "source_count": 3
+        },
+        {
+          "title_zh": "輝達執行長黃仁勳重返國會山莊出席另一場國會聽證會",
+          "summary": "輝達執行長黃仁勳重返國會山莊出席另一場國會聽證會，其先前積極遊說反對銷售高階晶片的法律控制，將是週四眾議院情報委員會閉門聽證會的焦點之一。",
+          "why": "影響輝達（Nvidia）的合規策略、銷售限制與高層動向。",
+          "supported": true,
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6069777/nvidias-ceo-jensen-huang-returns-to-the-hill-for-another-congressional-hearing",
+          "basis": "原文",
+          "source_count": 5
+        },
+        {
+          "title_zh": "美擬收緊晶片設備出口管制，ASML：恐傷美歐互信、反讓中國受益",
+          "summary": "荷蘭晶片設備大廠艾司摩爾（ASML）警告，美國國會推動的更嚴格出口管制法案（MATCH Act）可能對其中國業務造成非預期後果並波及半導體生態系。該法案要求盟友同步收緊管制，可能限制其 DUV 設備出口及設備維修服務。ASML 指出此舉恐削弱美歐互信並讓中國受益，荷蘭政府也準備出面反對。",
+          "why": "影響艾司摩爾（ASML）的中國市場營收、設備維修服務以及全球半導體設備供應鏈。",
+          "supported": true,
+          "source": "TechNews 科技新報",
+          "url": "https://technews.tw/2026/12/10/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls/",
+          "basis": "原文",
+          "source_count": 3
+        },
+        {
+          "title_zh": "美晶片禁令擴大輸中半導體設備、維修納管- 日報",
+          "summary": "美國國會有望通過包含 MATCH Act、AI 監督法案與晶片安全法案等新一輪出口管制法案，進一步限制東京威力科創與艾司摩爾等設備產品銷往中國，並將維修服務納入管制，規定須取得美國許可。AI 監督法案並禁止向中國等出售 Blackwell 等級晶片，晶片安全法案則要求海外先進半導體配備位置追蹤或庫存監控機制。",
+          "why": "影響東京威力科創、艾司摩爾（ASML）、輝達（Nvidia）等半導體設備與晶片大廠的中國業務及合規成本。",
+          "supported": true,
+          "source": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20261210700166-439901",
+          "basis": "原文",
+          "source_count": 2
+        }
+      ]
+    }
+  }
+}
