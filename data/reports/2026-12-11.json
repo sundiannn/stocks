@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 01:40",
+  "generated_at": "2026-12-11 02:16",
   "sheet_errors": [],
   "us_indices": {
     "status": "ok",
@@ -31,7 +31,7 @@
   "ma_tracking": {
     "status": "ok",
     "data_date": "2026-12-10",
-    "is_new_trading_day": true,
+    "is_new_trading_day": false,
     "items": [
       {
         "code": "AMZN",
@@ -48,7 +48,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "QID",
@@ -65,7 +65,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "^DJI",
@@ -82,7 +82,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "INTC",
@@ -99,7 +99,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "PSQ",
@@ -116,7 +116,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "GC=F",
@@ -133,7 +133,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "DXD",
@@ -150,7 +150,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "GOOGL",
@@ -167,7 +167,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "NFLX",
@@ -184,7 +184,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "^GSPC",
@@ -201,7 +201,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "COST",
@@ -218,7 +218,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "1802",
@@ -235,7 +235,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "COIN",
@@ -252,7 +252,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "META",
@@ -269,7 +269,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "3231",
@@ -286,7 +286,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "MP",
@@ -303,7 +303,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "2317",
@@ -320,7 +320,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "^IXIC",
@@ -337,7 +337,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "QCOM",
@@ -354,7 +354,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       },
       {
         "code": "RKLB",
@@ -371,7 +371,7 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": ""
       }
     ]
   },
@@ -2203,11 +2203,22 @@
     "status": "ok",
     "items": [
       {
+        "code": "AAPL",
+        "name": "Apple Inc.",
+        "sentiment": "利空",
+        "summary": "蘋果公司在公布第四季財報後，空單餘額（Short Interest）出現上升。",
+        "reason": "做空部位增加屬於市場對其後續走勢悲觀之數據指標，對股價屬利空。",
+        "source": "Benzinga",
+        "url": "https://www.benzinga.com/trading-ideas/short-ideas/26/12/64034309/apple-short-interest-climbs-after-q4-earnings",
+        "basis": "標題",
+        "duplicates": 0
+      },
+      {
         "code": "GOOGL",
         "name": "Alphabet Inc.",
         "sentiment": "利多",
-        "summary": "Meta股價因歐洲法律受挫及Google新款智慧眼鏡帶來的競爭威脅而下跌。",
-        "reason": "Google推出新款智慧眼鏡對競爭對手構成威脅，對Alphabet為具體業務拓展利多。",
+        "summary": "Meta面臨歐洲法律挫折，同時面臨Google智慧眼鏡新產品的威脅，導致Meta股價走低。",
+        "reason": "Google推出新智慧眼鏡對競爭對手構成威脅，屬新產品業務利多。",
         "source": "Benzinga",
         "url": "https://www.benzinga.com/markets/tech/26/12/64046128/meta-stock-down-with-european-legal-setbacks-new-google-smart-glasses-threat",
         "basis": "標題",
@@ -2217,30 +2228,19 @@
         "code": "GOOGL",
         "name": "Alphabet Inc.",
         "sentiment": "利多",
-        "summary": "Alphabet自12月9日起在全球推出Gemini商業智慧體，可串接微軟、Salesforce等平台，並與MIT簽署多年量子運算協議。此外比利時當局駁回其數據中心許可，而澳洲監管機構則針對青少年社群禁令加強對Google的審查。",
-        "reason": "公司正式在全球推出Gemini商務代理並與MIT簽訂量子運算商業合約，為具體產品上線與重大合作利多。",
+        "summary": "Alphabet啟動Gemini商業代理全球部署並支援多個主流平台，旗下Google量子AI亦與MIT簽署多年商用系統協議。不過比利時當局因能源與環保問題駁回其資料中心許可。",
+        "reason": "Gemini商業代理全球發布及與MIT簽訂商用量子計算協議，屬於具體商業進展與利多。",
         "source": "TradingView",
         "url": "https://www.tradingview.com/news/tradingview:f66feedab5030:0-key-facts-alphabet-posts-112b-profit-gemini-rollout-permit-rejected/",
         "basis": "原文",
         "duplicates": 0
       },
       {
-        "code": "AMZN",
-        "name": "Amazon.com, Inc.",
-        "sentiment": "利多",
-        "summary": "亞馬遜計劃推出多款AI驅動設備，將Alexa應用延伸至家庭以外的場景。",
-        "reason": "公司規劃推出多款新AI設備擴大生態圈，屬於具體產品發展利多。",
-        "source": "Seeking Alpha",
-        "url": "https://seekingalpha.com/news/4681137-amazon-plans-multiple-ai-powered-devices-to-take-alexa-beyond-the-home",
-        "basis": "標題",
-        "duplicates": 0
-      },
-      {
         "code": "META",
         "name": "Meta Platforms, Inc.",
         "sentiment": "利空",
-        "summary": "Meta股價走低，受到在歐洲面臨法律挫折以及Google新款智慧眼鏡帶來的競爭威脅所影響。",
-        "reason": "面臨歐洲法規挫折及對手新硬體威脅，對Meta營運構成實質利空。",
+        "summary": "Meta因歐洲法律挫折及Google新智慧眼鏡帶來的競爭威脅，導致股價走跌。",
+        "reason": "Meta遭遇歐洲法律挫折且面臨競品威脅，對營運與股價構成利空。",
         "source": "Benzinga",
         "url": "https://www.benzinga.com/markets/tech/26/12/64046128/meta-stock-down-with-european-legal-setbacks-new-google-smart-glasses-threat",
         "basis": "標題",
@@ -2249,20 +2249,20 @@
       {
         "code": "META",
         "name": "Meta Platforms, Inc.",
-        "sentiment": "利空",
-        "summary": "報導提醒投資人注意Meta Platforms的增資計畫以及自由現金流轉負的風險。",
-        "reason": "增資計畫潛在稀釋股權且自由現金流轉負，屬於財務面利空事件。",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ25ISm9JZ0YzT01la1VaSFVqR21wUUtXRE80OWg4TDF0QmwzOWF6MlNiNkM3YW5Hck4wNWJ0VlRYVjVESmdOcEh5Wk82d25yb1VONGZDSnlxY3hwTkE3QU9EU081am5vME03SGFISHU1M3hHeVZ1RkcwdGlkemYwaW1uVjFVa2ZtVURzeWI0clNUa0ZUNzBwbGdUU0xoVFJHWjBWa25mYjlSQVct?oc=5",
-        "basis": "標題",
+        "sentiment": "利多",
+        "summary": "Meta的Muse AI助理已擴展至歐盟27國，並宣布進一步推廣至台灣、韓國及紐西蘭。截至12月8日累計下載量達3510萬次，Jefferies維持其875美元目標價。",
+        "reason": "Muse AI應用程式成功擴大國際市場且下載量大幅成長，屬於具體利多事件。",
+        "source": "Proactive financial news",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103349/meta-s-muse-ai-app-gains-momentum-after-eu-expansion-jefferies-says-1103349.html",
+        "basis": "原文",
         "duplicates": 0
       },
       {
         "code": "META",
         "name": "Meta Platforms, Inc.",
         "sentiment": "利空",
-        "summary": "Meta在歐盟數據爭議的訴訟中敗訴，法院確認了歐盟監管機構的監管權力。",
-        "reason": "歐盟數據隱私訴訟敗訴，監管風險與合規成本上升，為具體訴訟利空。",
+        "summary": "歐盟法院在一項數據爭議中做出對Meta不利的判決，確認了歐盟監管機構的監管權力。",
+        "reason": "訴訟監管挫敗不利於公司歐盟地區業務拓展與合規成本，判為利空。",
         "source": "Reuters",
         "url": "https://www.reuters.com/world/meta-loses-court-fight-data-spat-with-eu-antitrust-regulators-2026-12-10/",
         "basis": "標題",
@@ -2272,8 +2272,8 @@
         "code": "INTC",
         "name": "Intel Corporation",
         "sentiment": "利空",
-        "summary": "SueWallSt通知英特爾投資人，已就公司涉及虛假陳述PC需求提起集體訴訟。訴狀指控英特爾預測客戶端部門成長，但合作夥伴實則囤積大量未售庫存，導致第三季CCPG營收季減9%至81億美元。",
-        "reason": "遭投資人提起證券詐欺集體訴訟，指控虛報PC需求，為具體法律訴訟利空。",
+        "summary": "英特爾因涉嫌誤導PC需求面臨證券集體訴訟，指控稱其預測客戶端營收成長，但通路夥伴實則堆積大量未售庫存。第三季CCPG營收季減約8億美元至81億美元，導致股價曾重挫近30%。",
+        "reason": "面臨具體證券詐欺集體訴訟指控，指稱公司虛報PC需求前景，屬利空事件。",
         "source": "PR Newswire",
         "url": "https://www.prnewswire.com/news-releases/intc-shareholder-alert-intel-corporation-securities-class-action-lawsuit---investors-with-losses-may-contact-suewallst-302961803.html",
         "basis": "原文",
@@ -2283,21 +2283,10 @@
         "code": "HOOD",
         "name": "Robinhood Markets, Inc.",
         "sentiment": "利多",
-        "summary": "Robinhood推出加密貨幣永續期貨交易，市場探討此舉是否能帶動其營收回升。",
-        "reason": "公司推出加密貨幣永續期貨新產品服務，屬於業務擴展利多。",
+        "summary": "Robinhood在美國推出加密貨幣永續期貨合約交易，支援比特幣與以太幣高達10倍槓桿交易，並於2026年底前提供促銷交易手續費。該新產品有助於拓展衍生品業務並分散營收來源。",
+        "reason": "推出加密貨幣永續合約新金融產品與服務，擴增業務動能，屬具體利多。",
         "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1d4MWR2Q0JnV2hVektRWXlkRDZBUzJnSzZwRHdPUk9MSFJzbTBxU243SjRlWUFxeVhpS3plMWxTN2FINTZWYnlkVl9JZnAyNFFkeDdHOUMtSFE2dDZBRV8zcnBBazl2MGdiNWlUMEVNTDkwQWJsOENHNnBqMEhoa2lzS1czcWstZ3JYU2RlOHhvWW12Z0ZseFhOcFRGNlBKeENXWXFWV082ejQ4U1BOTmlZS0J2VG8zc1J6YQ?oc=5",
-        "basis": "標題",
-        "duplicates": 0
-      },
-      {
-        "code": "NFLX",
-        "name": "Netflix, Inc.",
-        "sentiment": "利多",
-        "summary": "Netflix共同執行長Ted Sarandos表示，最新一輪調價後訂閱用戶並未流失，第三季解約率同比改善且優於預期。第三季營收年增12%至128.7億美元，營業利益率達34.6%，公司預估第四季營收將增長11.5%。",
-        "reason": "第三季財報解約率優於預期、營收增長且證實漲價後訂戶留存良好，為具體營運利多。",
-        "source": "BigGo Finance",
-        "url": "https://finance.biggo.com/news/e5c6bc25-a5e5-4dd3-8806-09a24d83e2b2",
+        "url": "https://www.tradingview.com/news/zacks:94cf0f341094b:0-robinhood-launches-crypto-perpetual-futures-can-revenues-rebound/",
         "basis": "原文",
         "duplicates": 0
       },
@@ -2305,8 +2294,8 @@
         "code": "COST",
         "name": "Costco Wholesale Corporation",
         "sentiment": "利多",
-        "summary": "好市多將於週四盤後公布財報，上週已公布第一季淨銷售額成長12.7%至743.6億美元，同店銷售年增11%。此外11月淨銷售額增長近12%至264.5億美元，數位銷售年增18.2%。",
-        "reason": "已公布具體第一季及11月淨銷售額雙位數強勁成長，為具體營收利多。",
+        "summary": "好市多上週公布第一季淨銷售額年增12.7%至743.6億美元，同店銷售年增11%。11月淨銷售額年增近12%達264.5億美元，數位銷售大增18.2%，市場預期Q1總營收將超越預估。",
+        "reason": "公司公布第一季淨銷售額成長12.7%、11月銷售大增12%，具體業績數據強勁，屬利多。",
         "source": "TradingView",
         "url": "https://www.tradingview.com/news/zacks:c8ce6bc04094b:0-is-costco-stock-a-buy-ahead-of-q1-earnings/",
         "basis": "原文",
@@ -2316,19 +2305,19 @@
         "code": "MP",
         "name": "MP Materials Corp.",
         "sentiment": "利多",
-        "summary": "五角大廈在緊急情況下將豁免中國關鍵礦物禁令，引發稀土股波動。MP Materials財務長表示客戶採購模式已徹底轉變，公司第三季完成通用汽車的磁鐵驗證，並將於本季開始認列營收，第三季營收年增176%至1.477億美元。",
-        "reason": "完成通用汽車磁鐵驗證並開始認列營收，且公布第三季營收暴增176%，為具體營運利多。",
-        "source": "TIKR.com",
-        "url": "https://www.tikr.com/blog/buyers-are-never-putting-humpty-dumpty-back-together-in-rare-earths-says-a-mp-materials-cfo-good-news-for-pricing?",
+        "summary": "MP Materials執行長James Litinsky表示最新季度產量、營收及獲利均展現強勁成長，並完成與通用汽車（GM）的磁鐵認證里程碑，視為業務轉折點。",
+        "reason": "公司確認產量與財報強勁成長，且正式通過通用汽車磁鐵認證，屬具體業務利多。",
+        "source": "Kalkine Media",
+        "url": "https://kalkinemedia.com/us/stocks/metal-and-mining/what-did-mp-materials-nysemp-report-for-rare-earth-output",
         "basis": "原文",
-        "duplicates": 1
+        "duplicates": 0
       },
       {
         "code": "WDC",
         "name": "Western Digital Corporation",
         "sentiment": "利多",
-        "summary": "威騰電子執行長陳偉良表示大客戶需求未見放緩，大型雲端業者更要求將供應合約延長至2031年。前五大客戶對2028年以前的資料中心資本支出規劃依然堅定，摩根士丹利指出客戶正加碼下單並支付溢價以提前出貨。",
-        "reason": "管理層宣布客戶簽約能見度延長至2031年且需求強勁擴大，為具體營運利多。",
+        "summary": "Western Digital執行長Irving Tan表示主要客戶需求毫無放緩，超大規模客戶資料中心至2028年資本支出計畫穩固，甚至有客戶洽談長達至2031年的長期硬碟供應合約。",
+        "reason": "執行長公開具體說明大客戶訂單穩固且洽談至2031年長期合約，屬營運具體利多。",
         "source": "TradingView",
         "url": "https://www.tradingview.com/news/invezz:80ee336d7094b:0-why-is-western-digital-stock-gaining-today/",
         "basis": "原文",
@@ -2338,8 +2327,8 @@
         "code": "MU",
         "name": "Micron Technology, Inc.",
         "sentiment": "利多",
-        "summary": "美光科技股價大漲11.13%收在739.08美元。先前因晶片法案限制的兩年庫藏股禁令正式解除，市場預期美光將啟動回購計畫，且財務長已暗示正在規劃中；公司將於12月17日公布第一財季業績。",
-        "reason": "政府庫藏股禁令正式到期解除，公司具備買回自家股份法規資格，為具體利多事件。",
+        "summary": "晶片法案對美光科技兩年庫藏股回購限制已正式到期，美光獲准重啟股票回購，華爾街分析師預期其未來一年可能執行高達1300億美元的回購計畫，公司股價大漲11.13%。",
+        "reason": "政府回購禁令正式到期解除，公司具備重啟巨額庫藏股回購資格，屬重大財務利多。",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-soars-ahead-003331084.html",
         "basis": "原文",
@@ -2349,10 +2338,21 @@
         "code": "RKLB",
         "name": "Rocket Lab Corporation",
         "sentiment": "利多",
-        "summary": "Rocket Lab第三季營收達創紀錄的2.68億美元，在手訂單累積達35.7億美元。執行長表示收購Iridium的交易已獲股東批准且全額融資到位，無需額外募集資金即可完成交易。",
-        "reason": "收購案已獲股東通過且完成全額融資，確定不需額外募資稀釋股權，為具體併購進展利多。",
+        "summary": "Rocket Lab執行長表示併購Iridium Communications的交易已獲全額融資，且Iridium股東已批准該案，公司無須額外籌資即可完成交易。",
+        "reason": "重大併購案獲得全額融資且獲標的股東批准，不需增資稀釋，屬重大具體利多。",
         "source": "24/7 Wall St.",
         "url": "https://247wallst.com/investing/2026/12/10/one-iridium-twist-could-turn-rocket-lab-into-a-100-stock-in-2027/",
+        "basis": "原文",
+        "duplicates": 0
+      },
+      {
+        "code": "RKLB",
+        "name": "Rocket Lab Corporation",
+        "sentiment": "利空",
+        "summary": "Rocket Lab因燃料槽頂蓋製造缺陷，確認Neutron火箭的首次亮相推遲至2027年，延後了未來的營收成長動能，同時引發市場對研發成本與內部人賣股的關注。",
+        "reason": "新型Neutron火箭因製造缺陷確定延後發射，延宕核心業務發展，屬具體利空。",
+        "source": "MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/price-rocket-lab-nasdaq-rklb-stock-jumps-16-heres-what-happened-2026-12-09/",
         "basis": "原文",
         "duplicates": 0
       },
@@ -2360,8 +2360,8 @@
         "code": "MRVL",
         "name": "Marvell Technology, Inc.",
         "sentiment": "利空",
-        "summary": "Marvell股價在週四盤前下跌超過2%，主因市場衡量其斥資1150億美元收購Lumentum的計畫，執行長Matt Murphy近期亦出面為此收購案辯護。",
-        "reason": "計劃進行高達1150億美元的巨額收購引發市場疑慮，為實質重大併購利空。",
+        "summary": "Marvell股價在週四盤前下跌超過2%，主因市場對其計畫以1150億美元收購Lumentum Holdings進行風險評估，執行長Matt Murphy對併購案出面辯護。",
+        "reason": "巨額併購案引起市場資金擔憂與股價修正，屬併購不確定性帶來的利空反應。",
         "source": "TradingView",
         "url": "https://www.tradingview.com/news/benzinga:585123e81094b:0-marvell-technology-stock-is-falling-thursday-what-s-going-on/",
         "basis": "原文",
@@ -2371,30 +2371,19 @@
         "code": "COIN",
         "name": "Coinbase Global, Inc.",
         "sentiment": "利多",
-        "summary": "Coinbase股價週三上漲8.84%收在107.39美元。公司加入Solana後量子工作小組以防範量子密碼威脅，同時升級Coinbase One信用卡回饋方案，首度允許用戶透過消費賺取股票與ETF獎勵。",
-        "reason": "加入後量子防護聯盟並推出首創信用卡賺取股票及ETF回饋新功能，為具體產品合作利多。",
+        "summary": "Coinbase加入Solana抗量子密碼學工作小組以強化安全防禦，並升級Coinbase One卡，首度允許用戶消費賺取股票與ETF獎勵，推進萬能交易所策略。",
+        "reason": "推出信用卡獲取股票/ETF回饋之新產品服務並參與抗量子安全合作，屬營運具體利多。",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-coin-winning-big-propelled-003119665.html",
-        "basis": "原文",
-        "duplicates": 0
-      },
-      {
-        "code": "COIN",
-        "name": "Coinbase Global, Inc.",
-        "sentiment": "利多",
-        "summary": "Coinbase宣布平台存放的比特幣將於2027年1月19日前達到100%抗量子及防禦已知密碼學攻擊。COIN股價週四盤前下跌2.97%至104.20美元。",
-        "reason": "正式宣布平台資產全面抗量子升級時程表，為具體資安技術進展利多。",
-        "source": "Seeking Alpha",
-        "url": "https://seekingalpha.com/news/4681203-coinbase-expects-100-of-bitcoin-it-stores-to-be-quantum-ready-by-january-19",
         "basis": "原文",
         "duplicates": 2
       },
       {
         "code": "2382",
         "name": "廣達",
-        "sentiment": "利多",
-        "summary": "廣達11月營收達3702億元，年增91.9%，創下歷年同期最高紀錄，前兩個月累計達7235億元。高單價AI伺服器整機出貨使第三季營業利益達322億元，公司正與客戶協商於次世代機櫃導入更多客戶供料以改善毛利率。",
-        "reason": "公布11月營收達3702億元年增91.9%創歷年同期新高，為具體營收利多。",
+        "sentiment": "利空",
+        "summary": "廣達11月營收年增91.9%達3702億元，但前兩月營收步調放緩。第三季營業利益為322億元季減6%，營益率由3.30%降至2.89%，高價零件材料成本稀釋整體獲利率。",
+        "reason": "第三季營業利益季減且營益率下滑，整機出貨成本稀釋毛利，屬營運獲利面利空。",
         "source": "鉅亨網",
         "url": "https://news.cnyes.com/news/id/6689515",
         "basis": "原文",
@@ -2404,8 +2393,19 @@
         "code": "3231",
         "name": "緯創",
         "sentiment": "利多",
-        "summary": "緯創11月營收達5609億元，年增99.9%，創下單月歷史新高，10與11月合計達9635億元。第三季營業利益達487億元季增46%，營益率由3.74%提高至4.24%，受惠於AI伺服器帶動獲利顯著改善。",
-        "reason": "公布11月營收年增99.9%創歷史新高且第三季獲利大增，為具體營運利多。",
+        "summary": "緯創第三季歸屬母公司淨利184億元創單季新高，每股盈餘5.74元；11月營收首度突破5000億元大關年增99.8%。董事會並通過新增約134億元資本支出以擴充AI伺服器產能。",
+        "reason": "第三季獲利創單季歷史新高且董事會通過134億元擴產資本支出，屬具體重大利多。",
+        "source": "UDN",
+        "url": "https://udn.com/news/story/7255/9932985?from=udn-relatednews_ch2",
+        "basis": "原文",
+        "duplicates": 0
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "sentiment": "利多",
+        "summary": "緯創11月營收達5609億元創單月新高，10與11月平均月營收較第三季成長26%。第三季營業利益為487億元季增約46%，營益率自3.74%提高至4.24%，展現營收與獲利同步成長動能。",
+        "reason": "單月營收創歷史新高且第三季營業利益與營益率雙雙大幅成長，屬營運實質利多。",
         "source": "鉅亨網",
         "url": "https://news.cnyes.com/news/id/6689515",
         "basis": "原文",
@@ -2415,144 +2415,17 @@
         "code": "1802",
         "name": "台玻",
         "sentiment": "利多",
-        "summary": "台玻11月營收再創新高，股價爆量攻上漲停板，市場全面解析其AI玻纖布成長動能。",
-        "reason": "標題提及11月營收再創新高，為具體營收利多事件。",
-        "source": "永豐金證券",
-        "url": "https://www.sinotrade.com.tw/richclub/StockWiki/%E5%8F%B0%E7%8E%BB-1802-%E5%81%9A%E4%BB%80%E9%BA%BC--11%E6%9C%88%E7%87%9F%E6%94%B6%E5%86%8D%E5%89%B5%E6%96%B0%E9%AB%98-%E8%82%A1%E5%83%B9%E7%88%86%E9%87%8F%E6%94%BB%E6%BC%B2%E5%81%9C-AI%E7%8E%BB%E7%BA%96%E5%B8%83%E6%88%90%E9%95%B7%E5%8B%95%E8%83%BD%E5%85%A8%E8%A7%A3%E6%9E%90-6af57066b8987325d49e29b0",
+        "summary": "台玻10日盤中爆出逾23萬張巨量，名列成交量第五大。基本面受惠AI與智能產業帶動玻纖布需求，2026年11月合併營收達56.83億元、年增57.58%，創下歷史新高紀錄。",
+        "reason": "11月合併營收年增57.58%創歷史新高，具體營收利多帶動量價齊揚。",
+        "source": "CMoney投資網誌",
+        "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-790a8626-f466-11f1-96cd-a71eef7bf402",
         "basis": "原文",
-        "duplicates": 4
+        "duplicates": 3
       }
     ]
   },
   "world_news": {
-    "status": "ok",
-    "categories": {
-      "AI": [
-        {
-          "title_zh": "輝達將執行長黃仁勳薪資砍至 1 美元並在文件中標註新風險",
-          "summary": "輝達將執行長黃仁勳的薪資調降至 1 美元，並在文件中標註了新的風險。",
-          "why": "這項人事與財務變動凸顯了輝達面臨的治理與合規挑戰，可能影響投資人對該公司管理層與營運風險的評估。",
-          "supported": true,
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-          "basis": "標題",
-          "source_count": 8
-        },
-        {
-          "title_zh": "輝達執行長黃仁勳 10 天內第三度出席國會聽證會",
-          "summary": "輝達執行長黃仁勳將於週四出席眾議院常設情報委員會的閉門聽證會，議員希望就其與涉嫌中國間諜關係及先進 AI 晶片轉運中國一事取得更多答案。黃仁勳上週在聽證會上曾多次表示「不記得」或「不知道」，此次將面臨來自輝達總法律顧問證詞矛盾及聯邦刑事指控等新問題的質問。眾議員期望釐清黃仁勳與前 Megaspeed 執行長 Alice Huang 之間的對話內容，並追查是否曾涉嫌影響美國總統川普的出口管制政策。",
-          "why": "此事件涉及美國國家安全、AI 晶片出口管制以及輝達高層的政治與商業聯繫，可能對輝達的公司治理與股價走勢造成直接衝擊。",
-          "supported": true,
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-          "basis": "原文",
-          "source_count": 5
-        },
-        {
-          "title_zh": "輝達剛提交延遲的季度財務報告",
-          "summary": "輝達剛剛提交了其延遲的季度財務報告。",
-          "why": "財報的公布有助於投資人了解輝達最新的財務狀況與營運表現，可能影響相關供應鏈與半導體類股的市場信心。",
-          "supported": true,
-          "source": "Axios",
-          "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
-          "basis": "標題",
-          "source_count": 4
-        },
-        {
-          "title_zh": "受輝達撙節措施影響，Nscale 的 Anthropic 資料中心專案暫停",
-          "summary": "受輝達的撙節措施影響，Nscale 的 Anthropic 資料中心專案目前暫停。",
-          "why": "這顯示輝達的資本支出策略緊縮已開始波及下游資料中心與 AI 基礎設施相關企業。",
-          "supported": true,
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-          "basis": "標題",
-          "source_count": 3
-        }
-      ],
-      "半導體": [
-        {
-          "title_zh": "在 AI 晶片需求保持強勁下，台積電 11 月銷售額躍升",
-          "summary": "台積電週四公布 11 月營收為新台幣 5,619.1 億元（折合 170 億美元），較去年同期成長 63.5%，較上月減少 4.3%。公司表示，今年前 11 個月的累計營收較去年同期增加 45.3%，達到新台幣 5,047.52 億元。這些數字反映出全球對人工智慧晶片的持續需求，台積電的主要客戶包括輝達與蘋果。",
-          "why": "台積電強勁的營收數據證明了 AI 與高效能運算需求維持高檔，對台灣半導體供應鏈及相關科技股具有正面指引作用。",
-          "supported": true,
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-          "basis": "原文",
-          "source_count": 6
-        },
-        {
-          "title_zh": "台灣部會駁斥台積電創辦人張忠謀的缺電說法",
-          "summary": "台積電創辦人張忠謀近期向《哈佛商業評論》表示，該公司亞利桑那州廠的單位成本大約是台灣的兩倍，且台積電將更多產能移往海外主要是因為台灣面臨缺電問題。",
-          "why": "此言論觸及台灣的能源政策與半導體在地緣政治下的產能布局，可能影響台灣國內政策辯論及台積電的全球布局策略。",
-          "supported": true,
-          "source": "digitimes",
-          "url": "https://www.digitimes.com/news/a20261210PD235/tsmc-taiwan-morris-chang-moea-government.html",
-          "basis": "原文",
-          "source_count": 5
-        },
-        {
-          "title_zh": "Rapidus 攜手輝達挑戰台積電——獲日本支持的新創公司將專注於速度而非產量",
-          "summary": "獲得日本政府與私人投資者數十億美元資助的日本晶片代工新創公司 Rapidus 宣布，計畫在輝達的協助下部署工廠的數位雙生系統。這項名為 Rapidus DREAM 的計畫旨在提高開發與生產週期，以挑戰台積電在晶片製造領域的龍頭地位。該公司執行長小池淳義表示，目標是以全球最快的速度製造晶片，並透過虛擬環境中的模擬來減少試錯時間，預計將部分採用輝達的 Omniverse 平台技術。",
-          "why": "Rapidus 結合輝達技術試圖打造 AI 原生晶圓廠並縮短生產週期，若成功可能在未來對台積電在先進製程與代工市場的優勢構成潛在競爭威脅。",
-          "supported": true,
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
-          "basis": "原文",
-          "source_count": 2
-        },
-        {
-          "title_zh": "受 AI 與半導體需求加速推動，精誠資訊營收創下歷史新高",
-          "summary": "精誠資訊公布 2026 年 11 月及前 11 個月的合併營收皆創下歷史新高，主要受到半導體產業持續擴張、海外投資部署以及人工智慧運算需求上升的推動。",
-          "why": "此消息反映出 AI 與半導體產業的強勁需求外溢至資訊服務與軟體整合商，對精誠資訊及相關 IT 服務產業營運具正面效益。",
-          "supported": true,
-          "source": "digitimes",
-          "url": "https://www.digitimes.com/news/a20261209PD243/systex-revenue-demand-infrastructure-2026.html",
-          "basis": "原文",
-          "source_count": 2
-        }
-      ],
-      "政策": [
-        {
-          "title_zh": "國會試圖在年底立法卡關之際強行通過晶片出口管制措施",
-          "summary": "美國國會正試圖在面臨年底議事卡關及政府關閉危機的同時，將一組備受關注的晶片出口管制法案推進至年度國防授權法案（NDAA）中。年度國防授權法案已連續 60 多年每年都獲通過，但今年因未竟事務堆積及跨院派系齟齬而陷入僵局。這些名為 MATCH Act、AI Overwatch Act 與 Chip Security Act 的出口管制條文，旨在對 AI 晶片、晶片製造設備及遠端運算存取施加新限制，其命運取決於國會在期限前能否達成協議。",
-          "why": "這些出口管制法案若隨國防授權法案通過，將進一步緊縮 AI 晶片與半導體設備的出口，直接衝擊輝達、艾司摩爾（ASML）及整體半導體供應鏈。",
-          "supported": true,
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-          "basis": "原文",
-          "source_count": 5
-        },
-        {
-          "title_zh": "美擬收緊晶片設備出口管制，ASML：恐傷美歐互信、反讓中國受益",
-          "summary": "荷蘭晶片設備大廠艾司摩爾（ASML）9 日警告，美國國會正在推動的更嚴格出口管制法案可能對其在中國業務造成非預期後果並波及半導體生態系。被納入國防授權法案草案的 MATCH Act 要求盟友同步收緊晶片製造設備管制，可能進一步限制 ASML 出口至中國的 DUV 設備與維修服務。ASML 指出過度管制可能削弱美歐信任並讓中國受益，荷蘭政府也準備派員赴美遊說與在 G20 峰會向美方提出反對。",
-          "why": "此法案若實施將直接限制艾司摩爾（ASML）在中國的設備銷售與售後服務，對歐洲半導體設備商及其中國客戶的營運將產生重大衝擊。",
-          "supported": true,
-          "source": "TechNews 科技新報",
-          "url": "https://technews.tw/2026/12/10/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls/",
-          "basis": "原文",
-          "source_count": 2
-        },
-        {
-          "title_zh": "盧比歐呼籲審查向中國轉移 AI 晶片的情況",
-          "summary": "盧比歐呼籲審查向中國轉移 AI 晶片的情況。",
-          "why": "此舉凸顯美國政界對 AI 晶片流向中國的持續關注與監管壓力，可能促使更嚴格的出口審查並影響相關科技企業的出口業務。",
-          "supported": true,
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk5lWDdIazdpOGFjREVLM1BrSUVPYXRHd3FqUVJMbGtsOFpUWVVxcmtva3ViVU5ucllIVnl6bWRWQ2hraGtSeVNlVHFCVHlWY1M4VHVwTkhGN0tCcHM4a0xLQkZDMU9JYlRtR1h2di1ueGw5RjJNSUlveEh3UjNXU0oxazMtSjhKM0hTSExDZUZnT1JnaWVIMjAwSU9lbXhmU0JuYUZrRGYxNVhQSTRjTkdR?oc=5",
-          "basis": "標題",
-          "source_count": 2
-        },
-        {
-          "title_zh": "歐巴馬：相信中美在人工智慧問題上能找到共同點- 紐約時報中文網",
-          "summary": "歐巴馬表示相信中美在人工智慧問題上能找到共同點。",
-          "why": "此說法反映美中雙方在人工智慧領域尋求合作或對話的可能方向，對全球科技政策與地緣政治走向具參考價值。",
-          "supported": true,
-          "source": "纽约时报中文网",
-          "url": "https://cn.nytimes.com/opinion/20261210/ezra-klein-podcast-barack-obama-takeaways/zh-hant/",
-          "basis": "標題",
-          "source_count": 1
-        }
-      ]
-    }
+    "status": "failed",
+    "message": "RuntimeError: 所有模型都失敗"
   }
 }
