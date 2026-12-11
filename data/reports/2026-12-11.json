@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 09:27",
+  "generated_at": "2026-12-11 20:00",
   "sheet_errors": [],
   "us_indices": {
     "status": "ok",
@@ -30,7 +30,7 @@
   },
   "ma_tracking": {
     "status": "ok",
-    "data_date": "2026-12-10",
+    "data_date": "2026-12-11",
     "is_new_trading_day": true,
     "items": [
       {
@@ -42,49 +42,49 @@
         "term": "短期",
         "sma": 64.65,
         "distance": 6.18,
-        "volume": 4787987,
+        "volume": 4835100,
         "volume_unit": "",
-        "volume_ratio": 0.98,
+        "volume_ratio": 0.99,
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "已站上均線，維持追蹤",
+        "reason": "",
         "others": []
       },
       {
         "code": "DXD",
         "name": "ProShares UltraShort Dow30",
         "date": "2026-12-10",
-        "close": 38.71,
+        "close": 38.73,
         "sma_days": 19,
         "term": "短期",
         "sma": 36.89,
-        "distance": 4.93,
-        "volume": 245400,
+        "distance": 4.98,
+        "volume": 245600,
         "volume_unit": "",
         "volume_ratio": 0.28,
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "已站上均線，維持追蹤",
+        "reason": "",
         "others": []
       },
       {
         "code": "PSQ",
         "name": "ProShares Short QQQ",
         "date": "2026-12-10",
-        "close": 28.73,
+        "close": 28.72,
         "sma_days": 18,
         "term": "短期",
         "sma": 28.02,
-        "distance": 2.5,
-        "volume": 11711390,
+        "distance": 2.49,
+        "volume": 11757000,
         "volume_unit": "",
         "volume_ratio": 0.75,
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "已站上均線，維持追蹤",
+        "reason": "",
         "others": [
           {
             "days": 60,
@@ -97,18 +97,18 @@
         "code": "NVO",
         "name": "Novo Nordisk A/S",
         "date": "2026-12-10",
-        "close": 40.56,
+        "close": 40.57,
         "sma_days": 26,
         "term": "短期",
         "sma": 40.69,
-        "distance": -0.3,
-        "volume": 11724393,
+        "distance": -0.28,
+        "volume": 11730400,
         "volume_unit": "",
         "volume_ratio": 1.0,
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "reason": "",
         "others": [
           {
             "days": 57,
@@ -121,18 +121,18 @@
         "code": "NFLX",
         "name": "Netflix, Inc.",
         "date": "2026-12-10",
-        "close": 60.0,
+        "close": 59.99,
         "sma_days": 23,
         "term": "短期",
         "sma": 60.36,
-        "distance": -0.6,
-        "volume": 35448998,
+        "distance": -0.61,
+        "volume": 35561000,
         "volume_unit": "",
-        "volume_ratio": 0.95,
+        "volume_ratio": 0.96,
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "reason": "",
         "others": [
           {
             "days": 65,
@@ -145,18 +145,18 @@
         "code": "AAPL",
         "name": "Apple Inc.",
         "date": "2026-12-10",
-        "close": 341.39,
+        "close": 341.43,
         "sma_days": 58,
         "term": "長期",
         "sma": 344.55,
-        "distance": -0.92,
-        "volume": 38426045,
+        "distance": -0.9,
+        "volume": 40205300,
         "volume_unit": "",
-        "volume_ratio": 0.93,
+        "volume_ratio": 0.97,
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "reason": "",
         "others": [
           {
             "days": 19,
@@ -169,60 +169,36 @@
         "code": "MRVL",
         "name": "Marvell Technology, Inc.",
         "date": "2026-12-10",
-        "close": 145.23,
+        "close": 145.17,
         "sma_days": 25,
         "term": "短期",
-        "sma": 147.22,
-        "distance": -1.35,
-        "volume": 21452136,
+        "sma": 147.21,
+        "distance": -1.39,
+        "volume": 21545500,
         "volume_unit": "",
         "volume_ratio": 0.74,
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤",
-        "others": []
-      },
-      {
-        "code": "1802",
-        "name": "台玻",
-        "date": "2026-12-10",
-        "close": 64.6,
-        "sma_days": 23,
-        "term": "短期",
-        "sma": 65.49,
-        "distance": -1.36,
-        "volume": 241607,
-        "volume_unit": "張",
-        "volume_ratio": 1.2,
-        "state": "追蹤中",
-        "start_date": "2026-12-10",
-        "days_tracked": 1,
         "reason": "",
-        "others": [
-          {
-            "days": 58,
-            "sma": 63.67,
-            "position": "下方"
-          }
-        ]
+        "others": []
       },
       {
         "code": "BJ",
         "name": "BJ's Wholesale Club Holdings, I",
         "date": "2026-12-10",
-        "close": 103.26,
+        "close": 103.23,
         "sma_days": 23,
         "term": "短期",
-        "sma": 105.27,
-        "distance": -1.91,
-        "volume": 1892352,
+        "sma": 105.26,
+        "distance": -1.93,
+        "volume": 1892400,
         "volume_unit": "",
         "volume_ratio": 0.83,
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "reason": "",
         "others": [
           {
             "days": 70,
@@ -235,18 +211,18 @@
         "code": "MP",
         "name": "MP Materials Corp.",
         "date": "2026-12-10",
-        "close": 36.28,
+        "close": 36.29,
         "sma_days": 24,
         "term": "短期",
         "sma": 37.09,
-        "distance": -2.18,
-        "volume": 6830013,
+        "distance": -2.16,
+        "volume": 6838700,
         "volume_unit": "",
         "volume_ratio": 0.99,
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "reason": "",
         "others": [
           {
             "days": 50,
@@ -256,45 +232,21 @@
         ]
       },
       {
-        "code": "3231",
-        "name": "緯創",
-        "date": "2026-12-10",
-        "close": 156.5,
-        "sma_days": 20,
-        "term": "短期",
-        "sma": 160.12,
-        "distance": -2.26,
-        "volume": 16784,
-        "volume_unit": "張",
-        "volume_ratio": 0.65,
-        "state": "追蹤中",
-        "start_date": "2026-12-10",
-        "days_tracked": 1,
-        "reason": "",
-        "others": [
-          {
-            "days": 53,
-            "sma": 174.26,
-            "position": "上方"
-          }
-        ]
-      },
-      {
         "code": "META",
         "name": "Meta Platforms, Inc.",
         "date": "2026-12-10",
-        "close": 649.2,
+        "close": 649.34,
         "sma_days": 69,
         "term": "長期",
         "sma": 664.33,
-        "distance": -2.28,
-        "volume": 14743721,
+        "distance": -2.26,
+        "volume": 14842900,
         "volume_unit": "",
         "volume_ratio": 1.01,
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "reason": "",
         "others": [
           {
             "days": 24,
@@ -307,18 +259,18 @@
         "code": "COST",
         "name": "Costco Wholesale Corporation",
         "date": "2026-12-10",
-        "close": 1066.22,
+        "close": 1066.32,
         "sma_days": 18,
         "term": "短期",
-        "sma": 1092.67,
-        "distance": -2.42,
-        "volume": 2667450,
+        "sma": 1092.68,
+        "distance": -2.41,
+        "volume": 2674100,
         "volume_unit": "",
-        "volume_ratio": 1.05,
+        "volume_ratio": 1.06,
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "reason": "",
         "others": [
           {
             "days": 56,
@@ -328,45 +280,21 @@
         ]
       },
       {
-        "code": "2317",
-        "name": "鴻海",
+        "code": "AMZN",
+        "name": "Amazon.com, Inc.",
         "date": "2026-12-10",
-        "close": 213.0,
-        "sma_days": 18,
-        "term": "短期",
-        "sma": 218.53,
-        "distance": -2.53,
-        "volume": 24877,
-        "volume_unit": "張",
-        "volume_ratio": 0.56,
+        "close": 249.89,
+        "sma_days": 47,
+        "term": "長期",
+        "sma": 256.79,
+        "distance": -2.69,
+        "volume": 35268900,
+        "volume_unit": "",
+        "volume_ratio": 0.82,
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
         "reason": "",
-        "others": [
-          {
-            "days": 57,
-            "sma": 236.92,
-            "position": "上方"
-          }
-        ]
-      },
-      {
-        "code": "AMZN",
-        "name": "Amazon.com, Inc.",
-        "date": "2026-12-10",
-        "close": 249.9,
-        "sma_days": 47,
-        "term": "長期",
-        "sma": 256.79,
-        "distance": -2.68,
-        "volume": 34786659,
-        "volume_unit": "",
-        "volume_ratio": 0.81,
-        "state": "追蹤中",
-        "start_date": "2026-12-10",
-        "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤",
         "others": [
           {
             "days": 19,
@@ -384,18 +312,18 @@
         "code": "AMZN",
         "name": "Amazon.com, Inc.",
         "date": "2026-12-10",
-        "close": 249.9,
+        "close": 249.89,
         "sma_days": 19,
         "term": "短期",
         "sma": 256.82,
-        "distance": -2.69,
-        "volume": 34786659,
+        "distance": -2.7,
+        "volume": 35268900,
         "volume_unit": "",
-        "volume_ratio": 0.81,
+        "volume_ratio": 0.82,
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "reason": "",
         "others": [
           {
             "days": 29,
@@ -413,18 +341,18 @@
         "code": "AAPL",
         "name": "Apple Inc.",
         "date": "2026-12-10",
-        "close": 341.39,
+        "close": 341.43,
         "sma_days": 19,
         "term": "短期",
         "sma": 350.97,
-        "distance": -2.73,
-        "volume": 38426045,
+        "distance": -2.72,
+        "volume": 40205300,
         "volume_unit": "",
-        "volume_ratio": 0.93,
+        "volume_ratio": 0.97,
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "reason": "",
         "others": [
           {
             "days": 58,
@@ -434,228 +362,97 @@
         ]
       },
       {
-        "code": "^DJI",
-        "name": "道瓊",
-        "date": "2026-12-10",
-        "close": 49148.59,
-        "sma_days": 23,
-        "term": "短期",
-        "sma": 50787.48,
-        "distance": -3.23,
-        "volume": 607510691,
-        "volume_unit": "",
-        "volume_ratio": 0.86,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": []
-      },
-      {
-        "code": "GC=F",
-        "name": "黃金期貨",
-        "date": "2026-12-10",
-        "close": 3685.0,
-        "sma_days": 28,
-        "term": "短期",
-        "sma": 3811.89,
-        "distance": -3.33,
-        "volume": 13094,
-        "volume_unit": "",
-        "volume_ratio": 0.07,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": []
-      },
-      {
-        "code": "^GSPC",
-        "name": "S&P 500",
-        "date": "2026-12-10",
-        "close": 7046.57,
-        "sma_days": 23,
-        "term": "短期",
-        "sma": 7329.01,
-        "distance": -3.85,
-        "volume": 3282371000,
-        "volume_unit": "",
-        "volume_ratio": 0.64,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": [
-          {
-            "days": 60,
-            "sma": 7551.02,
-            "position": "上方"
-          }
-        ]
-      },
-      {
-        "code": "GOOGL",
-        "name": "Alphabet Inc.",
-        "date": "2026-12-10",
-        "close": 271.81,
-        "sma_days": 26,
-        "term": "短期",
-        "sma": 284.76,
-        "distance": -4.55,
-        "volume": 34649894,
-        "volume_unit": "",
-        "volume_ratio": 0.94,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": [
-          {
-            "days": 55,
-            "sma": 309.76,
-            "position": "上方"
-          },
-          {
-            "days": 89,
-            "sma": 322.91,
-            "position": "上方"
-          }
-        ]
-      },
-      {
-        "code": "^IXIC",
-        "name": "那斯達克",
-        "date": "2026-12-10",
-        "close": 23334.34,
-        "sma_days": 29,
-        "term": "短期",
-        "sma": 24495.62,
-        "distance": -4.74,
-        "volume": 8123349000,
-        "volume_unit": "",
-        "volume_ratio": 0.85,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": [
-          {
-            "days": 102,
-            "sma": 25842.61,
-            "position": "上方"
-          }
-        ]
-      },
-      {
-        "code": "RKLB",
-        "name": "Rocket Lab Corporation",
-        "date": "2026-12-10",
-        "close": 56.6,
-        "sma_days": 58,
-        "term": "長期",
-        "sma": 59.51,
-        "distance": -4.9,
-        "volume": 12145009,
-        "volume_unit": "",
-        "volume_ratio": 0.85,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": [
-          {
-            "days": 25,
-            "sma": 55.25,
-            "position": "下方"
-          }
-        ]
-      },
-      {
-        "code": "COIN",
-        "name": "Coinbase Global, Inc.",
-        "date": "2026-12-10",
-        "close": 100.54,
-        "sma_days": 20,
-        "term": "短期",
-        "sma": 107.59,
-        "distance": -6.56,
-        "volume": 9586412,
-        "volume_unit": "",
-        "volume_ratio": 0.89,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": [
-          {
-            "days": 63,
-            "sma": 151.22,
-            "position": "上方"
-          }
-        ]
-      },
-      {
-        "code": "QCOM",
-        "name": "QUALCOMM Incorporated",
-        "date": "2026-12-10",
-        "close": 151.93,
+        "code": "2382",
+        "name": "廣達",
+        "date": "2026-12-11",
+        "close": 261.5,
         "sma_days": 17,
         "term": "短期",
-        "sma": 163.6,
-        "distance": -7.13,
-        "volume": 9681118,
-        "volume_unit": "",
-        "volume_ratio": 0.8,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "sma": 269.18,
+        "distance": -2.85,
+        "volume": 8631,
+        "volume_unit": "張",
+        "volume_ratio": 0.66,
+        "state": "追蹤中",
+        "start_date": "2026-12-11",
+        "days_tracked": 1,
+        "reason": "進入 −3%～0% 區間，開始追蹤",
         "others": [
           {
-            "days": 73,
-            "sma": 174.33,
+            "days": 57,
+            "sma": 302.04,
             "position": "上方"
           }
         ]
       },
       {
-        "code": "INTC",
-        "name": "Intel Corporation",
-        "date": "2026-12-10",
-        "close": 53.27,
-        "sma_days": 27,
+        "code": "2317",
+        "name": "鴻海",
+        "date": "2026-12-11",
+        "close": 206.0,
+        "sma_days": 18,
         "term": "短期",
-        "sma": 57.5,
-        "distance": -7.35,
-        "volume": 90102026,
-        "volume_unit": "",
-        "volume_ratio": 0.83,
+        "sma": 217.81,
+        "distance": -5.42,
+        "volume": 33430,
+        "volume_unit": "張",
+        "volume_ratio": 0.76,
         "state": "未追蹤",
-        "start_date": "2026-12-09",
-        "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
-        "others": []
-      },
-      {
-        "code": "MP",
-        "name": "MP Materials Corp.",
-        "date": "2026-12-10",
-        "close": 36.28,
-        "sma_days": 50,
-        "term": "長期",
-        "sma": 39.31,
-        "distance": -7.71,
-        "volume": 6830013,
-        "volume_unit": "",
-        "volume_ratio": 0.99,
-        "state": "未追蹤",
-        "start_date": "2026-12-09",
+        "start_date": "2026-12-10",
         "days_tracked": 2,
         "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
         "others": [
           {
-            "days": 24,
-            "sma": 37.09,
+            "days": 57,
+            "sma": 236.14,
+            "position": "上方"
+          }
+        ]
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "date": "2026-12-11",
+        "close": 149.0,
+        "sma_days": 20,
+        "term": "短期",
+        "sma": 159.03,
+        "distance": -6.3,
+        "volume": 19978,
+        "volume_unit": "張",
+        "volume_ratio": 0.77,
+        "state": "未追蹤",
+        "start_date": "2026-12-10",
+        "days_tracked": 2,
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 53,
+            "sma": 173.68,
+            "position": "上方"
+          }
+        ]
+      },
+      {
+        "code": "1802",
+        "name": "台玻",
+        "date": "2026-12-11",
+        "close": 59.9,
+        "sma_days": 23,
+        "term": "短期",
+        "sma": 65.06,
+        "distance": -7.93,
+        "volume": 186335,
+        "volume_unit": "張",
+        "volume_ratio": 0.98,
+        "state": "未追蹤",
+        "start_date": "2026-12-10",
+        "days_tracked": 2,
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 58,
+            "sma": 63.69,
             "position": "下方"
           }
         ]
@@ -668,14 +465,13 @@
     "total": 45,
     "scanned": 45,
     "summary": {
-      "buy": [
-        "1802 MA58 先買50%"
-      ],
+      "buy": [],
       "sell": [
         "AAPL MA19 假突破出場",
         "HOOD MA23 假突破出場",
         "COST MA18 續跌賣出",
-        "MRVL MA25 假突破出場"
+        "MRVL MA25 假突破出場",
+        "1802 MA58 假突破出場"
       ],
       "watch": [
         "AAPL MA58 明天續跌才賣",
@@ -688,7 +484,7 @@
       ],
       "indicators": [
         {
-          "text": "2330 MACD 今日死亡交叉",
+          "text": "2317 MACD 今日死亡交叉",
           "kind": "sell"
         },
         {
@@ -714,6 +510,10 @@
         {
           "text": "^DJI MACD 今日死亡交叉",
           "kind": "sell"
+        },
+        {
+          "text": "3231 MACD 今日死亡交叉",
+          "kind": "sell"
         }
       ]
     },
@@ -721,9 +521,9 @@
       {
         "code": "2330",
         "name": "台積電",
-        "close": 2110.0,
-        "chg": -0.14,
-        "date": "2026-12-10",
+        "close": 2010.0,
+        "chg": -4.74,
+        "date": "2026-12-11",
         "has_vol": true,
         "rows": [
           {
@@ -731,7 +531,7 @@
             "days": 25,
             "term": "短期",
             "above": false,
-            "dist": -3.93,
+            "dist": -8.28,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -741,7 +541,7 @@
             "days": 64,
             "term": "長期",
             "above": false,
-            "dist": -9.78,
+            "dist": -13.8,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -749,20 +549,20 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 40.8,
-          "dif": -38.18,
-          "dea": -36.18,
-          "hist": -2.0,
+          "rsi": 34.9,
+          "dif": -48.64,
+          "dea": -38.67,
+          "hist": -9.97,
           "hist_grow": true,
-          "cross": "今日死亡交叉"
+          "cross": ""
         }
       },
       {
         "code": "2317",
         "name": "鴻海",
-        "close": 213.0,
-        "chg": -1.16,
-        "date": "2026-12-10",
+        "close": 206.0,
+        "chg": -3.29,
+        "date": "2026-12-11",
         "has_vol": true,
         "rows": [
           {
@@ -770,7 +570,7 @@
             "days": 18,
             "term": "短期",
             "above": false,
-            "dist": -2.53,
+            "dist": -5.42,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -780,7 +580,7 @@
             "days": 57,
             "term": "長期",
             "above": false,
-            "dist": -10.1,
+            "dist": -12.76,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -788,19 +588,19 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 41.8,
-          "dif": -5.11,
-          "dea": -5.3,
-          "hist": 0.18,
-          "hist_grow": false,
-          "cross": ""
+          "rsi": 38.0,
+          "dif": -5.79,
+          "dea": -5.39,
+          "hist": -0.39,
+          "hist_grow": true,
+          "cross": "今日死亡交叉"
         }
       },
       {
         "code": "AAPL",
         "name": "Apple Inc.",
-        "close": 341.39,
-        "chg": -3.09,
+        "close": 341.43,
+        "chg": -3.08,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -809,7 +609,7 @@
             "days": 19,
             "term": "短期",
             "above": false,
-            "dist": -2.73,
+            "dist": -2.72,
             "position": 0,
             "tip": "第3天仍未續漲→假突破，出場",
             "kind": "sell"
@@ -819,7 +619,7 @@
             "days": 58,
             "term": "長期",
             "above": false,
-            "dist": -0.87,
+            "dist": -0.86,
             "position": 100,
             "tip": "均線下方下跌→觀察，明天續跌才賣",
             "kind": "watch"
@@ -836,10 +636,10 @@
           }
         ],
         "ind": {
-          "rsi": 42.8,
+          "rsi": 42.9,
           "dif": 0.69,
           "dea": 1.81,
-          "hist": -1.12,
+          "hist": -1.11,
           "hist_grow": true,
           "cross": ""
         }
@@ -847,8 +647,8 @@
       {
         "code": "NVDA",
         "name": "NVIDIA Corporation",
-        "close": 125.51,
-        "chg": -5.5,
+        "close": 125.57,
+        "chg": -5.46,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -857,7 +657,7 @@
             "days": 24,
             "term": "短期",
             "above": false,
-            "dist": -17.62,
+            "dist": -17.58,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -866,9 +666,9 @@
         "acts": [],
         "ind": {
           "rsi": 31.1,
-          "dif": -15.11,
+          "dif": -15.1,
           "dea": -14.71,
-          "hist": -0.4,
+          "hist": -0.39,
           "hist_grow": true,
           "cross": ""
         }
@@ -876,8 +676,8 @@
       {
         "code": "MSFT",
         "name": "Microsoft Corporation",
-        "close": 441.28,
-        "chg": -3.63,
+        "close": 441.6,
+        "chg": -3.56,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -886,7 +686,7 @@
             "days": 25,
             "term": "短期",
             "above": false,
-            "dist": -10.89,
+            "dist": -10.83,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -896,7 +696,7 @@
             "days": 76,
             "term": "長期",
             "above": false,
-            "dist": -13.09,
+            "dist": -13.03,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -904,10 +704,10 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 32.2,
-          "dif": -16.96,
+          "rsi": 32.3,
+          "dif": -16.93,
           "dea": -13.4,
-          "hist": -3.55,
+          "hist": -3.53,
           "hist_grow": true,
           "cross": ""
         }
@@ -915,8 +715,8 @@
       {
         "code": "TSLA",
         "name": "Tesla, Inc.",
-        "close": 347.78,
-        "chg": -0.36,
+        "close": 347.87,
+        "chg": -0.33,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -925,7 +725,7 @@
             "days": 24,
             "term": "短期",
             "above": false,
-            "dist": -9.63,
+            "dist": -9.61,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -935,7 +735,7 @@
             "days": 53,
             "term": "長期",
             "above": false,
-            "dist": -8.62,
+            "dist": -8.6,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -944,9 +744,9 @@
         "acts": [],
         "ind": {
           "rsi": 38.1,
-          "dif": -3.39,
-          "dea": 2.8,
-          "hist": -6.2,
+          "dif": -3.38,
+          "dea": 2.81,
+          "hist": -6.19,
           "hist_grow": true,
           "cross": ""
         }
@@ -954,8 +754,8 @@
       {
         "code": "GOOGL",
         "name": "Alphabet Inc.",
-        "close": 271.81,
-        "chg": -3.8,
+        "close": 271.98,
+        "chg": -3.74,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -964,7 +764,7 @@
             "days": 26,
             "term": "短期",
             "above": false,
-            "dist": -4.49,
+            "dist": -4.43,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -974,7 +774,7 @@
             "days": 55,
             "term": "長期",
             "above": false,
-            "dist": -12.19,
+            "dist": -12.13,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -984,7 +784,7 @@
             "days": 89,
             "term": "長期",
             "above": false,
-            "dist": -15.75,
+            "dist": -15.7,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -992,10 +792,10 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 38.6,
-          "dif": -5.43,
-          "dea": -6.39,
-          "hist": 0.96,
+          "rsi": 38.7,
+          "dif": -5.41,
+          "dea": -6.38,
+          "hist": 0.97,
           "hist_grow": false,
           "cross": ""
         }
@@ -1003,7 +803,7 @@
       {
         "code": "AMZN",
         "name": "Amazon.com, Inc.",
-        "close": 249.9,
+        "close": 249.89,
         "chg": -2.97,
         "date": "2026-12-10",
         "has_vol": true,
@@ -1013,7 +813,7 @@
             "days": 19,
             "term": "短期",
             "above": false,
-            "dist": -2.69,
+            "dist": -2.7,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1033,7 +833,7 @@
             "days": 47,
             "term": "長期",
             "above": false,
-            "dist": -2.68,
+            "dist": -2.69,
             "position": 100,
             "tip": "均線下方下跌→觀察，明天續跌才賣",
             "kind": "watch"
@@ -1050,7 +850,7 @@
           }
         ],
         "ind": {
-          "rsi": 44.6,
+          "rsi": 44.5,
           "dif": -0.45,
           "dea": 0.06,
           "hist": -0.51,
@@ -1061,8 +861,8 @@
       {
         "code": "META",
         "name": "Meta Platforms, Inc.",
-        "close": 649.2,
-        "chg": -0.3,
+        "close": 649.34,
+        "chg": -0.28,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1071,7 +871,7 @@
             "days": 24,
             "term": "短期",
             "above": true,
-            "dist": 3.7,
+            "dist": 3.72,
             "position": 100,
             "tip": "持有100%",
             "kind": "hold"
@@ -1081,7 +881,7 @@
             "days": 69,
             "term": "長期",
             "above": false,
-            "dist": -2.26,
+            "dist": -2.24,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1090,9 +890,9 @@
         "acts": [],
         "ind": {
           "rsi": 54.0,
-          "dif": 2.62,
-          "dea": -3.59,
-          "hist": 6.21,
+          "dif": 2.63,
+          "dea": -3.58,
+          "hist": 6.22,
           "hist_grow": false,
           "cross": ""
         }
@@ -1100,8 +900,8 @@
       {
         "code": "INTC",
         "name": "Intel Corporation",
-        "close": 53.27,
-        "chg": -7.44,
+        "close": 53.28,
+        "chg": -7.42,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1110,7 +910,7 @@
             "days": 27,
             "term": "短期",
             "above": false,
-            "dist": -7.35,
+            "dist": -7.34,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1129,8 +929,8 @@
       {
         "code": "ORCL",
         "name": "Oracle Corporation",
-        "close": 96.85,
-        "chg": -2.52,
+        "close": 96.76,
+        "chg": -2.61,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1139,7 +939,7 @@
             "days": 19,
             "term": "短期",
             "above": false,
-            "dist": -9.78,
+            "dist": -9.86,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1149,7 +949,7 @@
             "days": 30,
             "term": "短期",
             "above": false,
-            "dist": -14.63,
+            "dist": -14.71,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1157,8 +957,8 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 37.0,
-          "dif": -7.19,
+          "rsi": 36.9,
+          "dif": -7.2,
           "dea": -6.67,
           "hist": -0.53,
           "hist_grow": false,
@@ -1168,8 +968,8 @@
       {
         "code": "AMD",
         "name": "Advanced Micro Devices, Inc.",
-        "close": 407.02,
-        "chg": -7.04,
+        "close": 407.45,
+        "chg": -6.94,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1178,7 +978,7 @@
             "days": 25,
             "term": "短期",
             "above": false,
-            "dist": -12.89,
+            "dist": -12.8,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1188,7 +988,7 @@
             "days": 32,
             "term": "短期",
             "above": false,
-            "dist": -15.04,
+            "dist": -14.96,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1198,7 +998,7 @@
             "days": 104,
             "term": "長期",
             "above": false,
-            "dist": -20.65,
+            "dist": -20.56,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1206,10 +1006,10 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 41.0,
-          "dif": -23.84,
-          "dea": -22.75,
-          "hist": -1.1,
+          "rsi": 41.1,
+          "dif": -23.81,
+          "dea": -22.74,
+          "hist": -1.07,
           "hist_grow": true,
           "cross": "今日死亡交叉"
         }
@@ -1217,8 +1017,8 @@
       {
         "code": "ARM",
         "name": "Arm Holdings plc",
-        "close": 152.16,
-        "chg": -5.57,
+        "close": 152.12,
+        "chg": -5.6,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1227,7 +1027,7 @@
             "days": 20,
             "term": "短期",
             "above": false,
-            "dist": -10.98,
+            "dist": -11.0,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1237,7 +1037,7 @@
             "days": 70,
             "term": "長期",
             "above": false,
-            "dist": -33.06,
+            "dist": -33.08,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1245,10 +1045,10 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 38.7,
-          "dif": -13.36,
+          "rsi": 38.6,
+          "dif": -13.37,
           "dea": -13.96,
-          "hist": 0.6,
+          "hist": 0.59,
           "hist_grow": false,
           "cross": ""
         }
@@ -1256,8 +1056,8 @@
       {
         "code": "ADBE",
         "name": "Adobe Inc.",
-        "close": 204.08,
-        "chg": -1.93,
+        "close": 204.02,
+        "chg": -1.96,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1266,7 +1066,7 @@
             "days": 18,
             "term": "短期",
             "above": false,
-            "dist": -8.79,
+            "dist": -8.81,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1276,7 +1076,7 @@
             "days": 25,
             "term": "短期",
             "above": false,
-            "dist": -10.59,
+            "dist": -10.61,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1286,7 +1086,7 @@
             "days": 63,
             "term": "長期",
             "above": false,
-            "dist": -14.67,
+            "dist": -14.69,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1297,7 +1097,7 @@
           "rsi": 31.0,
           "dif": -8.18,
           "dea": -6.57,
-          "hist": -1.61,
+          "hist": -1.62,
           "hist_grow": true,
           "cross": ""
         }
@@ -1305,8 +1105,8 @@
       {
         "code": "PLTR",
         "name": "Palantir Technologies Inc.",
-        "close": 180.85,
-        "chg": -4.01,
+        "close": 180.87,
+        "chg": -4.0,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1315,7 +1115,7 @@
             "days": 20,
             "term": "短期",
             "above": true,
-            "dist": 6.68,
+            "dist": 6.7,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1325,7 +1125,7 @@
         "ind": {
           "rsi": 54.2,
           "dif": 2.18,
-          "dea": -0.64,
+          "dea": -0.63,
           "hist": 2.82,
           "hist_grow": false,
           "cross": ""
@@ -1378,8 +1178,8 @@
       {
         "code": "ASML",
         "name": "ASML Holding N.V. - New York Re",
-        "close": 1247.3,
-        "chg": -4.73,
+        "close": 1247.01,
+        "chg": -4.75,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1388,7 +1188,7 @@
             "days": 24,
             "term": "短期",
             "above": false,
-            "dist": -9.29,
+            "dist": -9.31,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1398,7 +1198,7 @@
             "days": 51,
             "term": "長期",
             "above": false,
-            "dist": -18.51,
+            "dist": -18.53,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1407,9 +1207,9 @@
         "acts": [],
         "ind": {
           "rsi": 35.2,
-          "dif": -61.59,
-          "dea": -65.51,
-          "hist": 3.92,
+          "dif": -61.61,
+          "dea": -65.52,
+          "hist": 3.91,
           "hist_grow": false,
           "cross": ""
         }
@@ -1417,8 +1217,8 @@
       {
         "code": "NFLX",
         "name": "Netflix, Inc.",
-        "close": 60.0,
-        "chg": 0.1,
+        "close": 59.99,
+        "chg": 0.08,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1427,7 +1227,7 @@
             "days": 23,
             "term": "短期",
             "above": false,
-            "dist": -0.6,
+            "dist": -0.61,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1437,7 +1237,7 @@
             "days": 65,
             "term": "長期",
             "above": false,
-            "dist": -9.3,
+            "dist": -9.31,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1456,8 +1256,8 @@
       {
         "code": "COST",
         "name": "Costco Wholesale Corporation",
-        "close": 1066.22,
-        "chg": -1.39,
+        "close": 1066.32,
+        "chg": -1.38,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1466,7 +1266,7 @@
             "days": 18,
             "term": "短期",
             "above": false,
-            "dist": -1.52,
+            "dist": -1.51,
             "position": 0,
             "tip": "昨日下跌，今日續跌→賣出",
             "kind": "sell"
@@ -1476,7 +1276,7 @@
             "days": 56,
             "term": "長期",
             "above": true,
-            "dist": 6.73,
+            "dist": 6.74,
             "position": 75,
             "tip": "持有75%",
             "kind": "hold"
@@ -1490,7 +1290,7 @@
         ],
         "ind": {
           "rsi": 52.3,
-          "dif": 19.65,
+          "dif": 19.66,
           "dea": 25.68,
           "hist": -6.03,
           "hist_grow": true,
@@ -1500,8 +1300,8 @@
       {
         "code": "NVO",
         "name": "Novo Nordisk A/S",
-        "close": 40.56,
-        "chg": -2.28,
+        "close": 40.57,
+        "chg": -2.26,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1510,7 +1310,7 @@
             "days": 26,
             "term": "短期",
             "above": false,
-            "dist": -0.3,
+            "dist": -0.28,
             "position": 75,
             "tip": "均線下方下跌→觀察，明天續跌才賣",
             "kind": "watch"
@@ -1520,7 +1320,7 @@
             "days": 57,
             "term": "長期",
             "above": true,
-            "dist": 2.46,
+            "dist": 2.48,
             "position": 75,
             "tip": "持有75%",
             "kind": "hold"
@@ -1533,7 +1333,7 @@
           }
         ],
         "ind": {
-          "rsi": 49.9,
+          "rsi": 50.0,
           "dif": 0.26,
           "dea": 0.24,
           "hist": 0.02,
@@ -1544,8 +1344,8 @@
       {
         "code": "MP",
         "name": "MP Materials Corp.",
-        "close": 36.28,
-        "chg": -6.33,
+        "close": 36.29,
+        "chg": -6.3,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1554,7 +1354,7 @@
             "days": 24,
             "term": "短期",
             "above": false,
-            "dist": -2.18,
+            "dist": -2.16,
             "position": 100,
             "tip": "均線下方下跌→觀察，明天續跌才賣",
             "kind": "watch"
@@ -1564,7 +1364,7 @@
             "days": 50,
             "term": "長期",
             "above": false,
-            "dist": -7.71,
+            "dist": -7.68,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1577,7 +1377,7 @@
           }
         ],
         "ind": {
-          "rsi": 45.4,
+          "rsi": 45.5,
           "dif": -0.28,
           "dea": -0.51,
           "hist": 0.23,
@@ -1588,7 +1388,7 @@
       {
         "code": "WDC",
         "name": "Western Digital Corporation",
-        "close": 296.76,
+        "close": 296.74,
         "chg": -5.83,
         "date": "2026-12-10",
         "has_vol": true,
@@ -1598,7 +1398,7 @@
             "days": 25,
             "term": "短期",
             "above": true,
-            "dist": 0.12,
+            "dist": 0.11,
             "position": 50,
             "tip": "突破後仍貼近均線（<0.5%）→暫不判定，明天再看",
             "kind": "watch"
@@ -1632,8 +1432,8 @@
       {
         "code": "MU",
         "name": "Micron Technology, Inc.",
-        "close": 709.0,
-        "chg": -4.07,
+        "close": 709.77,
+        "chg": -3.97,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1642,7 +1442,7 @@
             "days": 22,
             "term": "短期",
             "above": true,
-            "dist": 0.36,
+            "dist": 0.47,
             "position": 50,
             "tip": "突破後仍貼近均線（<0.5%）→暫不判定，明天再看",
             "kind": "watch"
@@ -1652,7 +1452,7 @@
             "days": 49,
             "term": "長期",
             "above": false,
-            "dist": -13.56,
+            "dist": -13.47,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1662,7 +1462,7 @@
             "days": 62,
             "term": "長期",
             "above": false,
-            "dist": -18.13,
+            "dist": -18.04,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1675,10 +1475,10 @@
           }
         ],
         "ind": {
-          "rsi": 47.4,
-          "dif": -28.64,
-          "dea": -40.93,
-          "hist": 12.29,
+          "rsi": 47.5,
+          "dif": -28.57,
+          "dea": -40.92,
+          "hist": 12.34,
           "hist_grow": false,
           "cross": ""
         }
@@ -1686,8 +1486,8 @@
       {
         "code": "SNDK",
         "name": "Sandisk Corporation",
-        "close": 85.45,
-        "chg": -8.53,
+        "close": 85.43,
+        "chg": -8.55,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1696,7 +1496,7 @@
             "days": 25,
             "term": "短期",
             "above": false,
-            "dist": -11.22,
+            "dist": -11.24,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1706,7 +1506,7 @@
             "days": 55,
             "term": "長期",
             "above": false,
-            "dist": -40.4,
+            "dist": -40.42,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1715,7 +1515,7 @@
         "acts": [],
         "ind": {
           "rsi": 38.8,
-          "dif": -11.81,
+          "dif": -11.82,
           "dea": -14.9,
           "hist": 3.09,
           "hist_grow": false,
@@ -1725,8 +1525,8 @@
       {
         "code": "RKLB",
         "name": "Rocket Lab Corporation",
-        "close": 56.6,
-        "chg": -2.51,
+        "close": 56.67,
+        "chg": -2.39,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1735,7 +1535,7 @@
             "days": 25,
             "term": "短期",
             "above": true,
-            "dist": 2.45,
+            "dist": 2.57,
             "position": 75,
             "tip": "持有75%",
             "kind": "hold"
@@ -1745,7 +1545,7 @@
             "days": 58,
             "term": "長期",
             "above": false,
-            "dist": -4.9,
+            "dist": -4.78,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1753,7 +1553,7 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 51.0,
+          "rsi": 51.1,
           "dif": 0.01,
           "dea": -0.73,
           "hist": 0.74,
@@ -1764,8 +1564,8 @@
       {
         "code": "AAOI",
         "name": "Applied Optoelectronics, Inc.",
-        "close": 34.48,
-        "chg": -6.86,
+        "close": 34.46,
+        "chg": -6.92,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1774,7 +1574,7 @@
             "days": 28,
             "term": "短期",
             "above": false,
-            "dist": -23.04,
+            "dist": -23.08,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1784,7 +1584,7 @@
             "days": 51,
             "term": "長期",
             "above": false,
-            "dist": -47.63,
+            "dist": -47.66,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1803,8 +1603,8 @@
       {
         "code": "MRVL",
         "name": "Marvell Technology, Inc.",
-        "close": 145.23,
-        "chg": -5.62,
+        "close": 145.17,
+        "chg": -5.66,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1813,7 +1613,7 @@
             "days": 25,
             "term": "短期",
             "above": false,
-            "dist": -1.35,
+            "dist": -1.39,
             "position": 0,
             "tip": "昨日突破，今日假突破→出場",
             "kind": "sell"
@@ -1827,9 +1627,9 @@
         ],
         "ind": {
           "rsi": 43.0,
-          "dif": -9.79,
+          "dif": -9.8,
           "dea": -13.7,
-          "hist": 3.91,
+          "hist": 3.9,
           "hist_grow": false,
           "cross": ""
         }
@@ -1837,8 +1637,8 @@
       {
         "code": "QCOM",
         "name": "QUALCOMM Incorporated",
-        "close": 151.93,
-        "chg": -5.61,
+        "close": 151.96,
+        "chg": -5.6,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1847,7 +1647,7 @@
             "days": 17,
             "term": "短期",
             "above": false,
-            "dist": -6.79,
+            "dist": -6.78,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1857,7 +1657,7 @@
             "days": 73,
             "term": "長期",
             "above": false,
-            "dist": -12.37,
+            "dist": -12.36,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1876,9 +1676,9 @@
       {
         "code": "BTC-USD",
         "name": "比特幣",
-        "close": 50420.13,
-        "chg": 6.6,
-        "date": "2026-12-09",
+        "close": 46876.63,
+        "chg": -7.03,
+        "date": "2026-12-10",
         "has_vol": true,
         "rows": [
           {
@@ -1886,7 +1686,7 @@
             "days": 24,
             "term": "短期",
             "above": false,
-            "dist": -11.44,
+            "dist": -16.56,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1896,7 +1696,7 @@
             "days": 54,
             "term": "長期",
             "above": false,
-            "dist": -26.07,
+            "dist": -30.62,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1904,10 +1704,10 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 34.7,
-          "dif": -5654.51,
-          "dea": -5315.0,
-          "hist": -339.51,
+          "rsi": 30.2,
+          "dif": -5619.15,
+          "dea": -5375.83,
+          "hist": -243.32,
           "hist_grow": false,
           "cross": ""
         }
@@ -1915,8 +1715,8 @@
       {
         "code": "COIN",
         "name": "Coinbase Global, Inc.",
-        "close": 100.54,
-        "chg": -6.38,
+        "close": 100.59,
+        "chg": -6.33,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1925,7 +1725,7 @@
             "days": 20,
             "term": "短期",
             "above": false,
-            "dist": -6.56,
+            "dist": -6.51,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1935,7 +1735,7 @@
             "days": 63,
             "term": "長期",
             "above": false,
-            "dist": -33.52,
+            "dist": -33.48,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1954,8 +1754,8 @@
       {
         "code": "CRCL",
         "name": "Circle Internet Group, Inc.",
-        "close": 45.87,
-        "chg": -5.97,
+        "close": 45.88,
+        "chg": -5.95,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1964,7 +1764,7 @@
             "days": 27,
             "term": "短期",
             "above": false,
-            "dist": -17.5,
+            "dist": -17.48,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -1983,8 +1783,8 @@
       {
         "code": "MSTR",
         "name": "Strategy Inc",
-        "close": 64.3,
-        "chg": -8.27,
+        "close": 64.33,
+        "chg": -8.23,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -1993,7 +1793,7 @@
             "days": 21,
             "term": "短期",
             "above": false,
-            "dist": -23.88,
+            "dist": -23.84,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2003,7 +1803,7 @@
             "days": 58,
             "term": "長期",
             "above": false,
-            "dist": -48.48,
+            "dist": -48.45,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2011,7 +1811,7 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 29.0,
+          "rsi": 29.1,
           "dif": -15.35,
           "dea": -15.3,
           "hist": -0.05,
@@ -2022,8 +1822,8 @@
       {
         "code": "BJ",
         "name": "BJ's Wholesale Club Holdings, I",
-        "close": 103.26,
-        "chg": 0.96,
+        "close": 103.23,
+        "chg": 0.93,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -2032,7 +1832,7 @@
             "days": 23,
             "term": "短期",
             "above": false,
-            "dist": -1.91,
+            "dist": -1.93,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2042,7 +1842,7 @@
             "days": 70,
             "term": "長期",
             "above": true,
-            "dist": 2.5,
+            "dist": 2.47,
             "position": 75,
             "tip": "持有75%",
             "kind": "hold"
@@ -2050,7 +1850,7 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 48.6,
+          "rsi": 48.5,
           "dif": -0.97,
           "dea": -0.8,
           "hist": -0.17,
@@ -2090,8 +1890,8 @@
       {
         "code": "PSQ",
         "name": "ProShares Short QQQ",
-        "close": 28.73,
-        "chg": 3.22,
+        "close": 28.72,
+        "chg": 3.2,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -2100,7 +1900,7 @@
             "days": 18,
             "term": "短期",
             "above": true,
-            "dist": 2.5,
+            "dist": 2.49,
             "position": 75,
             "tip": "昨日下跌，今日反彈→續抱",
             "kind": "hold"
@@ -2110,7 +1910,7 @@
             "days": 60,
             "term": "長期",
             "above": true,
-            "dist": 9.14,
+            "dist": 9.12,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2121,7 +1921,7 @@
           "rsi": 59.1,
           "dif": 0.36,
           "dea": 0.4,
-          "hist": -0.03,
+          "hist": -0.04,
           "hist_grow": false,
           "cross": ""
         }
@@ -2129,8 +1929,8 @@
       {
         "code": "DXD",
         "name": "ProShares UltraShort Dow30",
-        "close": 38.71,
-        "chg": 6.23,
+        "close": 38.73,
+        "chg": 6.28,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -2139,7 +1939,7 @@
             "days": 19,
             "term": "短期",
             "above": true,
-            "dist": 4.93,
+            "dist": 4.98,
             "position": 75,
             "tip": "持有75%",
             "kind": "hold"
@@ -2158,8 +1958,8 @@
       {
         "code": "DOG",
         "name": "ProShares Short Dow30",
-        "close": 23.16,
-        "chg": 3.14,
+        "close": 23.17,
+        "chg": 3.21,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -2168,7 +1968,7 @@
             "days": 24,
             "term": "短期",
             "above": true,
-            "dist": 3.27,
+            "dist": 3.34,
             "position": 100,
             "tip": "持有100%",
             "kind": "hold"
@@ -2178,7 +1978,7 @@
             "days": 60,
             "term": "長期",
             "above": true,
-            "dist": 4.68,
+            "dist": 4.75,
             "position": 100,
             "tip": "持有100%",
             "kind": "hold"
@@ -2186,8 +1986,8 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 63.3,
-          "dif": 0.15,
+          "rsi": 63.5,
+          "dif": 0.16,
           "dea": 0.15,
           "hist": 0.01,
           "hist_grow": false,
@@ -2353,9 +2153,9 @@
       {
         "code": "2382",
         "name": "廣達",
-        "close": 268.0,
-        "chg": -0.19,
-        "date": "2026-12-10",
+        "close": 261.5,
+        "chg": -2.43,
+        "date": "2026-12-11",
         "has_vol": true,
         "rows": [
           {
@@ -2363,7 +2163,7 @@
             "days": 17,
             "term": "短期",
             "above": false,
-            "dist": -0.51,
+            "dist": -2.85,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2373,7 +2173,7 @@
             "days": 57,
             "term": "長期",
             "above": false,
-            "dist": -11.69,
+            "dist": -13.42,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2381,10 +2181,10 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 42.7,
-          "dif": -7.97,
-          "dea": -9.41,
-          "hist": 1.44,
+          "rsi": 39.5,
+          "dif": -8.12,
+          "dea": -9.15,
+          "hist": 1.03,
           "hist_grow": false,
           "cross": ""
         }
@@ -2392,9 +2192,9 @@
       {
         "code": "3231",
         "name": "緯創",
-        "close": 156.5,
-        "chg": 0.64,
-        "date": "2026-12-10",
+        "close": 149.0,
+        "chg": -4.79,
+        "date": "2026-12-11",
         "has_vol": true,
         "rows": [
           {
@@ -2402,7 +2202,7 @@
             "days": 20,
             "term": "短期",
             "above": false,
-            "dist": -2.26,
+            "dist": -6.3,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2412,7 +2212,7 @@
             "days": 53,
             "term": "長期",
             "above": false,
-            "dist": -10.19,
+            "dist": -14.21,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2420,20 +2220,20 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 43.3,
-          "dif": -3.82,
-          "dea": -4.07,
-          "hist": 0.25,
-          "hist_grow": false,
-          "cross": ""
+          "rsi": 38.5,
+          "dif": -4.45,
+          "dea": -4.14,
+          "hist": -0.3,
+          "hist_grow": true,
+          "cross": "今日死亡交叉"
         }
       },
       {
         "code": "1802",
         "name": "台玻",
-        "close": 64.6,
-        "chg": 9.86,
-        "date": "2026-12-10",
+        "close": 59.9,
+        "chg": -7.28,
+        "date": "2026-12-11",
         "has_vol": true,
         "rows": [
           {
@@ -2441,7 +2241,7 @@
             "days": 23,
             "term": "短期",
             "above": false,
-            "dist": -1.36,
+            "dist": -7.93,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2450,33 +2250,33 @@
             "ma": "MA58",
             "days": 58,
             "term": "長期",
-            "above": true,
-            "dist": 1.46,
-            "position": 50,
-            "tip": "今日突破→先買50%，明天看續漲",
-            "kind": "buy"
+            "above": false,
+            "dist": -5.96,
+            "position": 0,
+            "tip": "昨日突破，今日假突破→出場",
+            "kind": "sell"
           }
         ],
         "acts": [
           {
-            "kind": "buy",
-            "text": "1802 MA58 先買50%"
+            "kind": "sell",
+            "text": "1802 MA58 假突破出場"
           }
         ],
         "ind": {
-          "rsi": 51.0,
-          "dif": -0.88,
-          "dea": -0.67,
-          "hist": -0.21,
-          "hist_grow": false,
+          "rsi": 46.5,
+          "dif": -1.04,
+          "dea": -0.74,
+          "hist": -0.3,
+          "hist_grow": true,
           "cross": ""
         }
       },
       {
         "code": "GC=F",
         "name": "黃金期貨",
-        "close": 3685.0,
-        "chg": -3.07,
+        "close": 3745.8,
+        "chg": -1.47,
         "date": "2026-12-10",
         "has_vol": true,
         "rows": [
@@ -2485,7 +2285,7 @@
             "days": 28,
             "term": "短期",
             "above": false,
-            "dist": -3.33,
+            "dist": -1.79,
             "position": 0,
             "tip": "空手",
             "kind": "flat"
@@ -2493,10 +2293,10 @@
         ],
         "acts": [],
         "ind": {
-          "rsi": 41.5,
-          "dif": -60.55,
-          "dea": -85.87,
-          "hist": 25.32,
+          "rsi": 45.1,
+          "dif": -55.7,
+          "dea": -84.9,
+          "hist": 29.2,
           "hist_grow": false,
           "cross": ""
         }
@@ -2511,41 +2311,41 @@
         "code": "2317",
         "name": "鴻海",
         "sentiment": "利多",
-        "summary": "鴻海受惠AI伺服器拉貨動能強勁，11月營收達1.26兆元，年增49.33%，奪下台股單月營收王。前11月累計營收達10.23兆元，單月與累計營收雙雙創下歷年同期新高。",
-        "reason": "鴻海公布11月營收達1.26兆元創歷年同期新高，年增逾49%，累計營收破10兆元屬營收公布具體利多事件。",
-        "source": "CMoney投資網誌",
-        "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-13ae8f00-f4e5-11f1-bb1b-3f0f4866a90f",
+        "summary": "鴻海公布11月自結合併營收約1.26兆元，年增49.33%，創歷年同期新高。累計前11個月營收達10.24兆元，年增41.44%，主因AI產品拉貨帶動雲端網路產品成長。",
+        "reason": "鴻海公告11月營收達1.26兆元創歷年同期新高且年增達49.33%，屬實質業績利多。",
+        "source": "口袋證券",
+        "url": "https://www.pocket.tw/school/articles/article-mxid86gp/",
         "basis": "原文",
-        "duplicates": 1
+        "duplicates": 3
       },
       {
-        "code": "GOOGL",
-        "name": "Alphabet Inc.",
+        "code": "AAPL",
+        "name": "Apple Inc.",
         "sentiment": "利多",
-        "summary": "Alphabet旗下Google在美國推出基於UCP技術的YouTube廣告結帳功能。",
-        "reason": "Google在美推出YouTube廣告結帳新商業功能，屬新業務發布利多。",
-        "source": "Moomoo",
-        "url": "https://www.moomoo.com/news/post/1007280736/alphabet-s-google-launches-ucp-powered-checkout-for-youtube-ads",
-        "basis": "標題",
+        "summary": "蘋果公司簽署首筆離岸風電購售電合約，同意採購德國北海He Dreiht風場100 MW的發電容量。該離岸風場總容量為960 MW。",
+        "reason": "蘋果簽署具體長期綠電採購協議，屬於公司重大商業合作與合約事件。",
+        "source": "TradingView",
+        "url": "https://www.tradingview.com/news/moodys:10af2d7f3e507:0-apple-agrees-first-offshore-wind-ppa-supports-he-dreiht-in-germany/",
+        "basis": "原文",
         "duplicates": 0
       },
       {
         "code": "META",
         "name": "Meta Platforms, Inc.",
         "sentiment": "利空",
-        "summary": "Meta股價受歐洲法律訴訟挫敗以及Google新智慧眼鏡威脅影響而下跌。",
-        "reason": "歐洲面臨法律挫敗屬於新發生的具體法規/訴訟不利事件，對Meta具負面影響。",
-        "source": "Benzinga",
-        "url": "https://www.benzinga.com/markets/tech/26/12/64046128/meta-stock-down-with-european-legal-setbacks-new-google-smart-glasses-threat",
-        "basis": "標題",
-        "duplicates": 0
+        "summary": "Meta股價週四微跌，投資人評估其在歐洲面臨的法規監管挫折，以及AI智慧眼鏡市場競爭加劇的影響。當日那斯達克指數下跌1.70%，標普500指數下跌1.63%。",
+        "reason": "提及歐洲監管挫折與智慧眼鏡競爭加劇等具體營運負面事件。",
+        "source": "TradingView",
+        "url": "https://www.tradingview.com/news/benzinga:7d1fd0e9f094b:0-meta-stock-down-with-european-legal-setbacks-new-google-smart-glasses-threat/",
+        "basis": "原文",
+        "duplicates": 1
       },
       {
         "code": "META",
         "name": "Meta Platforms, Inc.",
         "sentiment": "利多",
-        "summary": "Meta旗下Muse AI助理已在歐盟27國上線，並宣布擴展至南韓、台灣及紐西蘭。截至12月8日累計下載量達3,510萬次，12月7日創下單日87.4萬次下載新高，在CarPlay及Messenger等平台整合下持續深化用戶參與。",
-        "reason": "Meta擴大Muse AI應用至多國，下載量創下單日新高，屬於業務擴展利多具體數據。",
+        "summary": "Meta的Muse AI助理已擴展至歐盟27國，並宣布進一步推向南韓、台灣與紐西蘭。截至12月8日累計下載量達3,510萬次，且在歐盟26國拿下iOS下載冠軍，傑富瑞預期有助帶動用戶參與度與變現潛力。",
+        "reason": "新AI產品Muse在歐洲及全球市場擴大落地並創下顯著下載量與活躍用戶增長，屬營運利多。",
         "source": "Proactive financial news",
         "url": "https://www.proactiveinvestors.com/companies/news/1103349/meta-s-muse-ai-app-gains-momentum-after-eu-expansion-jefferies-says-1103349.html",
         "basis": "原文",
@@ -2555,187 +2355,55 @@
         "code": "META",
         "name": "Meta Platforms, Inc.",
         "sentiment": "利空",
-        "summary": "法院確認歐盟監管權力，Meta在歐盟資料爭議訴訟中敗訴。",
-        "reason": "訴訟敗訴且涉及歐盟監管，屬已公布之具體法規/訴訟利空事件。",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/meta-loses-court-fight-data-spat-with-eu-antitrust-regulators-2026-12-10/",
-        "basis": "標題",
-        "duplicates": 0
-      },
-      {
-        "code": "META",
-        "name": "Meta Platforms, Inc.",
-        "sentiment": "利空",
-        "summary": "環保人士利用新許可法規對Meta的建設計畫提出法律挑戰。",
-        "reason": "公司重大專案面臨法律與環保許可挑戰，屬具體訴訟爭議事件。",
+        "summary": "環保人士利用新許可法規對Meta的建設專案提出挑戰。",
+        "reason": "Meta建設專案遭到環保法規挑戰，屬開發受阻之法規與訴訟利空事件。",
         "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-11/meta-s-louisiana-project-faces-challenge-under-new-permitting-law",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS3dnQU01T0pVeFgzRU5hVGZ5aXdLYjBkcE9UNGhMYXFOLXJtamVVNXlyZWlIWEVfZkZ3a0RhYXJCRklDWWxULTFuQTE3cC13OFdzb05tR1dXaHNmMGZqMGw0UE03dFNtRWc4TVpuY1l1aXpnNWVOUGVrQjh4dVFjb1VVd05SU01BOURaMXd6eEYtY3VVREVSNlBkYTZVejZaUEYxNjROajBnX1UtTF9DNjNRbVdNTnc?oc=5",
         "basis": "標題",
         "duplicates": 0
-      },
-      {
-        "code": "INTC",
-        "name": "Intel Corporation",
-        "sentiment": "利空",
-        "summary": "英特爾面臨股東證券集體訴訟，指控其在2026年第三季不實陳述PC市場需求與客戶端運算群（CCPG）成長前景，隱瞞OEM通路庫存過剩問題。訴訟提及英特爾CCPG營收季減8億美元至81億美元，導致股價單日重挫近30%。",
-        "reason": "公司遭遇證券詐欺集體訴訟，屬具體司法訴訟之重大負面事件。",
-        "source": "PR Newswire",
-        "url": "https://www.prnewswire.com/news-releases/intc-shareholder-alert-intel-corporation-securities-class-action-lawsuit---investors-with-losses-may-contact-suewallst-302961803.html",
-        "basis": "原文",
-        "duplicates": 1
       },
       {
         "code": "HOOD",
         "name": "Robinhood Markets, Inc.",
         "sentiment": "利多",
-        "summary": "Robinhood推出加密貨幣永續合約交易，市場關注其營收是否能因此回升。",
-        "reason": "推出加密貨幣永續合約新產品服務，屬具體業務新功能發布之利多。",
+        "summary": "Robinhood推出加密貨幣永續合約產品，市場關注其能否帶動營收反彈。",
+        "reason": "公司推出加密貨幣永續合約新金融產品與服務，屬於業務擴展利多。",
         "source": "Nasdaq",
         "url": "https://www.nasdaq.com/articles/robinhood-launches-crypto-perpetual-futures-can-revenues-rebound",
         "basis": "標題",
         "duplicates": 0
       },
       {
-        "code": "COST",
-        "name": "Costco Wholesale Corporation",
-        "sentiment": "利多",
-        "summary": "好市多第一季財報超越華爾街預期，稀釋後EPS達5.66美元（高於預期的4.96美元），總營收達757.7億美元。淨銷售額年增12.7%至743.6億美元，排除匯率與油價影響後的同店銷售增長7.7%，包含該影響則增長11%。",
-        "reason": "公司公布第一季財報，營收與EPS皆超越華爾街預期，屬明確財務業績利多。",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-corp-q1-2027-232031637.html",
-        "basis": "原文",
-        "duplicates": 3
-      },
-      {
         "code": "NVO",
         "name": "Novo Nordisk A/S",
         "sentiment": "利多",
-        "summary": "諾和諾德與美國國家衛生研究院（NIH）攜手合作，共同研究GLP-1藥物在長新冠治療上的潛力。",
-        "reason": "與美國官方NIH展開新合作研究計畫，屬研發拓展具體利多。",
+        "summary": "諾和諾德與美國國家衛生研究院合作，共同研究GLP-1藥物治療長新冠的潛力。",
+        "reason": "公司與美國國衛院展開新適應症的研發合作，屬具體重大研發進展利多。",
         "source": "Seeking Alpha",
-        "url": "https://seekingalpha.com/news/4681294-novo-nih-join-hands-study-glp-1-in-long-covid",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2JCa192WDE1QWVsYWJvS0lnMDI3ZW54b2R2Y21rZGpES2sxR2U2dWpjWUxJZF9IQ04tMkkyV0VMQjNOeVhUcFF3cm8yUHpRZ3pZVGVLWXM1R0ZuLUZtQ3Y1aW92VXRmTDRicUFheVZ1YUpBd2tQaExXOVJhVVRWc1dVajl6VG5HajdZ?oc=5",
         "basis": "標題",
         "duplicates": 0
-      },
-      {
-        "code": "NVO",
-        "name": "Novo Nordisk A/S",
-        "sentiment": "利空",
-        "summary": "禮來減重藥物在市場競爭中取得領先地位，其下一代注射藥物Retatrutide展現出比現有藥物更佳的減重效果，可能削弱諾和諾德CagriSema的市場優勢並加大其重返榮耀的難度。",
-        "reason": "競爭對手禮來新藥臨床數據領先，對諾和諾德減重藥市場份額構成威脅之競爭分析。",
-        "source": "NewsBreak: Local News & Alerts",
-        "url": "https://www.newsbreak.com/marketbeat-318743589/5060823429665-eli-lilly-s-next-weight-loss-drug-could-make-novo-nordisk-s-comeback-even-harder",
-        "basis": "原文",
-        "duplicates": 0
-      },
-      {
-        "code": "MP",
-        "name": "MP Materials Corp.",
-        "sentiment": "利多",
-        "summary": "彭博報導五角大廈對中國關鍵礦物禁令保留豁免，但MP財務長指出稀土買家採購策略已永久改變。MP第三季完成通用汽車（GM）磁鐵認證，本季將開始認列營收，且第三季營收年增176%至1.477億美元。",
-        "reason": "確認GM磁鐵產品認證通過並於本季起開始貢獻營收，屬新訂單商轉之具體利多。",
-        "source": "TIKR.com",
-        "url": "https://www.tikr.com/blog/buyers-are-never-putting-humpty-dumpty-back-together-in-rare-earths-says-a-mp-materials-cfo-good-news-for-pricing?",
-        "basis": "原文",
-        "duplicates": 1
       },
       {
         "code": "WDC",
         "name": "Western Digital Corporation",
         "sentiment": "利多",
-        "summary": "威騰電子股價下跌5.8%至296.74美元。公司執行長Irving Tan表示，主要客戶並未放緩資料中心支出，且正洽談延續至2031年的長期供應協議；此外，公司新推出TrackFlex技術以協助客戶提升硬碟容量。",
-        "reason": "執行長透露大客戶正洽談至2031年的長期供貨協議，並推出TrackFlex新技術，屬具體業務利多。",
+        "summary": "威騰電子執行長表示主要客戶未放緩資料中心支出，並尋求將供應協議延長至2031年。此外，公司推出新技術TrackFlex，可協助客戶在既有基礎設施中提升硬碟容量，近期季度營收年增55.5%至43.8億美元。",
+        "reason": "執行長確認客戶需求強勁並洽談長約至2031年，且推出TrackFlex新技術，屬營運利多。",
         "source": "MarketBeat",
         "url": "https://www.marketbeat.com/instant-alerts/price-western-digital-nasdaq-wdc-shares-down-58-heres-what-happened-2026-12-10/",
-        "basis": "原文",
-        "duplicates": 0
-      },
-      {
-        "code": "RKLB",
-        "name": "Rocket Lab Corporation",
-        "sentiment": "利多",
-        "summary": "NASA選定火箭實驗室（Rocket Lab）建造、發射並營運GDC太空船，作為首創日球物理衛星星座的第一步。",
-        "reason": "獲得NASA太空船建造與發射合約，屬重大新訂單利多事件。",
-        "source": "Rocket Lab",
-        "url": "https://rocketlabcorp.com/updates/nasa-selects-rocket-lab-to-build-launch-and-operate-gdc-spacecraft-first-step-toward-pioneering-heliophysics-constellation/",
-        "basis": "標題",
-        "duplicates": 0
-      },
-      {
-        "code": "RKLB",
-        "name": "Rocket Lab Corporation",
-        "sentiment": "利多",
-        "summary": "火箭實驗室宣布將於2月在維吉尼亞州瓦勒普斯島發射HASTE火箭，為洛克希德馬丁（Lockheed Martin）部署大氣層外飛彈防禦架構展示酬載，展現其快速反應測試能力。",
-        "reason": "正式宣布為洛克希德馬丁執行飛彈防禦任務發射時程與細節，屬具體業務合作與訂單利多。",
-        "source": "Howl.Link",
-        "url": "https://t.co/D4rcF7va0e",
         "basis": "原文",
         "duplicates": 1
       },
       {
-        "code": "MRVL",
-        "name": "Marvell Technology, Inc.",
+        "code": "2382",
+        "name": "廣達",
         "sentiment": "利多",
-        "summary": "邁威爾科技宣布發放每股0.06美元的季度現金股利，預計於2027年1月28日發放給2027年1月8日登記在冊的股東。",
-        "reason": "公司官方公告發放季度現金股利，屬具體股利宣告利多。",
-        "source": "TradingView",
-        "url": "https://www.tradingview.com/news/tradingview:d11900faed171:0-marvell-technology-inc-mrvl-declares-0-06-per-share-dividend/",
-        "basis": "原文",
-        "duplicates": 3
-      },
-      {
-        "code": "QCOM",
-        "name": "QUALCOMM Incorporated",
-        "sentiment": "利多",
-        "summary": "高通與Cirrascale合作，正式開放Dragonfly機櫃級AI推論系統供客戶評估測試，同時針對AWS的客製化加速器已開始出貨，且車用營收表現優於原先預期。",
-        "reason": "推出Dragonfly AI推論系統供評估，且AWS客製化晶片開始出貨，屬具體產品與出貨進展利多。",
-        "source": "Kalkine Media",
-        "url": "https://kalkinemedia.com/us/stocks/technology/qualcomm-nasdaqqcom-opens-dragonfly-ai-racks-to-customers-in-a-bold-push",
-        "basis": "原文",
-        "duplicates": 0
-      },
-      {
-        "code": "COIN",
-        "name": "Coinbase Global, Inc.",
-        "sentiment": "利多",
-        "summary": "Coinbase財務長表示，已將量子安全列為內部最高優先事項，目前超過半數比特幣已具備後量子防禦力。此外，第三季衍生品與預測市場佔交易營收25%，預測市場年化營收運作率達約2億美元，季至今波動度提升30%並帶動交易量成長。",
-        "reason": "公布抗量子資安升級進度，並揭露預測市場營收run-rate達2億美元等具體營運數據利多。",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-calls-quantum-security-031207240.html",
-        "basis": "原文",
-        "duplicates": 2
-      },
-      {
-        "code": "3231",
-        "name": "緯創",
-        "sentiment": "利多",
-        "summary": "緯創第三季稅後純益184億元創單季新高，每股盈餘5.74元；11月營收首度破5,000億元大關，年增99.8%。董事會並通過新增約134億元資本支出以擴充AI伺服器產能，惟近期技術面短期均線下彎、量能萎縮。",
-        "reason": "董事會通過新增約134億元資本支出擴充AI伺服器產能，且11月營收大增近倍，屬具體資本支出與業績利多。",
-        "source": "UDN",
-        "url": "https://udn.com/news/story/7255/9932985?from=udn-relatednews_ch2",
-        "basis": "原文",
-        "duplicates": 2
-      },
-      {
-        "code": "1802",
-        "name": "台玻",
-        "sentiment": "利多",
-        "summary": "台玻11月合併營收達56.83億元，年增57.58%，創下單月歷史新高紀錄。受惠AI帶動玻纖布需求，盤中成交量爆出逾23萬張，躋身台股個股成交量前五名，惟法人籌碼近期偏向逢高調節。",
-        "reason": "公布11月營收56.83億元創歷史新高且年增57.58%，屬明確營收利多事件。",
-        "source": "CMoney投資網誌",
-        "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-790a8626-f466-11f1-96cd-a71eef7bf402",
-        "basis": "原文",
-        "duplicates": 2
-      },
-      {
-        "code": "1802",
-        "name": "台玻",
-        "sentiment": "利多",
-        "summary": "台玻法說會指出玻纖布嚴重供不應求，營收佔比躍升至48%，幾乎每月都有新產能開出。蚌埠廠董事會已通過新建6萬噸窯爐，預計2028年4至5月投產，屆時產能將自3萬噸倍增至6萬噸，並升級台灣廠因應AI伺服器與先進封裝需求。",
-        "reason": "法說會公布董事會通過蚌埠廠新建6萬噸窯爐倍增產能，且玻纖布持續逐月開出新產能，屬擴產具體利多。",
-        "source": "BigGo 財經",
-        "url": "https://finance.biggo.com.tw/quote/1802.TW/earnings-call/TW_1802.TW_2026-12-10",
-        "basis": "原文",
+        "summary": "輝達18檔概念股營收報捷，廣達、緯穎、日月光呈現月增年增雙增表現，法人點出反攻契機並示警兩大風險。",
+        "reason": "報導廣達營收繳出年月雙增的實質業績利多成績。",
+        "source": "FTNN 新聞網",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nZERySXA2cm1PSHhaTWpzZ2VZZ01HX2FMX09mS1dXREJXU0piWHhhWm9oeUVOTUwzQllVbHczRndZVmczU0kxVGMwZw?oc=5",
+        "basis": "標題",
         "duplicates": 0
       }
     ]
@@ -2745,128 +2413,128 @@
     "categories": {
       "AI": [
         {
-          "title_zh": "Nvidia背後支持的Nscale因資金危機暫停Anthropic資料中心工程",
-          "summary": "Nvidia背後支持的Nscale因資金危機暫停Anthropic資料中心工程。",
-          "why": "反映AI基礎設施融資壓力與資料中心建置進度，可能影響Nvidia、Anthropic及相關伺服器供應鏈。",
+          "title_zh": "OpenAI設立首家中國大陸子公司",
+          "summary": "OpenAI在中國大陸設立了其第一家子公司。",
+          "why": "顯示AI巨頭OpenAI開拓中國市場布局，可能影響中美AI產業競爭與相關概念股。",
+          "supported": true,
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+          "basis": "標題",
+          "source_count": 1
+        },
+        {
+          "title_zh": "輝達支持的Nscale因資金短缺暫停Anthropic資料中心建設",
+          "summary": "由輝達支持的Nscale因為面臨資金短缺問題，已暫停Anthropic資料中心的建設工程。",
+          "why": "影響AI算力基礎設施布建與供應鏈廠商，顯示AI新創資金鏈面臨考驗。",
           "supported": true,
           "source": "Reuters",
           "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
           "basis": "標題",
-          "source_count": 2
+          "source_count": 1
         },
         {
-          "title_zh": "Nvidia領跌「科技巨頭七雄」賣壓，市場擔憂AI基礎設施融資",
-          "summary": "CNBC記者MacKenzie Sigalos報導，在Nvidia發出關於資料中心融資的警告、聯準會進一步升息的前景以及記憶體成本上升等因素的權衡下，大型科技股面臨壓力，導致Nvidia領跌科技巨頭七雄的拋售潮。",
-          "why": "突顯AI基礎設施融資疑慮與成本上升正對整體科技股造成壓力，影響Nvidia及美股科技巨頭。",
+          "title_zh": "台塑、富邦集團攜手合作 宜蘭蓋大型人工智慧運算中心",
+          "summary": "台塑集團旗下台化與南亞宣布分別投資30億元及13.5億元，取得富邦智能運算公司10%與4.5%股權。雙方簽署合作意向書，將共同推動耗資300億元在宜蘭龍德廠區建置80MW大型AIDC人工智慧運算中心基礎設施。該案預計導入最新一代GPU，台化負責供電供水規劃，預計於2027年底正式供水供電。",
+          "why": "台塑與富邦集團跨足AI資料中心建設，將帶動台灣算力基礎設施與相關伺服器、電力供應鏈發展。",
           "supported": true,
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/video/2026/12/10/nvidia-leads-mag-7-selloff-as-concerns-mount-over-ai-infrastructure-financing.html",
+          "source": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5670317",
           "basis": "原文",
           "source_count": 1
         },
         {
-          "title_zh": "義大利推AI橋梁計畫助中小企業導入人工智慧營運",
-          "summary": "鑒於義大利企業導入AI應用的比例不到2成，義大利工業總會與義大利國家級研究機構「人工智慧研究所」簽署「人工智慧橋梁」合作協議，協助中小企業將AI導入製造與營運流程。該計畫效期至2028年12月31日，目標是建立系統性架構，並提出「採用AI」、「價值鏈」及「人工智慧成長」3大計畫來克服技術障礙。",
-          "why": "有助於推動義大利中小企業數位轉型與AI應用，可能帶動當地AI技術服務與相關軟硬體需求。",
+          "title_zh": "OpenAI與Anthropic面臨市場大舉轉向低價中國模型的威脅",
+          "summary": "市場大舉轉向使用低成本的中國模型，正對OpenAI和Anthropic構成威脅。",
+          "why": "廉價中國模型崛起可能壓縮歐美頂尖AI開發商的市場份額與定價權，衝擊軟體服務產業。",
           "supported": true,
-          "source": "UDN",
-          "url": "https://udn.com/news/story/6811/9933540",
-          "basis": "原文",
-          "source_count": 1
-        },
-        {
-          "title_zh": "Anthropic和OpenAI稱發現互聯網加密技術漏洞",
-          "summary": "Anthropic和OpenAI稱發現互聯網加密技術漏洞。",
-          "why": "涉及資安與網路基礎建設風險，可能影響軟體開發商及全球網際網路安全產業。",
-          "supported": true,
-          "source": "纽约时报中文网",
-          "url": "https://cn.nytimes.com/technology/20261210/anthropic-ai-encryption-internet-security/zh-hant/",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
           "basis": "標題",
           "source_count": 1
         }
       ],
       "半導體": [
         {
-          "title_zh": "台積電11月銷售額在AI晶片需求強勁下躍升",
-          "summary": "台積電週四公布11月營收為5619.1億新台幣（約17億美元），較去年同期成長63.5%，較上月下滑4.3%。公司表示，前11個月累計營收較去年同期成長45.3%至50475.2億新台幣，此數據反映出對人工智慧晶片的持續全球需求，主要客戶包含Nvidia與Apple。",
-          "why": "證明AI晶片需求維持強勁，直接利好台積電及台灣出口表現，並牽動整體半導體供應鏈。",
-          "supported": true,
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-          "basis": "原文",
-          "source_count": 5
-        },
-        {
-          "title_zh": "Nvidia將黃仁勳薪酬砍至1美元，並在涉嫌中國間諜醜聞後警告面臨潛在罰款",
-          "summary": "Nvidia在重新任命黃仁勳為執行長後，將其基本薪資砍至1美元，並警告可能因潛在違反美國出口管制而面臨巨額罰款。文件顯示他在婚外情（其中一位對象為疑似中國間諜）曝光而辭職時，也放棄了價值1.89億美元的股票獎勵，且直到2028年都不會獲得獎金或新的股權獎勵。此外，Nvidia也警告在審查台灣晶片出貨量時，可能必須修改過去的財務報表。",
-          "why": "高層醜聞與合規調查可能對Nvidia的公司治理、股價波動及晶片出貨審查產生重大實質影響。",
-          "supported": true,
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
-          "basis": "原文",
-          "source_count": 4
-        },
-        {
-          "title_zh": "Nvidia為因應黃仁勳醜聞全面重組海外業務",
-          "summary": "Nvidia為因應黃仁勳醜聞全面重組海外業務。",
-          "why": "涉及公司海外營運與地緣政治合規調整，可能影響Nvidia的全球銷售與供應鏈布局。",
-          "supported": true,
-          "source": "WSJ",
-          "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
-          "basis": "標題",
-          "source_count": 7
-        },
-        {
-          "title_zh": "Nvidia剛剛提交了延遲的季度財務報告",
-          "summary": "Nvidia剛剛提交了延遲的季度財務報告。",
-          "why": "財務報告的延遲與揭露直接關係到Nvidia的財務透明度與投資人信心。",
+          "title_zh": "黃仁勳公布全面計畫 打擊輝達晶片轉用與走私",
+          "summary": "輝達執行長黃仁勳公布了一項全面性計畫，以打擊輝達晶片的非法轉移及挪用情況。",
+          "why": "涉及輝達全球供應鏈監管與晶片出口流向，影響半導體通路與AI硬體設備商。",
           "supported": true,
           "source": "Axios",
-          "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+          "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
           "basis": "標題",
-          "source_count": 4
+          "source_count": 17
+        },
+        {
+          "title_zh": "AI需求帶動營收成長 博通獲200億美元庫藏股授權",
+          "summary": "在人工智慧需求帶動營收成長之際，博通獲得了200億美元的股票買回授權。",
+          "why": "凸顯AI需求對網通與客製化晶片大廠的獲利貢獻，對半導體族群具有激勵作用。",
+          "supported": true,
+          "source": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
+          "basis": "標題",
+          "source_count": 1
+        },
+        {
+          "title_zh": "輝達股價回吐黃仁勳回歸以來的全部漲幅",
+          "summary": "輝達的股票價格已經完全抹去了黃仁勳回歸以來所累積的漲幅。",
+          "why": "輝達股價劇烈波動直接牽動台股AI概念股與全球科技類股走勢。",
+          "supported": true,
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+          "basis": "標題",
+          "source_count": 3
+        },
+        {
+          "title_zh": "美國實施限制後 輝達晶片在中國黑市價格跳漲30%",
+          "summary": "在美國祭出出口管制措施之後，輝達晶片在中國黑市的價格大幅上漲了30%。",
+          "why": "反映中國對AI高階晶片需求依然孔急，亦突顯美國禁令引發的黑市溢價效應。",
+          "supported": true,
+          "source": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+          "basis": "標題",
+          "source_count": 2
         }
       ],
       "政策": [
         {
-          "title_zh": "聽證會後，議員稱Nvidia醜聞為「反情報災難」",
-          "summary": "在Nvidia執行長黃仁勳本月第三次出席國會後，議員表示對於Nvidia和美國政府在防止中國取得先進技術方面所做的事情，所產生的疑問比解答還多。眾議院情報委員會頂級民主黨議員Jim Himes將此稱為「反情報災難」，而黃仁勳在閉門聽證會上坦承該婚外情是嚴重的個人失誤，並反映出對安全的不良判斷。",
-          "why": "顯示美國國會對Nvidia的安全合規與出口管制漏洞高度關切，可能引發更嚴格的監管法案與地緣政治審查。",
+          "title_zh": "美國管不住輝達矛頭指向ASML！擬擴大晶片禁令 歐洲拒當跟班",
+          "summary": "美國國會研擬擴大對中國半導體出口限制並施壓荷蘭艾司摩爾，引發歐盟質疑美國連自家的輝達先進晶片流入中國都管不住，何以要求歐洲配合。歐盟貿易執委表示盟友間管制應協商取得共識，艾司摩爾也擔憂新措施帶來意外後果。加上關稅與地緣政治爭端，歐洲對於跟進美國單方面收緊管制的態度並不積極。",
+          "why": "美歐半導體政策分歧可能影響艾司摩爾等半導體設備廠營運，並牽動全球半導體供應鏈格局。",
           "supported": true,
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+          "source": "自由財經",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5669602",
           "basis": "原文",
-          "source_count": 3
+          "source_count": 2
         },
         {
-          "title_zh": "技術領先恐葬送！ASML急喊：美收緊管制 反幫陸養出對手",
-          "summary": "荷蘭半導體設備巨擘艾司摩爾地緣政治及全球政策事務負責人塞巴斯蒂安·雷恩在荷蘭議會聽證會上警告，美國國會試圖收緊對大陸半導體出口管制，連已交付設備的維修服務都可能受限，這恐產生反效果並幫艾司摩爾養出競爭對手。美國國會公布的2027財年《國防授權法》妥協文本包含多項限制，艾司摩爾擔憂其影響業務，而大陸是其2025年最大市場且預計2026年貢獻約五分之一營收。",
-          "why": "美國擴大半導體出口管制將直接衝擊ASML的中國業務營收，並可能加速中國本土半導體設備產業的發展。",
-          "supported": true,
-          "source": "中時新聞網",
-          "url": "https://www.chinatimes.com/realtimenews/20261210001778-260409",
-          "basis": "原文",
-          "source_count": 3
-        },
-        {
-          "title_zh": "眾議院未能推進國防授權法案，晶片出口管制法案陷入危機",
-          "summary": "美國眾議院週四以197票對224票投票拒絕了包含晶片出口管制的年度國防授權法案，使打擊對中國銷售人工智慧晶片的推動陷入危機。此法案失敗降低了國會今年通過此類法案的希望，但尚未完全終止該努力，國會正與時間賽跑，因本屆國會預計於1月3日結束。該國防授權法案納入了MATCH Act、AI Overwatch Act及Chip Security Act等出口管制規定。",
-          "why": "反映美國國會對AI晶片對中出口管制的立法進度受阻，影響半導體出口政策的落實時程。",
+          "title_zh": "眾議院未通過國防授權法案 晶片出口管制法案陷入危機",
+          "summary": "美國眾議院週四以197票對224票否決了年度國防授權法案（NDAA），導致法案內包含的AI晶片出口管制條款推進受挫。該管制措施涵蓋限制AI晶片、晶片製造設備及遠端算力調用等三項法案內容。雖然法案仍有修改或交由參議院推進的可能，但隨本屆國會於1月3日結束，立法時間已極為緊迫。",
+          "why": "美國晶片法規立法進程受阻，直接牽動輝達等AI晶片廠商與半導體設備產業對中出口限制的實施走向。",
           "supported": true,
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
           "basis": "原文",
-          "source_count": 2
+          "source_count": 1
         },
         {
-          "title_zh": "美國會擬擴大對陸晶片管制 陸商務部：強烈反對 一意孤行必將反制",
-          "summary": "針對美國參眾兩院將多項科技限制措施納入2027財年《國防授權法案》草案，擬進一步限制先進AI晶片出口並將設備維修等納入監管，大陸商務部10日表示強烈不滿與堅決反對。商務部批評美方濫用出口管制與長臂管轄，並警告若美方一意孤行，中方必將採取措施予以反制。",
-          "why": "美中科技戰再度升溫，擴大晶片與設備維修管制將對全球半導體供應鏈及中美貿易關係帶來實質衝擊。",
+          "title_zh": "川普表示美國將延長與中國的貿易休戰協議",
+          "summary": "美國總統川普宣布將延長原定於1月10日到期的美中貿易協議，維持關稅、關鍵礦產及AI晶片貿易的共識，並稱中國將購買更多大豆等產品。兩國先前於南韓釜山達成協議，由美方削減對中國進口關稅以換取北京放寬稀土出口限制。川普隨後將於邁阿密舉行的G20峰會上與中國國家主席習近平展開第四次會面。",
+          "why": "美中延長貿易休戰協議有助於舒緩科技與原物料貿易緊張局勢，影響稀土、農產品及AI晶片供應鏈。",
           "supported": true,
-          "source": "經濟日報",
-          "url": "https://money.udn.com/money/story/5603/9933026",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
           "basis": "原文",
-          "source_count": 2
+          "source_count": 1
+        },
+        {
+          "title_zh": "中國企業尋求在美國租用輝達晶片算力，繞開出口管制",
+          "summary": "面對美國收緊AI晶片出口與東南亞遠端調用新規，中國科技公司開始轉向直接在美國本土資料中心租用輝達晶片算力。雖然華為推出昇騰950DT晶片供推論使用，但其效率僅約輝達Blackwell晶片的30%至40%，且產能吃緊交付期最長需達1年。美國強硬派主張禁止美國資料中心接納中國客戶，但資料中心業者指出中國客戶收入龐大，切斷服務恐削弱AI熱潮。",
+          "why": "凸顯中國AI算力缺口及對美算力依賴，將影響美國雲端資料中心業者營收與華為國產晶片替代進程。",
+          "supported": true,
+          "source": "TechNews 科技新報",
+          "url": "https://technews.tw/2026/12/11/chinese-companies-seek-legal-access-to-nvidia-computing-power-in-the-us/",
+          "basis": "原文",
+          "source_count": 1
         }
       ]
     }
