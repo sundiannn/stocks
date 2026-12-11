@@ -6,14 +6,36 @@ import re
 from .news import google_news, dedupe, trusted, fetch_text
 from .ai import ask_gemini, PROMPT_SCORE, PROMPT_SUMMARY, NewsScore, NewsSummary
 
+# 【2026/12/11 擴充】原本 AI 類直接搜 Nvidia，三類新聞大多被輝達佔走。
+# 改為：AI 類拿掉 Nvidia、加入其他 AI 公司；半導體加入記憶體、設備與供應鏈；政策加入稀土、貿易休戰、232 條款。
+# Google News RSS 每次搜尋最多回傳 100 則，關鍵字全塞在同一個搜尋裡會被非白名單媒體擠掉
+# （實測候選從 83 則掉到 48 則），所以每類拆成幾組較小的搜尋。
+# 新聞歸哪一類由 Gemini 評分時決定，不是看從哪個關鍵字抓到。
 CATEGORY_QUERIES = {
-    "AI": ('OpenAI OR Nvidia OR "AI model"', "人工智慧 OR 生成式AI"),
-    "半導體": ("semiconductor OR TSMC OR chipmaker", "半導體 OR 台積電"),
-    "政策": ('"export controls" OR "CHIPS Act" OR tariffs chips', "晶片 管制 OR 關稅 半導體"),
+    "AI": [
+        ("en", 'OpenAI OR Anthropic OR "Google Gemini"'),
+        ("en", '"Meta AI" OR "Microsoft AI" OR "AI model" OR "AI agent"'),
+        ("zh", "人工智慧 OR 生成式AI"),
+        ("zh", "AI代理 OR 大型語言模型"),
+    ],
+    "半導體": [
+        ("en", "semiconductor OR TSMC OR chipmaker"),
+        ("en", 'Samsung OR "SK Hynix" OR Micron OR ASML OR HBM'),
+        ("en", '"chip supply chain" OR foundry'),
+        ("zh", "半導體 OR 台積電"),
+        ("zh", "聯發科 OR 記憶體 OR 先進封裝"),
+        ("zh", "晶圓代工 OR 封測 OR 半導體供應鏈 OR AI伺服器 供應鏈"),
+    ],
+    "政策": [
+        ("en", '"export controls" OR "CHIPS Act" OR tariffs chips'),
+        ("en", '"rare earth" OR "trade truce" OR "Section 232"'),
+        ("zh", "晶片 管制 OR 關稅 半導體"),
+        ("zh", "出口管制 OR 美中貿易 OR 稀土"),
+    ],
 }
 CATEGORIES = list(CATEGORY_QUERIES)
 MIN_SCORE = 3       # 最低分門檻
-PER_CATEGORY = 4    # 每類最多幾則
+PER_CATEGORY = 6    # 每類最多幾則（2026/12/11 由 4 改為 6）
 MULTI_SOURCE = 3    # 幾家以上媒體報導加 1 分
 TEXT_LIMIT = 3000
 
@@ -35,10 +57,11 @@ def summarize(selected, ids):
 
 
 def build_world_news():
-    # 4.1 抓取（每類中英文各一組）
+    # 4.1 抓取（每類中英文各幾組）
     raw = []
-    for en, zh in CATEGORY_QUERIES.values():
-        raw += google_news(en, "en") + google_news(zh, "zh")
+    for queries in CATEGORY_QUERIES.values():
+        for lang, q in queries:
+            raw += google_news(q, lang)
     # 4.2 先套白名單，再去重
     items = dedupe([it for it in raw if trusted(it["source"])])
     print(f"  抓到 {len(raw)} 則，白名單＋去重後 {len(items)} 則候選")
