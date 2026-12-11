@@ -48,7 +48,8 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "已站上均線，維持追蹤"
+        "reason": "已站上均線，維持追蹤",
+        "others": []
       },
       {
         "code": "DXD",
@@ -65,7 +66,8 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "已站上均線，維持追蹤"
+        "reason": "已站上均線，維持追蹤",
+        "others": []
       },
       {
         "code": "PSQ",
@@ -82,7 +84,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "已站上均線，維持追蹤"
+        "reason": "已站上均線，維持追蹤",
+        "others": [
+          {
+            "days": 60,
+            "sma": 26.34,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "NVO",
@@ -99,7 +108,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "others": [
+          {
+            "days": 57,
+            "sma": 39.59,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "NFLX",
@@ -116,7 +132,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤"
+        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "others": [
+          {
+            "days": 65,
+            "sma": 66.15,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "AAPL",
@@ -133,7 +156,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "others": [
+          {
+            "days": 19,
+            "sma": 350.97,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "MRVL",
@@ -150,7 +180,8 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "others": []
       },
       {
         "code": "1802",
@@ -167,7 +198,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": ""
+        "reason": "",
+        "others": [
+          {
+            "days": 58,
+            "sma": 63.67,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "BJ",
@@ -184,7 +222,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "others": [
+          {
+            "days": 70,
+            "sma": 100.74,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "MP",
@@ -201,7 +246,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "others": [
+          {
+            "days": 50,
+            "sma": 39.31,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "3231",
@@ -218,7 +270,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": ""
+        "reason": "",
+        "others": [
+          {
+            "days": 53,
+            "sma": 174.26,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "META",
@@ -235,7 +294,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤"
+        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "others": [
+          {
+            "days": 24,
+            "sma": 626.03,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "COST",
@@ -252,7 +318,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤"
+        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "others": [
+          {
+            "days": 56,
+            "sma": 1021.2,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "2317",
@@ -269,7 +342,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": ""
+        "reason": "",
+        "others": [
+          {
+            "days": 57,
+            "sma": 236.92,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "AMZN",
@@ -286,7 +366,19 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "others": [
+          {
+            "days": 19,
+            "sma": 256.82,
+            "position": "上方"
+          },
+          {
+            "days": 29,
+            "sma": 257.7,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "AMZN",
@@ -303,7 +395,19 @@
         "state": "追蹤中",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "仍在 −3%～0% 區間，維持追蹤"
+        "reason": "仍在 −3%～0% 區間，維持追蹤",
+        "others": [
+          {
+            "days": 29,
+            "sma": 257.7,
+            "position": "上方"
+          },
+          {
+            "days": 47,
+            "sma": 256.79,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "AAPL",
@@ -320,7 +424,14 @@
         "state": "追蹤中",
         "start_date": "2026-12-10",
         "days_tracked": 1,
-        "reason": "進入 −3%～0% 區間，開始追蹤"
+        "reason": "進入 −3%～0% 區間，開始追蹤",
+        "others": [
+          {
+            "days": 58,
+            "sma": 344.55,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "^DJI",
@@ -337,7 +448,8 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": []
       },
       {
         "code": "GC=F",
@@ -354,7 +466,8 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": []
       },
       {
         "code": "^GSPC",
@@ -371,7 +484,14 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 60,
+            "sma": 7551.02,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "GOOGL",
@@ -388,7 +508,19 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 55,
+            "sma": 309.76,
+            "position": "上方"
+          },
+          {
+            "days": 89,
+            "sma": 322.91,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "^IXIC",
@@ -405,7 +537,14 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 102,
+            "sma": 25842.61,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "RKLB",
@@ -422,7 +561,14 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 25,
+            "sma": 55.25,
+            "position": "下方"
+          }
+        ]
       },
       {
         "code": "COIN",
@@ -439,7 +585,14 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 63,
+            "sma": 151.22,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "QCOM",
@@ -456,7 +609,14 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 73,
+            "sma": 174.33,
+            "position": "上方"
+          }
+        ]
       },
       {
         "code": "INTC",
@@ -473,7 +633,8 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": []
       },
       {
         "code": "MP",
@@ -490,7 +651,14 @@
         "state": "未追蹤",
         "start_date": "2026-12-09",
         "days_tracked": 2,
-        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）"
+        "reason": "跌破 −3%，停止追蹤（當天最後播報一次）",
+        "others": [
+          {
+            "days": 24,
+            "sma": 37.09,
+            "position": "下方"
+          }
+        ]
       }
     ]
   },

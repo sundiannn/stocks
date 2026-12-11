@@ -62,10 +62,10 @@
         <details class="track {% if it.state != '追蹤中' %}stopped{% endif %}">
           <summary>
             <span class="code">{{ it.code }}</span>
-            <span class="ma-tag">{{ it.term }}</span>
+            <span class="ma-tag">MA{{ it.sma_days }}</span>
             <span class="dist {{ it.distance | updown }}">{{ it.distance | pct }}</span>
             <span class="others">
-              {% for o in it.others or [] %}<span class="other {{ 'above' if o.position == '上方' else 'below' }}">{{ '短期' if o.days <= 40 else '長期' }}在{{ o.position }}</span>{% endfor %}
+              {% for o in it.others or [] %}<span class="other {{ 'above' if o.position == '上方' else 'below' }}">MA{{ o.days }} 在{{ o.position }}</span>{% endfor %}
               {% if it.state != "追蹤中" %}<span class="badge gray">停止追蹤</span>
               {% elif it.distance >= 0 %}<span class="badge red">已站上</span>{% endif %}
             </span>
