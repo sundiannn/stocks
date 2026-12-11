@@ -2,8 +2,13 @@ name: 每日晨報
 
 on:
   schedule:
-    - cron: "7 23 * * *"   # UTC 23:07 = 台灣 07:07，每天執行（含週末）
-  workflow_dispatch:       # 也可以在 Actions 頁面手動觸發
+    # 【備援，2026/12/12】GitHub 的排程在負載高時會延遲甚至跳過
+    # （12/11 的 07:07 排程延遲到 19:59 才執行），所以排三個時間點。
+    # 第一次產生晨報後，之後的排程會在「檢查今天是否已產生晨報」那一步直接跳過。
+    - cron: "7 23 * * *"    # UTC 23:07 = 台灣 07:07（主要）
+    - cron: "37 23 * * *"   # UTC 23:37 = 台灣 07:37（備援）
+    - cron: "7 0 * * *"     # UTC 00:07 = 台灣 08:07（備援）
+  workflow_dispatch:        # 也可以在 Actions 頁面手動觸發（手動執行一律照跑，不檢查）
     inputs:
       only_publish:
         description: "只重新發布網站（不產生晨報、不呼叫 Gemini）"
@@ -23,19 +28,35 @@ jobs:
   report:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
     steps:
       - uses: actions/checkout@v5
 
+      # 只有排程觸發才檢查：今天（台灣日期）的晨報已經在 repo 裡 → 這次排程什麼都不做
+      - name: 檢查今天是否已產生晨報
+        id: guard
+        run: |
+          f="data/reports/$(TZ=Asia/Taipei date +%Y-%m-%d).json"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "$f" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "今天的晨報已產生（$f），這次排程跳過"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v6
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.13"
           cache: pip
 
       - name: 安裝套件
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: 產生當日晨報資料
-        if: ${{ !inputs.only_publish }}
+        if: ${{ steps.guard.outputs.skip != 'true' && !inputs.only_publish }}
         env:
           PYTHONIOENCODING: utf-8
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -44,18 +65,21 @@ jobs:
         run: python main.py
 
       - name: Commit 晨報資料
-        if: ${{ !inputs.only_publish }}
+        if: ${{ steps.guard.outputs.skip != 'true' && !inputs.only_publish }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "晨報 $(TZ=Asia/Taipei date +%Y-%m-%d)"
+          git pull --rebase    # 執行期間若有盤中偵測或其他提交，先合併再推送
           git push
 
       - name: 產生網站
+        if: steps.guard.outputs.skip != 'true'
         run: python scripts/build_site.py
 
       - uses: actions/upload-pages-artifact@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           path: _site
 
@@ -65,6 +89,7 @@ jobs:
   # 拆開後要等第一個工作完全結束才開始，是 GitHub 官方範本的寫法。
   deploy:
     needs: report
+    if: needs.report.outputs.skip != 'true'   # 排程跳過時不發布
     runs-on: ubuntu-latest
     environment:
       name: github-pages
