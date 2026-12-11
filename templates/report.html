@@ -62,10 +62,10 @@
         <details class="track {% if it.state != '追蹤中' %}stopped{% endif %}">
           <summary>
             <span class="code">{{ it.code }}</span>
-            <span class="ma-tag">MA{{ it.sma_days }}</span>
+            <span class="ma-tag">{{ it.term }}</span>
             <span class="dist {{ it.distance | updown }}">{{ it.distance | pct }}</span>
             <span class="others">
-              {% for o in it.others or [] %}<span class="other {{ 'above' if o.position == '上方' else 'below' }}">MA{{ o.days }} 在{{ o.position }}</span>{% endfor %}
+              {% for o in it.others or [] %}<span class="other {{ 'above' if o.position == '上方' else 'below' }}">{{ '短期' if o.days <= 40 else '長期' }}在{{ o.position }}</span>{% endfor %}
               {% if it.state != "追蹤中" %}<span class="badge gray">停止追蹤</span>
               {% elif it.distance >= 0 %}<span class="badge red">已站上</span>{% endif %}
             </span>
@@ -92,7 +92,7 @@
     <div class="panel-head">
       <h2>均線訊號掃描</h2>
       {% if r.signals and r.signals.status == "ok" %}
-      <span class="hint">{{ r.signals.mode }}資料・已掃描 {{ r.signals.scanned }}/{{ r.signals.total }}</span>
+      <span class="hint">{% if r.signals.scanned_at %}<b class="live">盤中偵測 {{ r.signals.scanned_at[5:] }}</b>{% else %}{{ r.signals.mode }}資料{% endif %}・已掃描 {{ r.signals.scanned }}/{{ r.signals.total }}</span>
       {% endif %}
     </div>
     {% set sg = r.signals %}
@@ -107,7 +107,7 @@
       {% if scan_url %}
       <a class="btn" href="{{ scan_url }}" target="_blank" rel="noopener" title="到 GitHub 按 Run workflow，約 1–2 分鐘後網站更新">⟳ 偵測（盤中）</a>
       {% else %}
-      <span class="btn disabled" title="下一階段啟用">⟳ 偵測（盤中）</span>
+      <span class="btn disabled" title="尚未設定偵測 workflow">⟳ 偵測（盤中）</span>
       {% endif %}
       {% if sg and sg.status == "ok" %}
       <a class="btn primary" href="signals-{{ r.date }}.html">明細 →</a>

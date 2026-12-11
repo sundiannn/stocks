@@ -10,6 +10,9 @@
     _site/signals-YYYY-MM-DD.html   均線訊號明細（走勢圖只有最新一期有）
     _site/news-YYYY-MM-DD.html      全部新聞（分類）
     _site/style.css                 樣式
+
+盤中手動偵測（scripts/scan.py → data/scan.json）若比最新一期晨報新，
+最新一期的訊號摘要與明細會改用盤中結果，並標示偵測時間。
 """
 import argparse
 import re
@@ -80,7 +83,7 @@ def load_reports(data_dir):
     return reports  # 依日期由舊到新
 
 
-def build(data_dir, out_dir, chart_file):
+def build(data_dir, out_dir, chart_file, scan_file):
     reports = load_reports(data_dir)
     if not reports:
         raise SystemExit(f"在 {data_dir} 找不到晨報資料")
@@ -105,6 +108,16 @@ def build(data_dir, out_dir, chart_file):
     out.mkdir(parents=True)
     shutil.copy(ROOT / "static" / "style.css", out / "style.css")
 
+    # 盤中手動偵測（data/scan.json）比最新一期晨報還新 → 最新一期的訊號區改用盤中結果
+    # 隔天早上新晨報產生後，scan.json 就比較舊，自動回到晨報自己的收盤結果
+    latest = reports[-1]
+    if Path(scan_file).exists():
+        scan = json.loads(Path(scan_file).read_text(encoding="utf-8"))
+        if scan["generated_at"] > latest["generated_at"]:
+            latest["signals"] = dict(scan["signals"], scanned_at=scan["generated_at"])
+            charts[latest["date"]] = scan["charts"]
+            print(f"訊號區使用盤中偵測結果（{scan['generated_at']}）")
+
     history = [r["date"] for r in reversed(reports)]   # 由新到舊
 
     for i, r in enumerate(reports):
@@ -118,7 +131,6 @@ def build(data_dir, out_dir, chart_file):
             html = tpl_signals.render(r=r, charts=charts.get(r["date"], {}))
             (out / f"signals-{r['date']}.html").write_text(html, encoding="utf-8")
 
-    latest = reports[-1]
     prev_date = reports[-2]["date"] if len(reports) > 1 else None
     html = tpl.render(r=latest, is_index=True, history=history, scan_url=scan_url,
                       prev_date=prev_date, next_date=None)
@@ -132,5 +144,6 @@ if __name__ == "__main__":
     ap.add_argument("--data", default=str(ROOT / "data" / "reports"))
     ap.add_argument("--out", default=str(ROOT / "_site"))
     ap.add_argument("--charts", default=str(ROOT / "data" / "charts.json"))
+    ap.add_argument("--scan", default=str(ROOT / "data" / "scan.json"))
     args = ap.parse_args()
-    build(args.data, args.out, args.charts)
+    build(args.data, args.out, args.charts, args.scan)

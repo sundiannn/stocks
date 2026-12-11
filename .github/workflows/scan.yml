@@ -1,0 +1,64 @@
+name: 盤中均線偵測
+
+# 網站上的「⟳ 偵測（盤中）」按鈕連到這裡，按 Run workflow 手動執行。
+# 只跑均線訊號掃描（不抓新聞、不呼叫 Gemini），約 1–2 分鐘後網站更新。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write          # 把 data/scan.json commit 回 repo
+  pages: write
+  id-token: write
+
+concurrency:               # 和每日晨報共用同一組：兩個不會同時跑，避免互相覆蓋
+  group: daily-report
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: 安裝套件
+        run: pip install -r requirements.txt
+
+      - name: 盤中均線訊號掃描
+        env:
+          PYTHONIOENCODING: utf-8
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python scripts/scan.py
+
+      - name: Commit 掃描結果
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/scan.json
+          git diff --cached --quiet || git commit -m "盤中偵測 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
+
+      - name: 產生網站
+        run: python scripts/build_site.py
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:                  # 和 daily.yml 一樣，發布拆成獨立工作（避免找不到打包檔）
+    needs: scan
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: 發布到 GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5

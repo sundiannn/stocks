@@ -8,7 +8,7 @@
 {% set sg = r.signals %}
 <section class="panel">
   <div class="panel-head"><h2>今日摘要</h2>
-    <span class="hint">{{ sg.mode }}資料・已掃描 {{ sg.scanned }}/{{ sg.total }}</span></div>
+    <span class="hint">{% if sg.scanned_at %}<b class="live">盤中偵測 {{ sg.scanned_at[5:] }}</b>{% else %}{{ sg.mode }}資料{% endif %}・已掃描 {{ sg.scanned }}/{{ sg.total }}</span></div>
   {{ m.signal_summary(sg) }}
 </section>
 

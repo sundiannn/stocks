@@ -225,3 +225,4 @@ footer { margin-top: 40px; font-size: .8rem; color: var(--muted); border-top: 1p
   .track summary { grid-template-columns: 5em 3.6em 4.6em 1fr; gap: 6px; }
   .indbox { min-width: 0; }
 }
+.hint .live { color: var(--warn, #d08a00); font-weight: 600; }
