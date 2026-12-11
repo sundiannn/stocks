@@ -6,9 +6,8 @@
 
 輸出：
     _site/index.html                首頁：最新一期晨報＋歷史列表
-    _site/YYYY-MM-DD.html           每一期的晨報（上半：接近均線名單＋訊號摘要；下半：重點新聞）
+    _site/YYYY-MM-DD.html           每一期的晨報（上半：接近均線名單＋訊號摘要；下半：全部新聞）
     _site/signals-YYYY-MM-DD.html   均線訊號明細（走勢圖只有最新一期有）
-    _site/news-YYYY-MM-DD.html      全部新聞（分類）
     _site/style.css                 樣式
 
 盤中手動偵測（scripts/scan.py → data/scan.json）若比最新一期晨報新，
@@ -93,7 +92,6 @@ def build(data_dir, out_dir, chart_file, scan_file):
     env.filters.update(num=fmt_num, pct=fmt_pct, updown=updown, cdate=fmt_date, short=short_name)
     tpl = env.get_template("report.html")
     tpl_signals = env.get_template("signals.html")
-    tpl_news = env.get_template("news.html")
     scan_url = f"{REPO}/actions/workflows/scan.yml" if SCAN_WORKFLOW.exists() else None
 
     # 走勢圖資料只有最新一份，日期相同的那一期才顯示
@@ -126,7 +124,6 @@ def build(data_dir, out_dir, chart_file, scan_file):
         html = tpl.render(r=r, is_index=False, history=history, scan_url=scan_url,
                           prev_date=prev_date, next_date=next_date)
         (out / f"{r['date']}.html").write_text(html, encoding="utf-8")
-        (out / f"news-{r['date']}.html").write_text(tpl_news.render(r=r), encoding="utf-8")
         if r.get("signals", {}).get("status") == "ok":
             html = tpl_signals.render(r=r, charts=charts.get(r["date"], {}))
             (out / f"signals-{r['date']}.html").write_text(html, encoding="utf-8")
