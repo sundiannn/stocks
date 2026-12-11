@@ -226,7 +226,3 @@ footer { margin-top: 40px; font-size: .8rem; color: var(--muted); border-top: 1p
   .indbox { min-width: 0; }
 }
 .hint .live { color: var(--warn, #d08a00); font-weight: 600; }
-/* 首頁直接列出全部新聞：面板裡的新聞卡用較深底色區分 */
-.panel .news { background: var(--card2); }
-.news-panel h3 { margin: 18px 0 8px; }
-.news-panel .stock-group h4 { margin: 8px 0 6px; }

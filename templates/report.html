@@ -116,72 +116,47 @@
   </section>
 </div>
 
-<!-- ========== 下：新聞（全部直接列出） ========== -->
-{% set sn = r.stock_news %}
-{% set wn = r.world_news %}
+<!-- ========== 下：重點新聞（左個股、右國際，全部直接列出） ========== -->
 <section class="panel news-panel">
   <div class="panel-head">
-    <h2>個股消息</h2>
-    <span class="hint">均線追蹤中或今天有訊號的股票・利空排前面</span>
+    <h2>重點新聞</h2>
   </div>
-  {% if sn.status != "ok" %}
-  <p class="failed">今日資料取得失敗{% if sn.message %}（{{ sn.message }}）{% endif %}</p>
-  {% elif not sn["items"] %}
-  <p class="note">今天沒有利多或利空消息。</p>
-  {% else %}
-  {% for sent in ["利空", "利多"] %}
-  {% set group = sn.groups | selectattr("sentiment", "equalto", sent) | list %}
-  {% if group %}
-  <h3>{{ sent }}</h3>
-  {% for g in group %}
-  <div class="stock-group">
-    <h4>{{ g.name | short }} <small>{{ g.code }}</small></h4>
-    {% for it in g["items"] %}
-    <article class="news">
-      <span class="badge {{ 'red' if sent == '利多' else 'green' }}">{{ sent }}</span>
-      <p>{{ it.summary }}</p>
-      <p class="why">影響：{{ it.reason }}</p>
-      <p class="src">
-        <a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.source }}</a>
-        · 依{{ it.basis }}整理
-        {% if it.duplicates %}· 另有 {{ it.duplicates }} 則相同事件{% endif %}
-      </p>
-    </article>
-    {% endfor %}
+  <div class="news-split">
+    <div>
+      <h3>個股消息 <small>追蹤中或今天有訊號的股票</small></h3>
+      {% set sn = r.stock_news %}
+      {% if sn.status != "ok" %}
+      <p class="failed">今日資料取得失敗{% if sn.message %}（{{ sn.message }}）{% endif %}</p>
+      {% elif not sn["items"] %}
+      <p class="note">今天沒有利多或利空消息。</p>
+      {% else %}
+      {% for it in sn.sorted %}
+      <article class="brief">
+        <span class="badge {{ 'red' if it.sentiment == '利多' else 'green' }}">{{ it.sentiment }}</span>
+        <b>{{ it.name | short }}</b> <small>{{ it.code }}</small>
+        <a class="clamp" href="{{ it.url }}" target="_blank" rel="noopener">{{ it.summary }}</a>
+      </article>
+      {% endfor %}
+      {% endif %}
+    </div>
+    <div>
+      <h3>國際重要新聞</h3>
+      {% set wn = r.world_news %}
+      {% if wn.status != "ok" %}
+      <p class="failed">今日資料取得失敗{% if wn.message %}（{{ wn.message }}）{% endif %}</p>
+      {% else %}
+      {% for cat in ["AI", "半導體", "政策"] %}
+      {% for it in wn.categories.get(cat, []) %}
+      <article class="brief">
+        <span class="badge blue">{{ cat }}</span>
+        <a href="{{ it.url }}" target="_blank" rel="noopener"><b>{{ it.title_zh }}</b></a>
+        <p class="clamp">{{ it.summary }}</p>
+      </article>
+      {% endfor %}
+      {% endfor %}
+      {% endif %}
+    </div>
   </div>
-  {% endfor %}
-  {% endif %}
-  {% endfor %}
-  {% endif %}
-</section>
-
-<section class="panel news-panel">
-  <div class="panel-head">
-    <h2>國際重要新聞</h2>
-    <span class="hint">AI 評分後每類最多 6 則</span>
-  </div>
-  {% if wn.status != "ok" %}
-  <p class="failed">今日資料取得失敗{% if wn.message %}（{{ wn.message }}）{% endif %}</p>
-  {% else %}
-  {% for cat in ["AI", "半導體", "政策"] %}
-  <h3>{{ cat }}</h3>
-  {% set items = wn.categories.get(cat, []) %}
-  {% for it in items %}
-  <article class="news">
-    <h4><a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title_zh }}</a></h4>
-    <p>{{ it.summary }}</p>
-    <p class="why">為什麼重要：{{ it.why }}</p>
-    <p class="src">
-      {{ it.source }} · 依{{ it.basis }}整理
-      {% if it.source_count >= 3 %}· <strong>{{ it.source_count }} 家媒體報導</strong>{% endif %}
-      {% if not it.supported %}· <span class="warn">內文未充分支持標題</span>{% endif %}
-    </p>
-  </article>
-  {% else %}
-  <p class="note">今天沒有達到門檻的新聞。</p>
-  {% endfor %}
-  {% endfor %}
-  {% endif %}
 </section>
 
 {% if r.sheet_errors %}
