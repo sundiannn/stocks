@@ -30,12 +30,15 @@ def build_ma_tracking(watchlist, stocks, data, write=True):
         states, starts = dict(s["states"]), dict(s["start_dates"])
         latest = None
 
+        # 先算好每條均線，才能比較「其他均線在這條均線的上方還是下方」
+        metrics = {}
         for n in s["ma_days"]:
             try:
-                m = ma_metrics(df, n, s["code"])
+                metrics[n] = ma_metrics(df, n, s["code"])
             except Exception as e:
                 errors.append(f"{s['code']} {s['name']} MA{n}：{e}")
-                continue
+
+        for n, m in metrics.items():
             latest = m["date"]
             old, start = states[n], starts[n]
             is_new = m["date"] > last          # 這支股票有新的交易日資料
@@ -64,6 +67,10 @@ def build_ma_tracking(watchlist, stocks, data, write=True):
                     "state": new, "start_date": start,
                     "days_tracked": sum(1 for d in m["trading_dates"] if d >= start),
                     "reason": reason,
+                    # 同一支股票的其他均線，在這條均線的上方還是下方（程式比較 SMA 數值）
+                    "others": [{"days": k, "sma": o["sma"],
+                                "position": "上方" if o["sma"] > m["sma"] else "下方"}
+                               for k, o in metrics.items() if k != n],
                 })
 
         if latest is None:

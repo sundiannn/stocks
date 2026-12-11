@@ -5,9 +5,22 @@
 {% block nav %}
 <nav class="pager">
   {% if prev_date %}<a href="{{ prev_date }}.html">← {{ prev_date | cdate }}</a>{% else %}<span></span>{% endif %}
-  {% if not is_index %}<a href="index.html">最新一期</a>{% endif %}
+  <div class="cal-wrap">
+    <button type="button" class="btn cal-btn" aria-expanded="false">📅 歷史晨報</button>
+    <div class="cal-pop" hidden>
+      <div class="cal-head">
+        <button type="button" class="cal-prev" aria-label="上個月">‹</button>
+        <b class="cal-title"></b>
+        <button type="button" class="cal-next" aria-label="下個月">›</button>
+      </div>
+      <div class="cal-grid"></div>
+      <p class="cal-note">有晨報的日期可以點選</p>
+      {% if not is_index %}<a class="cal-latest" href="index.html">回到最新一期</a>{% endif %}
+    </div>
+  </div>
   {% if next_date %}<a href="{{ next_date }}.html">{{ next_date | cdate }} →</a>{% else %}<span></span>{% endif %}
 </nav>
+<script type="application/json" id="history-data">{{ {"dates": history, "current": r.date} | tojson }}</script>
 {% endblock %}
 
 {% block content %}
@@ -32,7 +45,7 @@
   <section class="panel">
     <div class="panel-head">
       <h2>接近均線名單</h2>
-      <span class="hint">距離均線 −3%～0% 開始追蹤，跌破 −3% 停止</span>
+      <span class="hint">離均線 −3%～0% 開始追蹤，跌破 −3% 停止・點一下看細節</span>
     </div>
     {% set ma = r.ma_tracking %}
     {% if ma.status != "ok" %}
@@ -41,21 +54,25 @@
     <p class="note">目前沒有接近均線的股票。</p>
     {% else %}
     {% if not ma.is_new_trading_day %}
-    <p class="note">休市，以下為 {{ ma.data_date | cdate }} 收盤數據，追蹤狀態未更新。</p>
+    <p class="note">沒有新的收盤資料（休市或今天已執行過），以下為 {{ ma.data_date | cdate }} 收盤數據，追蹤狀態未更新。</p>
     {% endif %}
     <ul class="track-list">
       {% for it in ma["items"] %}
       <li>
         <details class="track {% if it.state != '追蹤中' %}stopped{% endif %}">
           <summary>
-            <span class="stock">{{ it.name | short }} <small>{{ it.code }}</small></span>
-            <span class="ma-tag">MA{{ it.sma_days }}{% if it.term %}・{{ it.term }}{% endif %}</span>
+            <span class="code">{{ it.code }}</span>
+            <span class="ma-tag">MA{{ it.sma_days }}</span>
             <span class="dist {{ it.distance | updown }}">{{ it.distance | pct }}</span>
-            {% if it.state != "追蹤中" %}<span class="badge gray">停止追蹤</span>
-            {% elif it.distance >= 0 %}<span class="badge red">已站上</span>
-            {% else %}<span class="badge amber">追蹤中</span>{% endif %}
+            <span class="others">
+              {% for o in it.others or [] %}<span class="other {{ 'above' if o.position == '上方' else 'below' }}">MA{{ o.days }} 在{{ o.position }}</span>{% endfor %}
+              {% if it.state != "追蹤中" %}<span class="badge gray">停止追蹤</span>
+              {% elif it.distance >= 0 %}<span class="badge red">已站上</span>{% endif %}
+            </span>
+          </summary>
           </summary>
           <dl class="facts">
+            <dt>名稱</dt><dd>{{ it.name }}</dd>
             <dt>收盤（{{ it.date | cdate }}）</dt><dd>{{ it.close | num }}</dd>
             <dt>{{ it.sma_days }} 日 SMA</dt><dd>{{ it.sma | num }}</dd>
             <dt>成交量</dt><dd>{{ (it.volume if it.volume is defined else it.volume_lots) | num(0) }} {{ it.volume_unit if it.volume_unit is defined else "張" }}</dd>
@@ -151,14 +168,49 @@
 </section>
 {% endif %}
 
-{% if is_index %}
-<section class="history">
-  <h2>歷史晨報</h2>
-  <ul>
-    {% for d in history %}
-    <li><a href="{{ d }}.html">{{ d | cdate }}</a></li>
-    {% endfor %}
-  </ul>
-</section>
-{% endif %}
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+// ---------- 歷史晨報小日曆：有晨報的日期才能點 ----------
+(() => {
+  const { dates, current } = JSON.parse(document.getElementById("history-data").textContent);
+  const have = new Set(dates);
+  const btn = document.querySelector(".cal-btn"), pop = document.querySelector(".cal-pop");
+  const grid = pop.querySelector(".cal-grid"), title = pop.querySelector(".cal-title");
+  const sorted = [...dates].sort();
+  const first = sorted[0].slice(0, 7), last = sorted[sorted.length - 1].slice(0, 7);
+  let [y, m] = current.split("-").map(Number);   // 從目前這一期的月份開始
+  const pad = n => String(n).padStart(2, "0");
+
+  function render() {
+    const ym = `${y}-${pad(m)}`;
+    title.textContent = `${y} 年 ${m} 月`;
+    pop.querySelector(".cal-prev").disabled = ym <= first;
+    pop.querySelector(".cal-next").disabled = ym >= last;
+    let html = "日一二三四五六".split("").map(d => `<span class="dow">${d}</span>`).join("");
+    const startDow = new Date(y, m - 1, 1).getDay();
+    const days = new Date(y, m, 0).getDate();
+    html += "<span></span>".repeat(startDow);
+    for (let d = 1; d <= days; d++) {
+      const iso = `${ym}-${pad(d)}`;
+      const cls = iso === current ? "day cur" : "day";
+      html += have.has(iso) ? `<a class="${cls}" href="${iso}.html">${d}</a>` : `<span class="day off">${d}</span>`;
+    }
+    grid.innerHTML = html;
+  }
+  function move(step) { m += step; if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; } render(); }
+  pop.querySelector(".cal-prev").addEventListener("click", () => move(-1));
+  pop.querySelector(".cal-next").addEventListener("click", () => move(1));
+  btn.addEventListener("click", e => {
+    e.stopPropagation();
+    pop.hidden = !pop.hidden;
+    btn.setAttribute("aria-expanded", String(!pop.hidden));
+    if (!pop.hidden) render();
+  });
+  document.addEventListener("click", e => { if (!pop.contains(e.target)) { pop.hidden = true; btn.setAttribute("aria-expanded", "false"); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") pop.hidden = true; });
+})();
+</script>
 {% endblock %}

@@ -90,13 +90,18 @@ h4 { margin: 0 0 6px; font-size: 1rem; }
 .track-list { list-style: none; margin: 0; padding: 0; }
 .track-list li { border-bottom: 1px solid var(--line); }
 .track-list li:last-child { border-bottom: none; }
-.track summary { display: grid; grid-template-columns: 1fr auto 5.2em 4.6em; align-items: center; gap: 8px;
-  padding: 7px 0; cursor: pointer; list-style: none; }
+.track summary { display: grid; grid-template-columns: 5.5em 3.8em 4.8em 1fr; align-items: center; gap: 8px;
+  padding: 6px 0; cursor: pointer; list-style: none; }
 .track summary::-webkit-details-marker { display: none; }
 .track.stopped summary { opacity: .65; }
-.stock { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.ma-tag { font-size: .78rem; color: var(--muted); white-space: nowrap; }
+.code { font-weight: 700; font-variant-numeric: tabular-nums; }
+.ma-tag { font-size: .85rem; color: var(--muted); white-space: nowrap; }
 .dist { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.others { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+.other { font-size: .75rem; padding: 0 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.other.above::before { content: "▲ "; color: var(--up); }
+.other.below::before { content: "▼ "; color: var(--down); }
+.stock { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .track .badge { justify-self: end; }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0 0 10px; font-size: .86rem;
   background: var(--card2); border-radius: 8px; padding: 8px 10px; }
@@ -185,6 +190,26 @@ table.sig td.ma { font-weight: 700; white-space: nowrap; }
 .news .src { font-size: .8rem; color: var(--muted); }
 .warn { color: var(--amber); font-weight: 600; }
 
+/* 歷史晨報小日曆 */
+.pager { align-items: center; }
+.cal-wrap { position: relative; }
+.cal-btn { cursor: pointer; font: inherit; font-size: .88rem; padding: 4px 12px; }
+.cal-pop { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 10;
+  width: 260px; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
+.cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.cal-head button { background: none; border: none; color: var(--text); font-size: 1.3rem; cursor: pointer; padding: 0 8px; }
+.cal-head button:disabled { color: var(--line); cursor: default; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; text-align: center; font-size: .85rem; }
+.cal-grid .dow { color: var(--muted); font-size: .75rem; }
+.cal-grid .day { display: block; padding: 4px 0; border-radius: 6px; }
+.cal-grid a.day { font-weight: 700; background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.cal-grid a.day:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
+.cal-grid .day.cur { outline: 2px solid var(--accent); }
+.cal-grid .day.off { color: var(--muted); opacity: .45; }
+.cal-note { margin: 6px 0 0; font-size: .75rem; color: var(--muted); }
+.cal-latest { font-size: .85rem; }
+
 /* 錯誤與歷史 */
 .errors { margin-top: 20px; font-size: .9rem; color: var(--muted); }
 .history ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -197,7 +222,6 @@ footer { margin-top: 40px; font-size: .8rem; color: var(--muted); border-top: 1p
 }
 @media (max-width: 520px) {
   .indices { grid-template-columns: 1fr; }
-  .track summary { grid-template-columns: 1fr auto auto; }
-  .track .ma-tag { grid-column: 1; grid-row: 2; margin-top: -6px; }
+  .track summary { grid-template-columns: 5em 3.6em 4.6em 1fr; gap: 6px; }
   .indbox { min-width: 0; }
 }
